@@ -1,3 +1,4 @@
+from datetime import date
 import json
 import re
 import subprocess
@@ -58,13 +59,12 @@ def build_companies():
                 updated = True
                 print(f"  Auto-set id={company['id']} for {filepath.name}")
 
-            # Auto-inject db_added if missing
+            # Auto-inject db_added if missing (git add date, or today for new untracked files)
             if 'db_added' not in company:
-                added = get_git_added_date(filepath)
-                if added:
-                    company['db_added'] = added
-                    updated = True
-                    print(f"  Auto-set db_added={added} for {filepath.name}")
+                added = get_git_added_date(filepath) or date.today().isoformat()
+                company['db_added'] = added
+                updated = True
+                print(f"  Auto-set db_added={added} for {filepath.name}")
 
             if updated:
                 with open(filepath, 'w', encoding='utf-8') as f:

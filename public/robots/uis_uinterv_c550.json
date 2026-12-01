@@ -1,0 +1,54 @@
+{
+  "id": "uis_uinterv_c550",
+  "name": "uInterv C550",
+  "categories": [
+    "Percutaneous, Diagnostic & Radiosurgery"
+  ],
+  "also_known_as": [
+    "uInterv C550-A",
+    "uInterv C550-B",
+    "uInterv C550-C"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-01",
+  "description": "The uInterv C550 is a CT-guided teleoperated percutaneous interventional surgical robot developed by [United Imaging Surgical](/company/united_imaging_surgical) (UIS). Using a split architecture with a bedside robotic needle-driving arm and an out-of-room master control console with haptic feedback and physiological gating, the system enables clinicians to perform real-time image-guided needle placement, biopsy, tumor ablation, and radioactive seed implantation in the lung, liver, kidney, and pancreas without entering the CT radiation field. Approved by China's NMPA in April 2025 (Registration No. 国械注准20253010707), it is cleared for adult thoracic and abdominal solid-organ percutaneous interventions.",
+  "urls": [
+    {
+      "caption": "United Imaging Surgical uInterv C550",
+      "url": "https://www.ui-surgical.com/product-service/products/uInterv-C550"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.hanfeiyl.com/upload/202608/121050337164.jpg",
+      "site": "https://www.ui-surgical.com/product-service/products/uInterv-C550"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Teleoperated",
+    "Robotic arm",
+    "Biopsy",
+    "X-Ray",
+    "Haptic",
+    "Open console"
+  ],
+  "usages": [
+    "Lung",
+    "Abdominal",
+    "Thoracic"
+  ],
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2025,
+      "url": "https://www.ui-surgical.com/product-service/products/uInterv-C550"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Approved by China's NMPA in April 2025 (Registration No. 国械注准20253010707) for CT-guided adult pulmonary and abdominal percutaneous interventions.",
+    "source_url": "https://www.ui-surgical.com/product-service/products/uInterv-C550"
+  }
+}

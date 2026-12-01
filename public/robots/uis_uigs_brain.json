@@ -1,0 +1,55 @@
+{
+  "id": "uis_uigs_brain",
+  "name": "uIGS Brain 750 / 730",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "uIGS Brain 750",
+    "uIGS Brain 730",
+    "uIGS Brain750",
+    "uIGS Brain730",
+    "uNav-Brain 550"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-01",
+  "description": "The uIGS Brain 750 and uIGS Brain 730 are cranial neurosurgical navigation and robotic positioning systems developed by [United Imaging Surgical](/company/united_imaging_surgical) (UIS). Both configurations share a mobile cart with a large-reach robotic arm, 3D structured-light adaptive facial scan registration for frameless patient registration, and the uIGS CPS surgical planning software for deep brain stimulation (DBS), stereoelectroencephalography (SEEG), brain tumor biopsy, and intracranial hematoma evacuation in patients aged 4 and older. While the uIGS Brain 730 focuses on clinical workflow efficiency, the uIGS Brain 750 adds expanded AI multimodal neuroimaging (CT/MRI/PET and white-matter tractography) for complex functional neurosurgery and brain-science research. Both models share NMPA Class III approval granted in April 2025 (Registration No. 国械注准20253010802).",
+  "urls": [
+    {
+      "caption": "United Imaging Surgical Neurosurgery Products",
+      "url": "https://www.ui-surgical.com/product-service/products/Neurosurgery-Department"
+    },
+    {
+      "caption": "uNav-Brain 550 Product Page",
+      "url": "https://www.ui-surgical.com/product-service/products/uNavBrain550"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.hanfeiyl.com/upload/202608/131014371139.jpg",
+      "site": "https://www.ui-surgical.com/product-service/products/Neurosurgery-Department"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Robotic arm",
+    "Optical navigation",
+    "Biopsy"
+  ],
+  "usages": [
+    "Neurological"
+  ],
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2025,
+      "url": "https://www.ui-surgical.com/product-service/products/Neurosurgery-Department"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Approved by China's NMPA in April 2025 (Registration No. 国械注准20253010802) for pediatric (age 4+) and adult cranial neurosurgery.",
+    "source_url": "https://www.ui-surgical.com/product-service/products/Neurosurgery-Department"
+  }
+}

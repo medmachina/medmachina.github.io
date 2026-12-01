@@ -1,3 +1,4 @@
+from datetime import date
 import json
 import subprocess
 import sys
@@ -40,16 +41,15 @@ def build_robots():
         try:
             with open(filepath, 'r', encoding='utf-8') as f:
                 robot = json.load(f)
-            # Auto-inject db_added if missing
+            # Auto-inject db_added if missing (git add date, or today for new untracked files)
             if 'db_added' not in robot:
-                added = get_git_added_date(filepath)
-                if added:
-                    robot['db_added'] = added
-                    # Write back to the individual file
-                    with open(filepath, 'w', encoding='utf-8') as f:
-                        json.dump(robot, f, indent=2, ensure_ascii=False)
-                        f.write('\n')
-                    print(f"  Auto-set db_added={added} for {filepath.name}")
+                added = get_git_added_date(filepath) or date.today().isoformat()
+                robot['db_added'] = added
+                # Write back to the individual file
+                with open(filepath, 'w', encoding='utf-8') as f:
+                    json.dump(robot, f, indent=2, ensure_ascii=False)
+                    f.write('\n')
+                print(f"  Auto-set db_added={added} for {filepath.name}")
             robots.append(robot)
         except Exception as e:
             print(f"Error reading {filepath}: {e}")

@@ -1,0 +1,58 @@
+{
+  "id": "uis_usurg_doctor_x",
+  "name": "uSurg Doctor X",
+  "categories": [
+    "RAMIS"
+  ],
+  "also_known_as": [
+    "uSurg DoctorX"
+  ],
+  "introduction_year": 2026,
+  "db_added": "2026-12-01",
+  "description": "The uSurg Doctor X is a multiport teleoperated thoracoabdominal laparoscopic surgical robot developed by [United Imaging Surgical](/company/united_imaging_surgical) (UIS). It uses a direct-drive architecture with lightweight master manipulators and automated multi-arm preoperative and intraoperative positioning to minimize arm collisions. Integrated with UIS's uSurgVision 3D 4K white-light and near-infrared fluorescence (ICG) imaging platform, the system performs real-time AI-based multimodal overlay of preoperative CT and MRI 3D reconstructions onto the endoscopic view. Approved by China's NMPA in July 2026 (Registration No. 国械注准20263011630), it is indicated for urological, gynecological, general, and thoracic laparoscopic procedures.",
+  "urls": [
+    {
+      "caption": "United Imaging Surgical Products",
+      "url": "https://www.ui-surgical.com/product-service"
+    },
+    {
+      "caption": "NMPA Approval & Product Overview (VCBeat, Sep 2026)",
+      "url": "https://www.vcbeathealth.com/article/63024"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://n.sinaimg.cn/spider20260731/498/w830h468/20260731/308f-89ffe305f68a03f92c1b5662ccd312bf.png",
+      "site": "https://finance.sina.com.cn/roll/2026-07-31/doc-iniktcuw9301375.shtml"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Teleoperated",
+    "Multiple ports",
+    "3+ instruments",
+    "Wristed instruments",
+    "Stereo endoscope",
+    "Stereo viewer",
+    "Single patient cart"
+  ],
+  "usages": [
+    "Abdominal",
+    "Urological",
+    "Gynecological",
+    "Thoracic"
+  ],
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2026,
+      "url": "https://www.vcbeathealth.com/article/63024"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Approved by China's NMPA in July 2026 (Registration No. 国械注准20263011630) for multi-specialty thoracoabdominal laparoscopic surgery.",
+    "source_url": "https://www.vcbeathealth.com/article/63024"
+  }
+}

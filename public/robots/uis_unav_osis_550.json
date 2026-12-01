@@ -1,0 +1,52 @@
+{
+  "id": "uis_unav_osis_550",
+  "name": "uNav OSIS 550",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "uNav-OSIS-550",
+    "OSIS 550"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-01",
+  "description": "The uNav OSIS 550 is an orthopedic spine and trauma surgical navigation and robotic positioning system developed by [United Imaging Surgical](/company/united_imaging_surgical) (UIS). Integrating AI-based medical image processing, automated vertebral segmentation, 3D reconstruction, and real-time optical tracking, the robotic arm guides surgical instruments and pedicle screw or implant placement during open and percutaneous adult spine and orthopedic trauma procedures. It received NMPA Class III approval in 2025 (Registration No. 国械注准20253010798).",
+  "urls": [
+    {
+      "caption": "United Imaging Surgical Products",
+      "url": "https://www.ui-surgical.com/product-service"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://ctdsb.clouddiffuse.xyz/ea43b9be773141b79af25e19aae4ecad.jpg",
+      "site": "https://www.ctdsb.net/c1734_202509/2528314.html"
+    },
+    {
+      "url": "https://ctdsb.clouddiffuse.xyz/4b6b52fb9dc046cbb5e5ddb7ed54cf1d.jpg",
+      "site": "https://www.ctdsb.net/c1734_202509/2528314.html"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Robotic arm",
+    "Optical navigation",
+    "Open surgery"
+  ],
+  "usages": [
+    "Spine"
+  ],
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2025,
+      "url": "https://www.ui-surgical.com/product-service"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Approved by China's NMPA in 2025 (Registration No. 国械注准20253010798) for adult spine and trauma orthopedic navigation and positioning.",
+    "source_url": "https://www.ui-surgical.com/product-service"
+  }
+}

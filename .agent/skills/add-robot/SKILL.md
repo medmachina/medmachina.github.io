@@ -9,7 +9,7 @@ Follow these steps to add a new surgical robot and maintain database integrity:
 
 ## 1. Create Individual Robot JSON File
 - Create `public/robots/<robot_id>.json` (e.g. `public/robots/company_robotname.json`).
-- Set a clear `name` and unique snake_case `id`.
+- Set a clear `name`, unique snake_case `id`, and `"db_added": "YYYY-MM-DD"` (today's date).
 - Use `search_web` to locate official product pages, manufacturer announcements, and high-resolution product photos.
 - Assign appropriate `categories` (matching `public/robots.schema.json`), `usages`, and mechanical/clinical `tags`.
 - Draft a neutral, factual `description` adhering to the guidelines in `AGENTS.md` (no superlatives or PR copy).
@@ -19,7 +19,7 @@ Follow these steps to add a new surgical robot and maintain database integrity:
 ## 2. Update or Create Company Entry & Ecosystem Relationships
 - Check if manufacturer exists in `public/companies/<company_id>.json`.
 - If existing: append the new robot's `id` to its `robots` array.
-- If new: create `public/companies/<company_id>.json` with `id`, `name`, standardized full `country` name, `founded_year` (integer), official `urls`, `description`, and initialize `robots: ["<robot_id>"]`.
+- If new: create `public/companies/<company_id>.json` with `id`, `name`, standardized full `country` name, `founded_year` (integer), `"db_added": "YYYY-MM-DD"` (today's date), official `urls`, `description`, and initialize `robots: ["<robot_id>"]`.
 - **Keep Prose and `public/relationships/` Synchronized:** If the robot or company uses OEM components from another company in the database (e.g. Force Dimension master controllers, KUKA/Stäubli/Kinova robot arms, KARL STORZ/Schölly optics) or involves an acquisition, merger, spin-off, or distribution partnership, you must **both**:
   1. Cross-link the partner/OEM company in the `description` text (`[Company Name](/company/company_id)`), and
   2. Create or update the corresponding `public/relationships/<source>_<target>.json` file (including a non-empty `"sources": ["https://..."]` array of full source URLs) so the Company Time Graph stays in sync with the prose.

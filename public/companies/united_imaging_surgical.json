@@ -1,0 +1,42 @@
+{
+  "id": "united_imaging_surgical",
+  "name": "United Imaging Surgical",
+  "country": "China",
+  "founded_year": 2019,
+  "company_type": "Subsidiary",
+  "employee_count": "1000+",
+  "status": {
+    "state": "active"
+  },
+  "description": "Wuhan United Imaging Surgical Co., Ltd. (UIS, Chinese: 武汉联影智融医疗科技有限公司) is the surgical robotics and intelligent operating room subsidiary of United Imaging Group. Founded in 2019 and headquartered in Wuhan, Hubei, China, with R&D and commercial subsidiaries in Beijing, Shanghai, Shenzhen, and Changzhou, UIS develops imaging-guided surgical robots, medical 3D printing, and smart surgical wearables. Its NMPA-approved robotic portfolio spans four clinical domains: the [uSurg Doctor X](/robot/uis_usurg_doctor_x) laparoscopic soft-tissue surgical robot, the [uNav OSIS 550](/robot/uis_unav_osis_550) spine and trauma orthopedic robot, the [uIGS Brain 750 / 730](/robot/uis_uigs_brain) cranial neurosurgery navigation and positioning robots, and the [uInterv C550](/robot/uis_uinterv_c550) CT-guided percutaneous interventional robot.",
+  "urls": [
+    {
+      "caption": "United Imaging Surgical (UIS) Official Website",
+      "url": "https://www.ui-surgical.com/"
+    },
+    {
+      "caption": "United Imaging Group",
+      "url": "https://www.united-imaging.com/"
+    }
+  ],
+  "robots": [
+    "uis_usurg_doctor_x",
+    "uis_unav_osis_550",
+    "uis_uigs_brain",
+    "uis_uinterv_c550"
+  ],
+  "subsidiaries": [
+    "Wuhan United Imaging Surgical Co., Ltd.",
+    "UIS",
+    "UI Surgical"
+  ],
+  "patents": {
+    "assignee_names": [
+      "Wuhan United Imaging Surgical Co., Ltd.",
+      "United Imaging Surgical"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Wuhan+United+Imaging+Surgical%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22United%20Imaging%20Surgical%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-01"
+}

@@ -30,7 +30,7 @@
 
 ## 4. Dataset Consistency & Schema
 - Every robot file in `public/robots/<id>.json` must be listed in its company's `robots` array in `public/companies/<company_id>.json`.
-- All companies must have valid `id` (snake_case slug), `name`, `country`, `founded_year` (integer), `urls`, and `robots` fields.
+- All companies must have valid `id` (snake_case slug), `name`, `country`, `founded_year` (integer), `db_added` (`YYYY-MM-DD`, today's date when created), `urls`, and `robots` fields.
 - **Company Ecosystem Relationships (`public/relationships/<source>_<target>.json`):** Mergers, acquisitions, OEM hardware/optics/haptics supply contracts, and strategic distribution/investment/JV alliances are stored as standalone files in `public/relationships/<source>_<target>.json` (`{ "id": "<source>_<target>", "source": "company_a", "target": "company_b", "type": "acquired" | "merged" | "oem" | "collaboration", "subtype": "...", "year": 2026, "note": "...", "sources": ["https://..."] }`) and aggregated into `public/relationships.json` by `scripts/build_relationships.py`.
 - **Prose ↔ Relationship Consistency (Preventing Divergence):**
   - Whenever an M&A event, OEM component integration (e.g. Force Dimension haptic masters, KUKA/Stäubli/Kinova arms, KARL STORZ/Schölly optics), or strategic alliance is added or updated in a company or robot `description` (or `status`), you **must** also create or update the corresponding file in `public/relationships/<source>_<target>.json`.
