@@ -1,0 +1,50 @@
+{
+  "id": "remedy_n1",
+  "name": "N1 System",
+  "categories": [
+    "Endovascular & Catheter"
+  ],
+  "also_known_as": [
+    "Remedy N1",
+    "Remedy N1 System"
+  ],
+  "introduction_year": 2024,
+  "db_added": "2026-12-01",
+  "description": "The N1 System is an investigational, remotely operable endovascular robotic platform developed by [Remedy Robotics](/company/remedy_robotics) for neurovascular, cardiovascular, and peripheral vascular interventions. Designed to integrate into standard catheterization laboratories, the bedside manipulator simultaneously drives off-the-shelf guidewires, microcatheters, stents, and coils alongside proprietary 360-degree steerable catheters under fluoroscopic guidance. Its software and operator console provide automated segmentation, preoperative simulation, real-time 3D-2D image registration, and integrated network connectivity for local or long-distance teleoperation. The system completed first-in-human robotic neurointerventional procedures in 2024 and fully remote inter-hospital neurointerventional procedures in Toronto in 2025.",
+  "urls": [
+    {
+      "caption": "Remedy Robotics Official Website",
+      "url": "https://www.remedyrobotics.com/"
+    },
+    {
+      "caption": "Remedy Robotics Technology",
+      "url": "https://www.remedyrobotics.com/technology"
+    },
+    {
+      "caption": "Remote Neurointerventional Procedures Announcement (2025)",
+      "url": "https://www.prnewswire.com/news-releases/remedy-robotics-debuts-pioneering-endovascular-surgical-robotic-system-and-completes-worlds-first-fully-remote-neurointerventional-procedures-302576051.html"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://cdn.prod.website-files.com/6a61e0b36d35fdabc9e7138d/6abc71f943b4b395a2b4656c_Remedy%20Robotics%20Web%20Render%2001%20%5BLED%20ON%5D-p-1600.jpg",
+      "site": "https://www.remedyrobotics.com/"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Open console",
+    "X-Ray"
+  ],
+  "usages": [
+    "Neurovascular",
+    "Endovascular",
+    "Cardiovascular"
+  ],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Investigational device; completed first-in-human robotic and fully remote neurointerventional procedures in Toronto and preparing for pivotal clinical trials.",
+    "source_url": "https://www.remedyrobotics.com/"
+  }
+}

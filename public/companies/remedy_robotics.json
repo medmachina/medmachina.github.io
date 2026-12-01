@@ -1,0 +1,37 @@
+{
+  "id": "remedy_robotics",
+  "name": "Remedy Robotics",
+  "country": "United States",
+  "founded_year": 2021,
+  "company_type": "Private",
+  "employee_count": "11-50",
+  "status": {
+    "state": "active"
+  },
+  "description": "Remedy Robotics, Inc. is a privately held medical robotics company headquartered in San Francisco, California, USA. Founded in 2021 by Dr. David Bell and Dr. Jake Sganga, the company develops the [N1 System](/robot/remedy_n1), a remotely operable endovascular robotic platform and AI-assisted navigation software suite for stroke, cardiovascular, and peripheral vascular interventions.",
+  "urls": [
+    {
+      "caption": "Remedy Robotics Official Website",
+      "url": "https://www.remedyrobotics.com/"
+    },
+    {
+      "caption": "Remedy Robotics Technology",
+      "url": "https://www.remedyrobotics.com/technology"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/remedyrobotics/",
+  "robots": [
+    "remedy_n1"
+  ],
+  "subsidiaries": [
+    "Remedy Robotics, Inc."
+  ],
+  "patents": {
+    "assignee_names": [
+      "Remedy Robotics, Inc.",
+      "Remedy Robotics Inc"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Remedy+Robotics%2C+Inc.%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Remedy%20Robotics%22&s=_score&d=%2B&p=0&n=50"
+  }
+}
