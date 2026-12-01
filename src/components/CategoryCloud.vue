@@ -16,10 +16,10 @@
     </span>
     <span
       v-if="selectedCategories.length > 0"
-      class="ms-2 text-danger fw-bold"
+      class="ms-2 text-primary fw-semibold small"
       style="cursor:pointer;"
       @click="clearAllCategories"
-    >Remove all</span>
+    >Show all categories</span>
   </div>
 </template>
 
