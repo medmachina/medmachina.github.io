@@ -1,0 +1,38 @@
+{
+  "id": "squaremind",
+  "name": "SquareMind",
+  "country": "France",
+  "founded_year": 2019,
+  "db_added": "2026-12-01",
+  "company_type": "Private",
+  "employee_count": "10-50",
+  "status": {
+    "state": "active"
+  },
+  "description": "SquareMind is a privately held medical robotics and artificial intelligence company headquartered in Paris, France. Founded in 2019 by Ali Khachlouf and Tanguy Serrat, the company develops [Swan](/robot/squaremind_swan), an automated full-body dermoscopy robot designed for skin lesion mapping, longitudinal change detection, and early melanoma screening.",
+  "urls": [
+    {
+      "caption": "SquareMind Official Website",
+      "url": "https://squaremind.com/"
+    },
+    {
+      "caption": "The Robot Report — $18M Financing (Apr 2026)",
+      "url": "https://www.therobotreport.com/squaremind-raises-18m-dermatology-robotics-platform/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/squaremind/",
+  "robots": [
+    "squaremind_swan"
+  ],
+  "subsidiaries": [
+    "SquareMind SAS"
+  ],
+  "patents": {
+    "assignee_names": [
+      "SquareMind",
+      "SquareMind SAS"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=SquareMind",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22SquareMind%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

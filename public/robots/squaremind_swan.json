@@ -1,0 +1,55 @@
+{
+  "id": "squaremind_swan",
+  "name": "Swan",
+  "categories": [
+    "Percutaneous, Diagnostic & Radiosurgery"
+  ],
+  "also_known_as": [
+    "SquareMind Swan"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-01",
+  "description": "Swan is an automated full-body dermoscopy robot developed by [SquareMind](/company/squaremind) for dermatology skin cancer screening and longitudinal lesion tracking. The system consists of a vertical pedestal mounting a 7-degree-of-freedom collaborative robotic arm equipped with an illuminated dermoscopic camera head. Using 3D body surface mapping and autonomous trajectory planning, Swan scans a patient's skin surface at dermoscopic resolution in under three minutes and applies AI-based change detection to highlight new or evolving lesions across sequential clinical visits.",
+  "urls": [
+    {
+      "caption": "SquareMind — Swan",
+      "url": "https://squaremind.com/"
+    },
+    {
+      "caption": "The Robot Report — SquareMind Swan Overview (Apr 2026)",
+      "url": "https://www.therobotreport.com/squaremind-raises-18m-dermatology-robotics-platform/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.therobotreport.com/wp-content/uploads/2026/04/squaremind-Swan-robot-featured.jpg",
+      "site": "https://www.therobotreport.com/squaremind-raises-18m-dermatology-robotics-platform/"
+    },
+    {
+      "url": "https://images.prismic.io/squaremind-website/aeedaMBOoF08xLxi_swan.webp",
+      "site": "https://squaremind.com/"
+    },
+    {
+      "url": "https://images.prismic.io/squaremind-website/aeeaR8BOoF08xLvv_scan.webp",
+      "site": "https://squaremind.com/"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=OU8xo2DS5Pw",
+      "title": "SquareMind - Introducing Swan"
+    }
+  ],
+  "tags": [
+    "Autonomous",
+    "Autonomous motion",
+    "Robotic arm"
+  ],
+  "usages": [],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "In premarket development and preparing for commercial rollout in Europe and the United States following $18M Series financing in April 2026.",
+    "source_url": "https://www.therobotreport.com/squaremind-raises-18m-dermatology-robotics-platform/"
+  }
+}
