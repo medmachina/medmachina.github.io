@@ -1,0 +1,39 @@
+{
+  "id": "histosonics",
+  "name": "HistoSonics",
+  "country": "United States",
+  "founded_year": 2009,
+  "db_added": "2026-12-01",
+  "company_type": "Private",
+  "employee_count": "100-500",
+  "status": {
+    "state": "active"
+  },
+  "description": "HistoSonics, Inc. is a privately held medical device company founded in 2009 as a spin-out from the University of Michigan, with headquarters in Plymouth/Minneapolis, Minnesota, and Ann Arbor, Michigan, USA. The company develops the [Edison](/robot/histosonics_edison) non-invasive robotic histotripsy platform, which uses focused ultrasound acoustic cavitation to mechanically liquefy targeted soft tissue and tumors without incisions, needles, or thermal ablation.",
+  "urls": [
+    {
+      "caption": "HistoSonics Official Website",
+      "url": "https://histosonics.com/"
+    },
+    {
+      "caption": "HistoSonics Technology",
+      "url": "https://histosonics.com/our-technology/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/histosonics-inc-/",
+  "robots": [
+    "histosonics_edison"
+  ],
+  "subsidiaries": [
+    "HistoSonics, Inc.",
+    "HistoSonics"
+  ],
+  "patents": {
+    "assignee_names": [
+      "HistoSonics, Inc.",
+      "Histosonics Inc"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22HistoSonics%2C+Inc.%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22HistoSonics%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

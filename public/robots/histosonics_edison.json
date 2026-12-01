@@ -1,0 +1,78 @@
+{
+  "id": "histosonics_edison",
+  "name": "Edison",
+  "categories": [
+    "Percutaneous, Diagnostic & Radiosurgery"
+  ],
+  "also_known_as": [
+    "Edison System",
+    "Edison Histotripsy System"
+  ],
+  "introduction_year": 2023,
+  "db_added": "2026-12-01",
+  "description": "The Edison System is a non-invasive, ultrasound-guided robotic histotripsy platform developed by [HistoSonics](/company/histosonics). Mounted on a mobile cart, a 6-degree-of-freedom collaborative robotic arm positions a multi-element focused ultrasound therapy head and coaxially aligned diagnostic ultrasound imaging probe over an acoustic coupling bath placed on the patient. Under continuous real-time ultrasound visualization of the acoustic cavitation bubble cloud, the system delivers micro-pulsed focused ultrasound waves to mechanically liquefy targeted liver tumors at a subcellular level without incisions, needles, ionizing radiation, or thermal heating. Edison received US FDA De Novo authorization (DEN220087) in October 2023 for non-invasive mechanical destruction of liver tumors, followed by subsequent 510(k) clearances and European CE mark approval.",
+  "urls": [
+    {
+      "caption": "HistoSonics — Our Technology",
+      "url": "https://histosonics.com/our-technology/"
+    },
+    {
+      "caption": "HistoSonics Official Website",
+      "url": "https://histosonics.com/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://histosonics.com/wp-content/uploads/2023/05/Romancing_the_Edison_FPO_No_7_ALTERED-1.png",
+      "site": "https://histosonics.com/about/"
+    },
+    {
+      "url": "https://histosonics.com/wp-content/uploads/2023/03/Histo_Edison-setup.jpg",
+      "site": "https://histosonics.com/our-technology/"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://vimeo.com/948386947",
+      "title": "HistoSonics Edison Histotripsy System Overview"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Robotic arm",
+    "Ultrasound",
+    "Autonomous motion"
+  ],
+  "usages": [
+    "Abdominal"
+  ],
+  "regulatory": [
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/denovo.cfm?ID=DEN220087",
+      "body": "FDA denovo",
+      "year": 2023,
+      "product_code": "QGM",
+      "panel": "SU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233466",
+      "body": "FDA 510k",
+      "year": 2024,
+      "product_code": "QGM",
+      "panel": "SU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241902",
+      "body": "FDA 510k",
+      "year": 2024,
+      "product_code": "QGM",
+      "panel": "SU"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2023,
+    "note": "Granted US FDA De Novo authorization (DEN220087) in October 2023 for non-invasive mechanical destruction of liver tumors, followed by 510(k) updates and CE mark approval.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/denovo.cfm?ID=DEN220087"
+  }
+}
