@@ -1,0 +1,34 @@
+{
+  "id": "navigantis",
+  "name": "Navigantis",
+  "country": "United States",
+  "founded_year": 2022,
+  "db_added": "2026-12-04",
+  "company_type": "Private",
+  "employee_count": null,
+  "status": {
+    "state": "active"
+  },
+  "description": "Navigantis, Inc. is a privately held medical robotics company headquartered in Miami, Florida, USA. Founded in 2022, the company develops the [VASCO](/robot/navigantis_vasco) endovascular robotic system for neurovascular interventions, including cerebral angiography, brain tumor embolization, and acute ischemic stroke mechanical thrombectomy.",
+  "urls": [
+    {
+      "caption": "Navigantis Official Website",
+      "url": "https://www.navigantis.co/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/navigantis-inc/",
+  "robots": [
+    "navigantis_vasco"
+  ],
+  "subsidiaries": [
+    "Navigantis, Inc."
+  ],
+  "patents": {
+    "assignee_names": [
+      "Navigantis, Inc.",
+      "Navigantis Inc"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Navigantis%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Navigantis%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

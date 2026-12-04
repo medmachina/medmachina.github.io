@@ -1,0 +1,51 @@
+{
+  "id": "navigantis_vasco",
+  "name": "VASCO",
+  "categories": [
+    "Endovascular & Catheter"
+  ],
+  "also_known_as": [
+    "VASCO Endovascular Robotic System",
+    "Vasco"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-04",
+  "description": "The VASCO Endovascular Robotic System is an investigational neurovascular interventional platform developed by [Navigantis](/company/navigantis). It pairs an operator console with a portable bedside robotic drive that synchronizes the motion of up to four neurovascular instruments simultaneously under fluoroscopic guidance. Following first-in-human clinical procedures in South Korea—including cerebral angiography, tumor embolization, and acute ischemic stroke mechanical thrombectomy—VASCO received US FDA Investigational Device Exemption (IDE) approval for the CATALYST multi-center randomized pivotal trial.",
+  "urls": [
+    {
+      "caption": "Navigantis Official Website",
+      "url": "https://www.navigantis.co/"
+    },
+    {
+      "caption": "FDA IDE Approval for CATALYST Pivotal Trial (NeuroNews)",
+      "url": "https://neuronewsinternational.com/navigantis-secures-us-fda-ide-approval-for-pivotal-trial-of-vasco-robotic-system/"
+    },
+    {
+      "caption": "First Clinical Cases Overview (The Robot Report)",
+      "url": "https://www.therobotreport.com/navigantis-performs-first-clinical-cases-with-vasco-robotic-platform/"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "3+ instruments",
+    "Open console",
+    "X-Ray"
+  ],
+  "usages": [
+    "Neurovascular",
+    "Endovascular"
+  ],
+  "regulatory": [
+    {
+      "url": "https://neuronewsinternational.com/navigantis-secures-us-fda-ide-approval-for-pivotal-trial-of-vasco-robotic-system/",
+      "body": "FDA IDE",
+      "year": 2026
+    }
+  ],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Granted US FDA IDE approval for the CATALYST multi-center pivotal trial comparing robot-assisted vs. manual cerebral angiography.",
+    "source_url": "https://neuronewsinternational.com/navigantis-secures-us-fda-ide-approval-for-pivotal-trial-of-vasco-robotic-system/"
+  }
+}
