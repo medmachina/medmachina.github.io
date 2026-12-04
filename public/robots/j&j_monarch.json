@@ -10,6 +10,10 @@
     {
       "caption": "Johnson & Johnson MedTech (Monarch platform)",
       "url": "https://thenext.jnjmedtech.com"
+    },
+    {
+      "caption": "MONARCH Platform for Urology U.S. Launch (2026)",
+      "url": "https://www.jnjmedtech.com/en-US/news/press-releases/johnson-and-johnson-launches-monarch-platform-for-urology-in-the-u-s/"
     }
   ],
   "photos": [
@@ -33,9 +37,10 @@
   ],
   "usages": [
     "Lung",
-    "Bronchoscopy"
+    "Bronchoscopy",
+    "Urological"
   ],
-  "description": "The MONARCH Platform (including MONARCH Quest) is a flexible robotic-assisted bronchoscopy and endourology system developed by Auris Health (acquired by Johnson & Johnson MedTech in 2019). For diagnostic bronchoscopy, the platform employs a telescopic mother-daughter catheter design (an outer sheath and an inner articulating bronchoscope) steered via a handheld twin-joystick controller. Navigation to peripheral lung nodules combines continuous direct endoscopic vision, electromagnetic (EM) tracking registered to preoperative 3D CT models, and compatibility with intraoperative C-arm fluoroscopy and cone-beam CT (CBCT). The platform holds US FDA 510(k) clearances for both bronchoscopy (2018) and endourological stone management (2022).",
+  "description": "The MONARCH Platform (including MONARCH Quest and MONARCH Urology) is a flexible robotic-assisted bronchoscopy and endourology system developed by Auris Health (acquired by [Johnson & Johnson MedTech](/company/johnson_johnson_medtech) in 2019). For diagnostic bronchoscopy, the platform employs a telescopic mother-daughter catheter design (an outer sheath and an inner articulating bronchoscope) steered via a handheld twin-joystick controller, combining continuous direct endoscopic vision, electromagnetic (EM) tracking registered to preoperative 3D CT models, and intraoperative C-arm fluoroscopy or cone-beam CT (CBCT). For urology (launched commercially in the U.S. in 2026 following FDA 510(k) clearances K213334 and K262328), MONARCH integrates robotic control, EM guidance, flexible ureteroscopy/percutaneous suction catheters, and fluid management for endoscopic and percutaneous kidney stone procedures in patients aged 12 and older, connected to J&J's Polyphonic digital ecosystem.",
   "also_known_as": [],
   "videos": [
     {
@@ -53,10 +58,31 @@
   ],
   "regulatory": [
     {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262328",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "FGB",
+      "panel": "GU"
+    },
+    {
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231473",
       "body": "FDA 510k",
-      "year": 2025,
-      "product_code": "NAY",
+      "year": 2023,
+      "product_code": "QNW",
+      "panel": "GU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K213334",
+      "body": "FDA 510k",
+      "year": 2022,
+      "product_code": "FGB",
+      "panel": "GU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K173760",
+      "body": "FDA 510k",
+      "year": 2018,
+      "product_code": "EOQ",
       "panel": "GU"
     }
   ]
