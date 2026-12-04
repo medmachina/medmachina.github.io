@@ -1,0 +1,38 @@
+{
+  "id": "tinavi",
+  "name": "TINAVI",
+  "country": "China",
+  "founded_year": 2005,
+  "db_added": "2026-12-04",
+  "company_type": "Public",
+  "employee_count": null,
+  "status": {
+    "state": "active"
+  },
+  "description": "Beijing Tinavi Medical Technologies Co., Ltd. (TINAVI, SSE STAR Market: 688277) is a medical robotics company founded in 2005 and headquartered in Beijing, China. The company develops the TiRobot orthopedic surgical robot family for spine, trauma, and joint replacement procedures, including the [TiRobot Elite](/robot/tinavi_tirobot_elite) knee and hip arthroplasty platform cleared by the US FDA in partnership with MicroPort Orthopedics.",
+  "urls": [
+    {
+      "caption": "TINAVI Official Website",
+      "url": "https://www.tinavi.com/"
+    },
+    {
+      "caption": "MicroPort & TINAVI Orthopedics LOI (2026)",
+      "url": "https://microport.com/news/microport-enters-into-letter-of-intent-with-tinavi-for-potential-disposal-of-international-orthopedics-business"
+    }
+  ],
+  "robots": [
+    "tinavi_tirobot_elite"
+  ],
+  "subsidiaries": [
+    "Beijing Tinavi Medical Technologies Co., Ltd.",
+    "TINAVI Medical Technologies"
+  ],
+  "patents": {
+    "assignee_names": [
+      "Beijing Tinavi Medical Technologies Co., Ltd.",
+      "TINAVI"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Beijing+Tinavi+Medical+Technologies%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Tinavi%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "tinavi_tirobot_elite",
+  "name": "TiRobot Elite",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "TiRobot Elite Orthopedic Surgical Knee System",
+    "TiRobot Elite Orthopedic Surgical Hip System"
+  ],
+  "introduction_year": 2026,
+  "db_added": "2026-12-04",
+  "description": "The TiRobot Elite is a CT-based stereotactic orthopedic surgical navigation and robotic positioning platform developed by [TINAVI](/company/tinavi) (Beijing Tinavi Medical Technologies) for primary total knee arthroplasty (TKA) and total hip arthroplasty (THA). The system pairs a mobile robotic arm cart with an optical tracking camera and planning workstation to guide instrument and implant positioning using preoperative CT bone models, compatible with MicroPort Orthopedics knee and hip implants. Submitted to the US FDA through MicroPort Orthopedics, Inc. as regulatory sponsor, both the TiRobot Elite Knee System (K262176) and TiRobot Elite Hip System (K262177) received FDA 510(k) clearance in November 2026.",
+  "urls": [
+    {
+      "caption": "TINAVI Official Website",
+      "url": "https://www.tinavi.com/"
+    },
+    {
+      "caption": "FDA 510(k) K262176 — TiRobot Elite Knee System",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262176"
+    },
+    {
+      "caption": "FDA 510(k) K262177 — TiRobot Elite Hip System",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262177"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://q1.itc.cn/q_70/images03/20261204/458ebd3de18446dfa73d02cc8257a0d2.jpeg",
+      "site": "https://m.sohu.com/a/1110142091_133140"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Robotic arm",
+    "Optical navigation",
+    "Open surgery",
+    "Collaborative control"
+  ],
+  "usages": [
+    "Knee",
+    "Hip"
+  ],
+  "regulatory": [
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262176",
+      "body": "FDA 510k",
+      "year": 2026
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262177",
+      "body": "FDA 510k",
+      "year": 2026
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Cleared by the US FDA via 510(k) in November 2026 (K262176 for Knee, K262177 for Hip) with MicroPort Orthopedics, Inc. as US regulatory applicant.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262177"
+  }
+}
