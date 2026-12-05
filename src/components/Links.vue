@@ -12,6 +12,9 @@
         <h2 class="card-title">References</h2>
         <ul class="mb-0">
           <li>
+            <a href="https://dmeglan.github.io/surgical-robot-companies-dashboard/" target="_blank" rel="noopener">Surgical Robotics Watch (Dwight Meglan)</a>
+          </li>
+          <li>
             <a href="https://www.escatec.com/blog/24-exciting-surgical-robotics-companies" target="_blank" rel="noopener">Escatec: 24 Exciting Surgical Robotics Companies</a>
           </li>
           <li>
