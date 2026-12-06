@@ -1,0 +1,44 @@
+{
+  "id": "mizuho_osi",
+  "name": "Mizuho OSI",
+  "country": "United States",
+  "location": {
+    "city": "Union City, CA",
+    "lat": 37.5934,
+    "lng": -122.0438
+  },
+  "founded_year": 1978,
+  "employee_count": "500-1000",
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Mizuho OSI Official Website",
+      "url": "https://www.mizuhosi.com/"
+    },
+    {
+      "caption": "Mizuho OSI: About Us",
+      "url": "https://www.mizuhosi.com/about-us/"
+    },
+    {
+      "caption": "Mizuho OSI: ProAxis Spinal Surgery Table",
+      "url": "https://www.mizuhosi.com/product/proaxis/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/mizuho-osi/",
+  "opencorporates_url": "",
+  "robots": [
+    "mizuho_osi_proaxis"
+  ],
+  "subsidiaries": [
+    "Orthopedic Systems, Inc."
+  ],
+  "description": "Mizuho OSI (originally founded in 1978 as Orthopedic Systems, Inc. in the San Francisco Bay Area) is a specialty surgical table and patient-positioning manufacturer headquartered in Union City, California, United States. Acquired in 2002 as a wholly owned subsidiary of Tokyo-based Mizuho Corporation (founded 1919), the company manufactures radiolucent carbon-fiber tables for orthopedic, trauma, and spine surgery, including the software-coordinated, powered-hinge [ProAxis](/robot/mizuho_osi_proaxis) spinal surgery table.",
+  "patents": {
+    "assignee_names": [
+      "Mizuho Orthopedic Systems",
+      "Orthopedic Systems"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Mizuho+Orthopedic+Systems%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Mizuho%20Orthopedic%20Systems%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

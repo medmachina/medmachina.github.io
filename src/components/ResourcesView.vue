@@ -17,7 +17,7 @@
                 </span>
               </div>
               <p class="card-text small text-muted mb-3">
-                Robotic arms, haptic master interfaces, optical and electromagnetic trackers, and 3D optics supplied by OEMs to clinical system manufacturers.
+                Robotic arms, haptic master interfaces, optical and electromagnetic trackers, 3D optics, and robot-coupled patient-positioning tables supplied by OEMs to clinical system manufacturers.
               </p>
               <div class="mt-auto small">
                 <span v-if="oemSupplierCount !== null" class="text-muted">

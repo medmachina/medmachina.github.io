@@ -5,9 +5,10 @@
   "type": "oem",
   "subtype": "KR QUANTEC HC Arm OEM",
   "year": 2001,
-  "note": "Supplies the 6-axis high-payload KUKA KR QUANTEC HC robot arm for the CyberKnife radiosurgery platform.",
+  "note": "Supplies the 6-axis high-payload KUKA KR QUANTEC HC robot arm for the CyberKnife LINAC manipulator as well as industrial serial-kinematic robotics underlying the 6-DOF RoboCouch patient positioning couch.",
   "sources": [
     "https://www.kuka.com/medical-robotics",
-    "https://www.accuray.com/cyberknife/"
+    "https://www.accuray.com/cyberknife/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6806475/"
   ]
 }

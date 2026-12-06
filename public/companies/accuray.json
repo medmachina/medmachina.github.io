@@ -7,7 +7,7 @@
     "lat": 43.0731,
     "lng": -89.4012
   },
-  "description": "Accuray Incorporated is an American radiation therapy company headquartered in Madison, Wisconsin (originally Sunnyvale, California). Accuray designs, develops, and manufactures radiation therapy and radiosurgery systems, including the [CyberKnife System](/robot/accuray_cyberknife) and the TomoTherapy System.",
+  "description": "Accuray Incorporated is an American radiation therapy company headquartered in Madison, Wisconsin (originally Sunnyvale, California). Accuray designs, develops, and manufactures radiation therapy and radiosurgery systems, including the [CyberKnife System](/robot/accuray_cyberknife)—built on a [KUKA](/company/kuka) robotic arm and paired with the 6-DOF [RoboCouch](/oem/accuray_robocouch) patient positioning couch—and the TomoTherapy System.",
   "founded_year": 1990,
   "employee_count": "500-1000",
   "urls": [
@@ -19,6 +19,9 @@
   "linkedin_url": "https://www.linkedin.com/company/accuray/",
   "robots": [
     "accuray_cyberknife"
+  ],
+  "oem_subsystems": [
+    "accuray_robocouch"
   ],
   "subsidiaries": [
     "CyberKnife"

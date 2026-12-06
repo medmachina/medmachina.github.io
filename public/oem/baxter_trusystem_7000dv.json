@@ -1,0 +1,59 @@
+{
+  "id": "baxter_trusystem_7000dv",
+  "name": "TruSystem 7000dV",
+  "company_id": "baxter",
+  "subsystem_type": "Patient Positioning",
+  "also_known_as": [
+    "TS7000dV",
+    "TS 7000dV",
+    "Integrated Table Motion (ITM)"
+  ],
+  "introduction_year": 2016,
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Baxter Pro: TS7000dV Surgical Table",
+      "url": "https://pro.baxter.com/products/surgical-equipment-technologies/surgical-tables-positioning-accessories/ts7000dv-surgical-table"
+    },
+    {
+      "caption": "Intuitive: Integrated Table Motion",
+      "url": "https://www.intuitive.com/en-us/products-and-services/da-vinci/integrated-table-motion"
+    },
+    {
+      "caption": "FDA 510(k) K151794: da Vinci Xi Integrated Table Motion (2016)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K151794"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://pro.baxter.com/sites/baxterprous/files/styles/large/public/2026-03/ts7000dv-surgical-table_web_pdp.webp",
+      "site": "https://pro.baxter.com/products/surgical-equipment-technologies/surgical-tables-positioning-accessories/ts7000dv-surgical-table",
+      "caption": "Baxter TS7000dV (TruSystem 7000dV) motorized surgical table"
+    },
+    {
+      "url": "https://p1.aprimocdn.net/hillrom/4f42c612-9c31-4e98-a3f1-ace1015ab462/DaVinci-US_TS7000dV_complete-Setup_4-3.jpg",
+      "site": "https://pro.baxter.com/products/surgical-equipment-technologies/surgical-tables-positioning-accessories/ts7000dv-surgical-table",
+      "caption": "TS7000dV operating table configured alongside an Intuitive da Vinci Xi system"
+    },
+    {
+      "url": "https://p1.aprimocdn.net/hillrom/5917ee51-7c1f-4679-be0f-ac1a013b2bce/TS-7000dV_Intuitive-Xi-System_Clinical-set-up-Products_downloadImageForWeb.Jpg",
+      "site": "https://pro.baxter.com/products/surgical-equipment-technologies/surgical-tables-positioning-accessories/ts7000dv-surgical-table",
+      "caption": "Integrated Table Motion clinical setup pairing TS7000dV with the da Vinci Xi patient cart"
+    }
+  ],
+  "tags": [
+    "Motorized table",
+    "Commercial"
+  ],
+  "used_in": [
+    "intuitive_da_vinci_5",
+    "intuitive_da_vinci_Xi"
+  ],
+  "description": "TruSystem 7000dV (marketed as TS7000dV) is an electromechanically actuated mobile operating table originally developed by Trumpf Medical in Saalfeld, Germany (acquired by Hill-Rom in 2014 and by [Baxter](/company/baxter) in 2021) for real-time closed-loop pairing with [Intuitive](/company/intuitive)'s [da Vinci Xi](/robot/intuitive_da_vinci_Xi) and [da Vinci 5](/robot/intuitive_da_vinci_5) surgical systems. Cleared by the FDA under 510(k) K151794 in January 2016 as Integrated Table Motion (ITM), the table communicates wirelessly with the robotic system so that Trendelenburg/reverse Trendelenburg, lateral tilt, and longitudinal slide adjustments (using iso-centered motion around a virtual pivot) are synchronized in real time with the patient cart's motorized setup joints and arms while instruments remain docked. The platform supports patient loads up to 450 kg (1,000 lb).",
+  "lifecycle": {
+    "status": "active",
+    "year": 2016,
+    "note": "FDA 510(k) cleared with da Vinci Xi Integrated Table Motion in January 2016 (K151794) and supported on da Vinci 5.",
+    "source_url": "https://pro.baxter.com/products/surgical-equipment-technologies/surgical-tables-positioning-accessories/ts7000dv-surgical-table"
+  }
+}

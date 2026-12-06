@@ -1,0 +1,53 @@
+{
+  "id": "accuray_robocouch",
+  "name": "RoboCouch",
+  "company_id": "accuray",
+  "subsystem_type": "Patient Positioning",
+  "also_known_as": [
+    "RoboCouch Patient Positioning System",
+    "RoboCouch Patient Support System"
+  ],
+  "introduction_year": 2004,
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Accuray: CyberKnife System",
+      "url": "https://www.accuray.com/cyberknife/"
+    },
+    {
+      "caption": "FDA 510(k) K042146: RoboCouch Patient Support System (2004)",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K042146"
+    },
+    {
+      "caption": "JACMP (2019): Evaluation of Robotic Couch Tracking Systems",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6806475/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.accuray.com/wp-content/uploads/Cyberknife_hero-772x1024.png",
+      "site": "https://www.accuray.com/cyberknife/",
+      "caption": "CyberKnife S7 radiosurgery system with the 6-DOF RoboCouch patient positioning couch"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Next_generation_CyberKnife_Machine_in_India.jpg",
+      "site": "https://commons.wikimedia.org/wiki/File:Next_generation_CyberKnife_Machine_in_India.jpg",
+      "caption": "CyberKnife treatment room showing the robotic patient support couch and KUKA-mounted LINAC"
+    }
+  ],
+  "tags": [
+    "Motorized table",
+    "Autonomous motion",
+    "Commercial"
+  ],
+  "used_in": [
+    "accuray_cyberknife"
+  ],
+  "description": "RoboCouch is a 6-DOF serial-kinematic robotic patient positioning couch developed by [Accuray](/company/accuray) using [KUKA](/company/kuka) industrial robotic mechanics and cleared by the US FDA in September 2004 (510(k) K042146) for integration with the [CyberKnife](/robot/accuray_cyberknife) stereotactic radiosurgery system. Controlled from the treatment console under orthogonal X-ray image guidance, the couch executes automated translational (longitudinal, lateral, vertical) and rotational (roll, pitch, yaw) patient alignment without manual in-room adjustments. It has a stated repeatability of 0.1 mm (with independent static accuracy measurements below 0.24 mm across all three axes and peak translational speeds near 100 mm/s), a low-height seated patient-loading configuration, and a 227 kg (500 lb) patient capacity.",
+  "lifecycle": {
+    "status": "active",
+    "year": 2004,
+    "note": "FDA 510(k) cleared in September 2004 (K042146) and offered as the 6-DOF robotic treatment couch for CyberKnife.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K042146"
+  }
+}

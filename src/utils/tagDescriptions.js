@@ -5,7 +5,8 @@ export const categoryDescriptions = {
   "Percutaneous, Diagnostic & Radiosurgery": "Percutaneous needle/biopsy guidance, autonomous ultrasound/venipuncture, and robotic radiosurgery systems.",
   "Microsurgery & Ophthalmic": "High-motion-scaling open microsurgical and intraocular surgical platforms.",
   "Endovascular & Catheter": "Robotic guidewire and catheter manipulation systems for vascular interventions.",
-  "Simulation & Training": "Virtual-reality and haptic surgical training simulators."
+  "Simulation & Training": "Virtual-reality and haptic surgical training simulators.",
+  "Patient Positioning": "Standalone software-coordinated motorized and hinged surgical patient-positioning tables."
 };
 
 export const tagDescriptions = {

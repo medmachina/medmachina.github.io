@@ -16,7 +16,7 @@
   "linkedin_url": "https://www.linkedin.com/company/kukaglobal/",
   "opencorporates_url": "",
   "robots": [],
-  "description": "KUKA AG is an industrial automation and robotics manufacturer headquartered in Augsburg, Germany. In healthcare, KUKA produces the 7-axis [LBR Med](/oem/kuka_lbr_med) collaborative robot arm—integrated as an OEM manipulator by [eCential Robotics](/company/ecential_robotics), [ROPCA](/company/ropca) ([ARTHUR](/robot/ropca_arthur)), and [Andromeda Surgical](/company/andromeda_surgical) ([Beacon](/robot/andromeda_beacon))—as well as the high-payload 6-axis [KR QUANTEC HC](/oem/kuka_kr_quantec_hc) arm used in [Accuray](/company/accuray)'s [CyberKnife](/robot/accuray_cyberknife) radiosurgery system.",
+  "description": "KUKA AG is an industrial automation and robotics manufacturer headquartered in Augsburg, Germany. In healthcare, KUKA produces the 7-axis [LBR Med](/oem/kuka_lbr_med) collaborative robot arm—integrated as an OEM manipulator by [eCential Robotics](/company/ecential_robotics), [ROPCA](/company/ropca) ([ARTHUR](/robot/ropca_arthur)), and [Andromeda Surgical](/company/andromeda_surgical) ([Beacon](/robot/andromeda_beacon))—as well as the high-payload 6-axis [KR QUANTEC HC](/oem/kuka_kr_quantec_hc) arm and industrial robotic mechanics used in [Accuray](/company/accuray)'s [CyberKnife](/robot/accuray_cyberknife) radiosurgery system and [RoboCouch](/oem/accuray_robocouch) patient positioning couch.",
   "employee_count": "1000+",
   "patents": {
     "assignee_names": [

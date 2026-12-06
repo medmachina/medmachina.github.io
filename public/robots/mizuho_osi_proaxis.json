@@ -1,0 +1,113 @@
+{
+  "id": "mizuho_osi_proaxis",
+  "name": "ProAxis",
+  "categories": [
+    "Patient Positioning"
+  ],
+  "also_known_as": [
+    "ProAxis Spinal Surgery Table",
+    "Part #6988"
+  ],
+  "introduction_year": 2013,
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Mizuho OSI: ProAxis Spinal Surgery Table",
+      "url": "https://www.mizuhosi.com/product/proaxis/"
+    },
+    {
+      "caption": "Mizuho OSI: About Us",
+      "url": "https://www.mizuhosi.com/about-us/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.mizuhosi.com/wp-content/uploads/2020/03/standard_product_marquee_proaxis_hero1.png",
+      "site": "https://www.mizuhosi.com/product/proaxis/",
+      "caption": "Mizuho OSI ProAxis powered-hinge spinal surgery table"
+    },
+    {
+      "url": "https://www.mizuhosi.com/wp-content/uploads/2020/03/standard_product_marquee_proaxis_sub1-1.png",
+      "site": "https://www.mizuhosi.com/product/proaxis/",
+      "caption": "ProAxis carbon-fiber radiolucent open frame with articulated hinge"
+    },
+    {
+      "url": "https://www.mizuhosi.com/wp-content/uploads/2020/03/standard_product_marquee_proaxis_sub2-1.png",
+      "site": "https://www.mizuhosi.com/product/proaxis/",
+      "caption": "ProAxis spinal surgery table configured for intraoperative lumbar flexion and extension"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=Wj2NEQGo5p4",
+      "title": "ProAxis® Spinal Surgery Table by Mizuho OSI"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Motorized table",
+    "Open surgery"
+  ],
+  "usages": [
+    "Spine"
+  ],
+  "description": "ProAxis (Part #6988) is a software-coordinated, motorized spinal surgery table introduced in 2013 by [Mizuho OSI](/company/mizuho_osi) (Union City, California). Built around a powered radiolucent carbon-fiber hinged frame, the table couples pelvic flexion and extension (+35° flexion, -20° extension), vertical elevation (51–119 cm), and linear translation on the Torso Trolley chest slide so the lumbar surgical site remains at a constant height during intraoperative alignment and osteotomy closure. Additional motorized axes provide ±15° lateral tilt and 15°/20° Trendelenburg/reverse Trendelenburg across prone, supine, and lateral setups for patients up to 227 kg (500 lb), while preserving 360° C-arm and O-arm imaging access. Operated open-loop via the IntelliPendant hand controller with two programmable memory poses (without image-guided registration or robotic-arm coupling), ProAxis is regulated in the United States as a Class I 510(k)-exempt AC-powered operating table.",
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7343252/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12953608/",
+      "type": "commercial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Use of an Open-Frame Hinged Surgical Table to Restore Segmental Lumbar Lordosis After Posterior Column Osteotomy",
+      "url": "https://doi.org/10.14444/7042",
+      "year": 2020,
+      "journal": "International Journal of Spine Surgery",
+      "doi": "10.14444/7042",
+      "pmid": "32699753",
+      "citations": 0
+    },
+    {
+      "title": "Does A Hinged Operating Table Facilitate Sagittal Correction in Transforaminal Lumbar Interbody Fusion With Smith-Peterson Osteotomy? A Radiographic Analysis",
+      "url": "https://doi.org/10.1097/CORR.0000000000002910",
+      "year": 2024,
+      "journal": "Clinical Orthopaedics and Related Research",
+      "doi": "10.1097/CORR.0000000000002910",
+      "pmid": "38038970",
+      "citations": 4
+    },
+    {
+      "title": "Utilization of a mechanical hinge-powered operative table in thoracic spinal cord decompression and fusion: a report of two cases",
+      "url": "https://doi.org/10.21037/jss-25-36",
+      "year": 2025,
+      "journal": "Journal of Spine Surgery",
+      "doi": "10.21037/jss-25-36",
+      "pmid": "41089896",
+      "citations": 0
+    },
+    {
+      "title": "Passive surgical correction of rigid adult spine deformities to normative alignment and balance",
+      "url": "https://doi.org/10.1038/s41598-026-38840-w",
+      "year": 2026,
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-026-38840-w",
+      "pmid": "41663488",
+      "citations": 0
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2013,
+    "note": "Launched in 2013 and actively marketed by Mizuho OSI (Part #6988).",
+    "source_url": "https://www.mizuhosi.com/product/proaxis/"
+  }
+}

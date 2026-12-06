@@ -1,0 +1,14 @@
+{
+  "id": "baxter_intuitive",
+  "source": "baxter",
+  "target": "intuitive",
+  "type": "oem",
+  "subtype": "TruSystem 7000dV Integrated Table Motion OEM (da Vinci Xi & da Vinci 5)",
+  "year": 2016,
+  "note": "Supplies the TruSystem 7000dV (TS7000dV) motorized operating table—originally developed by Trumpf Medical (acquired by Hill-Rom in 2014 and Baxter in 2021)—wirelessly coupled to Intuitive's da Vinci Xi (FDA K151794, Jan 2016) and da Vinci 5 for real-time Integrated Table Motion.",
+  "sources": [
+    "https://pro.baxter.com/products/surgical-equipment-technologies/surgical-tables-positioning-accessories/ts7000dv-surgical-table",
+    "https://www.intuitive.com/en-us/products-and-services/da-vinci/integrated-table-motion",
+    "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K151794"
+  ]
+}

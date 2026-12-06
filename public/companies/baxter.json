@@ -1,0 +1,53 @@
+{
+  "id": "baxter",
+  "name": "Baxter",
+  "country": "United States",
+  "location": {
+    "city": "Deerfield, IL",
+    "lat": 42.1711,
+    "lng": -87.8445
+  },
+  "founded_year": 1931,
+  "company_type": "oem",
+  "employee_count": "1000+",
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Baxter Official Website",
+      "url": "https://www.baxter.com/"
+    },
+    {
+      "caption": "Baxter Pro: TS7000dV Surgical Table",
+      "url": "https://pro.baxter.com/products/surgical-equipment-technologies/surgical-tables-positioning-accessories/ts7000dv-surgical-table"
+    },
+    {
+      "caption": "Baxter Completes Acquisition of Hillrom (2021)",
+      "url": "https://www.baxter.com/baxter-newsroom/baxter-completes-acquisition-hillrom"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/baxter-healthcare/",
+  "opencorporates_url": "",
+  "robots": [],
+  "oem_subsystems": [
+    "baxter_trusystem_7000dv"
+  ],
+  "subsidiaries": [
+    "Hillrom",
+    "Trumpf Medical"
+  ],
+  "description": "Baxter International Inc. is a medical products manufacturer founded in 1931 and headquartered in Deerfield, Illinois, United States. In December 2021, Baxter acquired Hillrom—which had previously acquired German operating room equipment manufacturer Trumpf Medical (Saalfeld, Germany) in 2014—bringing the TruSystem surgical table portfolio under Baxter. Through this division, Baxter supplies the [TruSystem 7000dV](/oem/baxter_trusystem_7000dv) (TS7000dV) motorized operating table, paired wirelessly with [Intuitive](/company/intuitive)'s [da Vinci Xi](/robot/intuitive_da_vinci_Xi) and [da Vinci 5](/robot/intuitive_da_vinci_5) systems for Integrated Table Motion.",
+  "stock": {
+    "ticker": "NYSE: BAX",
+    "cnbc_symbol": "BAX",
+    "url": "https://finance.yahoo.com/quote/BAX/"
+  },
+  "patents": {
+    "assignee_names": [
+      "TRUMPF Medizin Systeme",
+      "Hill-Rom",
+      "Baxter International"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22TRUMPF+Medizin+Systeme%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22TRUMPF%20Medizin%20Systeme%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

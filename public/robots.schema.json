@@ -298,6 +298,10 @@
         {
           "const": "Simulation & Training",
           "description": "Virtual-reality and haptic surgical training simulators."
+        },
+        {
+          "const": "Patient Positioning",
+          "description": "Standalone software-coordinated motorized and hinged surgical patient-positioning tables."
         }
       ]
     },

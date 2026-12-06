@@ -3,7 +3,7 @@
     <h1 class="visually-hidden">OEM Subsystems</h1>
     <main class="container-fluid px-0 pt-1 pb-4">
       <p class="text-muted mb-3">
-        Non-clinical robotic arms, haptic master interfaces, optical and electromagnetic trackers, and visualization modules supplied by OEMs to surgical robotics manufacturers.
+        Non-clinical robotic arms, haptic master interfaces, optical and electromagnetic trackers, visualization modules, and robot-coupled patient-positioning tables supplied by OEMs to surgical robotics manufacturers.
       </p>
 
       <div class="row">
@@ -132,7 +132,7 @@
 
           <h2 class="h5 mb-2">OEM Suppliers</h2>
           <p class="small text-muted mb-2">
-            Companies supplying arms, haptics, tracking, or optics to clinical systems.
+            Companies supplying arms, haptics, tracking, optics, or patient positioning to clinical systems.
           </p>
           <ul class="list-group">
             <li
