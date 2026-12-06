@@ -84,7 +84,16 @@ const routes = [
     component: () => import('./components/MapView.vue'),
     meta: {
       title: 'Global Surgical Robotics Map | Med Machina',
-      description: 'Interactive world map of surgical robotics companies, ecosystem relationships, and regulatory market access over time.'
+      description: 'Interactive world map of surgical robotics companies, ecosystem relationships, and verified installations over time.'
+    }
+  },
+  {
+    path: '/updates',
+    name: 'Updates',
+    component: () => import('./components/UpdatesView.vue'),
+    meta: {
+      title: 'Updates & Recently Added | Med Machina',
+      description: 'Chronological feed of newly added medical robots, surgical robotics companies, regulatory updates, and site features on Med Machina.'
     }
   }
 ];

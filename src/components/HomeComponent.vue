@@ -281,6 +281,7 @@ const filteredItems = computed(() => {
       <h1 class="mb-0 me-3">Robots</h1>
       <router-link to="/companies" class="btn btn-outline-primary">Companies</router-link>
       <router-link to="/map" class="btn btn-outline-primary">Map</router-link>
+      <router-link to="/updates" class="btn btn-outline-primary">Updates</router-link>
       <router-link to="/publications" class="btn btn-outline-primary">Publications</router-link>
     </div>
     <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">

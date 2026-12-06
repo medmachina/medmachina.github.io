@@ -118,6 +118,7 @@ def generate_sitemap(robots_data, companies_data):
         {"loc": f"{BASE_URL}/", "lastmod": latest_overall_mod, "priority": "1.0", "changefreq": "daily"},
         {"loc": f"{BASE_URL}/companies", "lastmod": latest_company_mod, "priority": "0.8", "changefreq": "weekly"},
         {"loc": f"{BASE_URL}/map", "lastmod": latest_overall_mod, "priority": "0.8", "changefreq": "weekly"},
+        {"loc": f"{BASE_URL}/updates", "lastmod": latest_overall_mod, "priority": "0.8", "changefreq": "daily"},
         {"loc": f"{BASE_URL}/publications", "lastmod": get_file_lastmod(pubs_src), "priority": "0.8", "changefreq": "weekly"},
         {"loc": f"{BASE_URL}/contribute", "lastmod": get_file_lastmod(contribute_src), "priority": "0.5", "changefreq": "monthly"},
         {"loc": f"{BASE_URL}/links", "lastmod": get_file_lastmod(links_src), "priority": "0.5", "changefreq": "monthly"},
@@ -338,6 +339,12 @@ def prerender_dist(robots_data, companies_data):
             "title": "Global Surgical Robotics Map | Med Machina",
             "description": "Interactive world map of surgical robotics companies, ecosystem relationships, and regulatory market access over time.",
             "body": "<div class='container py-4'><h1>Global Surgical Robotics Map</h1><p>Interactive world map of surgical robotics companies, ecosystem links, and regulatory market clearances over time.</p></div>"
+        },
+        {
+            "path": "updates",
+            "title": "Updates & Recently Added | Med Machina",
+            "description": "Chronological feed of newly added medical robots, surgical robotics companies, regulatory updates, and site features on Med Machina.",
+            "body": "<div class='container py-4'><h1>Updates</h1><p>Chronological log of newly added surgical robots, company profiles, regulatory updates, and site features.</p></div>"
         },
         {
             "path": "publications",

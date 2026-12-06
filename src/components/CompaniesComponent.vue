@@ -5,6 +5,7 @@
         <h1 class="mb-0 me-3">Companies</h1>
         <router-link to="/" class="btn btn-outline-primary">Robots</router-link>
         <router-link to="/map" class="btn btn-outline-primary">Map</router-link>
+        <router-link to="/updates" class="btn btn-outline-primary">Updates</router-link>
         <router-link to="/publications" class="btn btn-outline-primary">Publications</router-link>
       </div>
       <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">

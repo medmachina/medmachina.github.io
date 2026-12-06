@@ -6,6 +6,7 @@
         <router-link to="/" class="btn btn-outline-primary">Robots</router-link>
         <router-link to="/companies" class="btn btn-outline-primary">Companies</router-link>
         <router-link to="/map" class="btn btn-outline-primary">Map</router-link>
+        <router-link to="/updates" class="btn btn-outline-primary">Updates</router-link>
       </div>
       <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">
         <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
