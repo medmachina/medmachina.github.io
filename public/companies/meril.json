@@ -1,0 +1,52 @@
+{
+  "id": "meril",
+  "name": "Meril Life Sciences",
+  "country": "India",
+  "location": {
+    "city": "Vapi",
+    "lat": 20.3893,
+    "lng": 72.9106
+  },
+  "urls": [
+    {
+      "caption": "Meril Life Sciences",
+      "url": "https://www.merillife.com/"
+    },
+    {
+      "caption": "Meril Surgical Robots",
+      "url": "https://www.merillife.com/our-products/surgical-robots"
+    },
+    {
+      "caption": "MIZZO Surgical Robotics",
+      "url": "https://www.mizzo.ai/"
+    },
+    {
+      "caption": "MISSO Orthopedic Robotics",
+      "url": "https://www.misso.ai/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/meril/",
+  "opencorporates_url": "",
+  "robots": [
+    "meril_misso",
+    "meril_mizzo_endo_4000",
+    "meril_mizzo_orion"
+  ],
+  "subsidiaries": [
+    "Meril Healthcare",
+    "Meril Endo Surgery",
+    "Merai Newage"
+  ],
+  "description": "Meril Life Sciences is a medical device manufacturer founded in 2006 as part of the Bilakhia Group and headquartered in Vapi, Gujarat, India, producing vascular, orthopedic, endosurgery, and diagnostic devices alongside surgical robots. Meril entered surgical robotics in India through distribution agreements, including a 2020 deal with [Curexo](/company/curexo) for the [CUVIS-joint](/robot/curexo_cuvis_joint) arthroplasty robot, distribution of the handheld HandX laparoscopic instrument, and an agreement with [Momentis Surgical](/company/momentis_surgical) to market the [Anovo](/robot/momentis_anovo) single-access system as Mizzo Flex SA. The company later introduced its own branded systems: the [MISSO](/robot/meril_misso) knee arthroplasty robot (2024), the [Mizzo Endo 4000](/robot/meril_mizzo_endo_4000) single-cart soft-tissue robot (2025), and the [Mizzo Orion](/robot/meril_mizzo_orion) modular multi-cart soft-tissue robot (2026).",
+  "employee_count": "5000+",
+  "patents": {
+    "assignee_names": [
+      "Meril Life Sciences",
+      "Meril Healthcare"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Meril+Life+Sciences%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Meril%20Life%20Sciences%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "founded_year": 2006,
+  "db_added": "2026-12-05"
+}

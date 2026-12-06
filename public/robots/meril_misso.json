@@ -1,0 +1,120 @@
+{
+  "id": "meril_misso",
+  "name": "MISSO",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "db_added": "2026-12-05",
+  "introduction_year": 2024,
+  "also_known_as": [
+    "MISSO Robotic System",
+    "MISSO Joint Robotic System"
+  ],
+  "urls": [
+    {
+      "caption": "Meril: MISSO Robotic System",
+      "url": "https://www.merillife.com/our-products/surgical-robots/misso-robotic-system-surgical-robots"
+    },
+    {
+      "caption": "MISSO Product Site",
+      "url": "https://www.misso.ai/"
+    },
+    {
+      "caption": "The Robot Report: MISSO launch",
+      "url": "https://www.therobotreport.com/meril-says-misso-robot-simplifies-orthopedic-surgeries/"
+    },
+    {
+      "caption": "ETHealthworld: MISSO launch",
+      "url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-indigenously-developed-surgical-robot-misso-for-knee-replacement-surgeries/111139516"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://strapi.merillife.com/uploads/Misso_600_X_600_d3c0434030_4cc5fae21a.png",
+      "site": "https://www.merillife.com/our-products/surgical-robots/misso-robotic-system-surgical-robots",
+      "caption": "MISSO 6-axis orthopedic robotic arm cart and optical tracking vision cart"
+    },
+    {
+      "url": "https://www.therobotreport.com/wp-content/uploads/2024/06/meril-surgical-robot-misso-768x499-1.png",
+      "site": "https://www.therobotreport.com/meril-says-misso-robot-simplifies-orthopedic-surgeries/",
+      "caption": "MISSO robotic system for total knee arthroplasty"
+    },
+    {
+      "url": "https://strapi.merillife.com/uploads/misso3_1_626d6f68d2.jpg",
+      "site": "https://www.merillife.com/our-products/surgical-robots/misso-robotic-system-surgical-robots",
+      "caption": "MISSO orthopedic joint replacement platform"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=acEk7WaI7YU",
+      "title": "Be a part of the surgical revolution with Meril's MISSO"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Wfs_TtHKpho",
+      "title": "Role of MISSO Robotics in knee replacement procedures"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pr-Yq9P28pU",
+      "title": "Inside India's Next-Gen Robotic Surgery | Active robotics in Action"
+    }
+  ],
+  "tags": [
+    "Open surgery",
+    "Commercial",
+    "Single patient cart",
+    "Robotic arm",
+    "Optical navigation",
+    "Semi-autonomous"
+  ],
+  "usages": [
+    "Knee"
+  ],
+  "description": "MISSO is an orthopedic surgical robot for total knee arthroplasty (TKA) developed in India by [Meril Life Sciences](/company/meril) and launched in June 2024. The CT-based system pairs a mobile cart carrying a 6-axis articulated arm (using burr, saw guide, and drill attachments for femoral and tibial bone cuts) with a navigation cart housing an NDI Polaris optical tracker and touchscreen display. Preoperative CT scans are used for 3D bone segmentation and implant planning, with intraoperative gap-balancing adjustments before bone resection. Cleared by India's CDSCO, MISSO was evaluated in a 2026 multicenter clinical study of 102 patients (116 knees) and exceeded 50 installations in India by early 2025.",
+  "regulatory": [
+    {
+      "body": "CDSCO",
+      "year": 2024,
+      "url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-indigenously-developed-surgical-robot-misso-for-knee-replacement-surgeries/111139516",
+      "last_verified": "2026-12-05"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "IN",
+      "year": 2024,
+      "url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-indigenously-developed-surgical-robot-misso-for-knee-replacement-surgeries/111139516",
+      "type": "commercial"
+    }
+  ],
+  "units_deployed": {
+    "count": 50,
+    "source_url": "https://www.newindianexpress.com/business/press-releases/2025/Feb/06/meril-hosts-robotic-innovation-summit-ris-in-vapi-a-major-milestone-in-indias-leap-to-adopt-surgical-robotics"
+  },
+  "publications": [
+    {
+      "title": "Accuracy, safety, and early clinical outcomes of the MISSO™ robotic system in total knee arthroplasty: a prospective, multicenter, single-arm study",
+      "url": "https://doi.org/10.1007/s11701-026-04286-5",
+      "year": 2026,
+      "journal": "Journal of Robotic Surgery",
+      "doi": "10.1007/s11701-026-04286-5",
+      "pmid": "43130861",
+      "citations": 0
+    },
+    {
+      "title": "Personalized Alignment Strategies and the Need for Customization in Total Knee Arthroplasty: The Role of MISSO Joint Robotic System",
+      "url": "https://doi.org/10.13107/jocr.2025.v15.i08.5862",
+      "year": 2025,
+      "journal": "Journal of Orthopaedic Case Reports",
+      "doi": "10.13107/jocr.2025.v15.i08.5862",
+      "pmid": "40786758",
+      "citations": 4
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2024,
+    "note": "Launched commercially in India in June 2024 following CDSCO approval.",
+    "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-indigenously-developed-surgical-robot-misso-for-knee-replacement-surgeries/111139516"
+  }
+}

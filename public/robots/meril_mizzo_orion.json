@@ -1,0 +1,77 @@
+{
+  "id": "meril_mizzo_orion",
+  "name": "Mizzo Orion",
+  "categories": [
+    "RAMIS"
+  ],
+  "db_added": "2026-12-05",
+  "introduction_year": 2026,
+  "also_known_as": [
+    "MIZZO ORION"
+  ],
+  "urls": [
+    {
+      "caption": "Meril: MIZZO ORION",
+      "url": "https://www.merillife.com/our-products/surgical-robots/mizzo-orion"
+    },
+    {
+      "caption": "MIZZO: MIZZO ORION",
+      "url": "https://www.mizzo.ai/products-services/mizzo-orion"
+    },
+    {
+      "caption": "BioSpectrum India: MIZZO ORION launch",
+      "url": "https://www.biospectrumindia.com/news/93/28936/india-takes-its-next-step-towards-democratising-robotic-surgery-with-merils-mizzo-orion-launch.html"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://strapi.merillife.com/uploads/MIZZO_ORION_overview_dk_copy_0d223a6255.png",
+      "site": "https://www.merillife.com/our-products/surgical-robots/mizzo-orion",
+      "caption": "Mizzo Orion modular robotic arm carts, open console, and vision cart"
+    },
+    {
+      "url": "https://www.biospectrumindia.com/uploads/articles/picture_mizzo_orion-28936.jpeg",
+      "site": "https://www.biospectrumindia.com/news/93/28936/india-takes-its-next-step-towards-democratising-robotic-surgery-with-merils-mizzo-orion-launch.html",
+      "caption": "Mizzo Orion surgical robotic system launch presentation"
+    },
+    {
+      "url": "https://strapi.merillife.com/uploads/banner_copy_2_373c7f0d50.jpg",
+      "site": "https://www.merillife.com/our-products/surgical-robots/mizzo-orion",
+      "caption": "Mizzo Orion system view"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=lj7T-bhYTXc",
+      "title": "MIZZO ORION Launch | The Next Era of Soft Tissue Surgical Robotics | Meril"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ySdErwzuVMc",
+      "title": "MIZZO ORION Teaser | A New Frontier in Surgical Robotics"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Multiple patient carts",
+    "Multiple ports",
+    "3+ instruments",
+    "Open console",
+    "Stereo display",
+    "Stereo endoscope",
+    "Wristed instruments",
+    "Commercial"
+  ],
+  "usages": [
+    "Abdominal",
+    "Urological",
+    "Gynecological",
+    "Thoracic"
+  ],
+  "description": "Mizzo Orion is a modular multiport teleoperated soft-tissue surgical robot introduced by [Meril Life Sciences](/company/meril) in December 2026 alongside its single-cart [Mizzo Endo 4000](/robot/meril_mizzo_endo_4000). The system consists of separate mobile robotic arm carts, an open surgeon console, and a 3D vision cart. Each arm cart includes motorized height adjustment and a bedside touchscreen for positioning, allowing teams to vary arm count and placement around the operating table. The open console pairs a stereoscopic display with hand controllers, foot-pedal switching, and procedure activity logging, while the vision cart supports 3D endoscopy, ICG fluorescence imaging, and monopolar and bipolar electrosurgical instruments for general, urologic, gynecologic, thoracic, and oncologic procedures. At launch, the system is marketed in India.",
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Unveiled and launched in India in December 2026.",
+    "source_url": "https://www.biospectrumindia.com/news/93/28936/india-takes-its-next-step-towards-democratising-robotic-surgery-with-merils-mizzo-orion-launch.html"
+  }
+}

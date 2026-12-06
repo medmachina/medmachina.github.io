@@ -1,0 +1,13 @@
+{
+  "id": "momentis_surgical_meril",
+  "source": "momentis_surgical",
+  "target": "meril",
+  "type": "collaboration",
+  "subtype": "India Distribution (Anovo / Mizzo Flex SA)",
+  "year": 2025,
+  "note": "Meril Life Sciences markets and distributes Momentis Surgical's Anovo single-access robotic platform in assigned territories under the Mizzo Flex SA brand name, with underlying intellectual property retained by Momentis Surgical.",
+  "sources": [
+    "https://www.merillife.com/our-products/surgical-robots/mizzo-flex-sa-robotics",
+    "https://www.mizzo.ai/products-services/mizzo-flex-sa"
+  ]
+}

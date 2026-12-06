@@ -1,0 +1,109 @@
+{
+  "id": "meril_mizzo_endo_4000",
+  "name": "Mizzo Endo 4000",
+  "categories": [
+    "RAMIS"
+  ],
+  "db_added": "2026-12-05",
+  "introduction_year": 2025,
+  "also_known_as": [
+    "MIZZO Endo 4000",
+    "MIZZO ENDO 4000"
+  ],
+  "urls": [
+    {
+      "caption": "Meril: MIZZO Endo 4000",
+      "url": "https://www.merillife.com/our-products/surgical-robots/mizzo-endo-4000"
+    },
+    {
+      "caption": "MIZZO: MIZZO Endo 4000",
+      "url": "https://www.mizzo.ai/products-services/mizzo-endo-4000"
+    },
+    {
+      "caption": "Meril: MIZZO Endo 4000 Brochure (PDF)",
+      "url": "https://strapi.merillife.com/uploads/A4_Brochure_MIZZO_Endo_4000_New_Meril_Logo_6_8_2025_1_c0d580e11d.pdf"
+    },
+    {
+      "caption": "ETHealthworld: Mizzo Endo 4000 launch",
+      "url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-mizzo-endo-4000-indias-advanced-soft-tissue-surgical-robot-with-ai-and-5g-telesurgery/124048887"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://strapi.merillife.com/uploads/Mizzo_1440_768_1_db338fdc5b.jpg",
+      "site": "https://www.merillife.com/our-products/surgical-robots/mizzo-endo-4000",
+      "caption": "Mizzo Endo 4000 patient cart, open surgeon console, and vision cart"
+    },
+    {
+      "url": "https://strapi.merillife.com/uploads/home_Endo_3478a1ade7.png",
+      "site": "https://www.merillife.com/our-products/surgical-robots/mizzo-endo-4000",
+      "caption": "Mizzo Endo 4000 surgical robotic system"
+    },
+    {
+      "url": "https://strapi.merillife.com/uploads/New_Project_6_9fd207cfd4.png",
+      "site": "https://www.merillife.com/our-products/surgical-robots/mizzo-endo-4000",
+      "caption": "Mizzo Endo 4000 system overview"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=9yAIR6EkRc0",
+      "title": "Mizzo Endo 4000: Advancing Robotic Surgery in Practice"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IEExG_6WMUo",
+      "title": "Meril Stream with Mizzo Endo 4000 | Connected Learning for Better Surgical Outcomes"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Single patient cart",
+    "Multiple ports",
+    "3+ instruments",
+    "Open console",
+    "Stereo display",
+    "Stereo endoscope",
+    "Wristed instruments",
+    "Commercial"
+  ],
+  "usages": [
+    "Abdominal",
+    "Urological",
+    "Gynecological",
+    "Thoracic"
+  ],
+  "description": "Mizzo Endo 4000 is a multiport teleoperated soft-tissue surgical robot launched in India in September 2025 by [Meril Life Sciences](/company/meril) (registered clinically under subsidiary Merai Newage Pvt. Ltd.), preceding the modular [Mizzo Orion](/robot/meril_mizzo_orion). It combines a single boom-mounted mobile patient cart with wristed robotic arms, laser-assisted docking, and collision monitoring; an open surgeon console with a 3D-HD display, motion scaling, tremor filtering, and foot pedals; and a vision cart supporting 3D-4K endoscopy, ICG fluorescence imaging, and video recording. Cleared by India's CDSCO, the system was evaluated in a 2026 single-center clinical study of 72 patients in New Delhi across general, gynecologic, urologic, and oncologic procedures.",
+  "regulatory": [
+    {
+      "body": "CDSCO",
+      "year": 2025,
+      "url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-mizzo-endo-4000-indias-advanced-soft-tissue-surgical-robot-with-ai-and-5g-telesurgery/124048887",
+      "last_verified": "2026-12-05"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "IN",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42726349/",
+      "type": "clinical_trial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Initial experience with the MIZZO ENDO 4000 robotic surgical system: a prospective, single-center, multi-specialty study",
+      "url": "https://doi.org/10.1007/s11701-026-03948-8",
+      "year": 2026,
+      "journal": "Journal of Robotic Surgery",
+      "doi": "10.1007/s11701-026-03948-8",
+      "pmid": "42726349",
+      "citations": 0
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Unveiled and launched in India in September 2025 with CDSCO clearance.",
+    "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-mizzo-endo-4000-indias-advanced-soft-tissue-surgical-robot-with-ai-and-5g-telesurgery/124048887"
+  }
+}
