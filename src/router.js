@@ -95,6 +95,29 @@ const routes = [
       title: 'Updates & Recently Added | Med Machina',
       description: 'Chronological feed of newly added medical robots, surgical robotics companies, regulatory updates, and site features on Med Machina.'
     }
+  },
+  {
+    path: '/resources',
+    name: 'Resources',
+    component: () => import('./components/ResourcesView.vue'),
+    meta: {
+      title: 'Resources | Med Machina',
+      description: 'OEM subsystems, curated medical robotics publications, external registries and links, contribution guidelines, and site disclaimer.'
+    }
+  },
+  {
+    path: '/oem',
+    name: 'OemSubsystems',
+    component: () => import('./components/OemView.vue'),
+    meta: {
+      title: 'OEM Subsystems & Supply Chain | Med Machina',
+      description: 'Robotic arms, haptic master interfaces, optical and electromagnetic trackers, and visualization modules supplied by OEMs to surgical robotics manufacturers.'
+    }
+  },
+  {
+    path: '/oem/:id',
+    name: 'OemDetail',
+    component: () => import('./components/OemDetail.vue')
   }
 ];
 

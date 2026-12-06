@@ -1,0 +1,39 @@
+{
+  "id": "ndi_aurora",
+  "name": "Aurora",
+  "company_id": "ndi",
+  "subsystem_type": "Electromagnetic Tracker",
+  "also_known_as": [
+    "Aurora X2"
+  ],
+  "introduction_year": 2001,
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "NDI: Aurora Electromagnetic Tracking",
+      "url": "https://www.ndigital.com/aurora/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.ndigital.com/wp-content/uploads/2025/06/Aurora-X2_6.jpg",
+      "site": "https://www.ndigital.com/aurora/",
+      "caption": "NDI Aurora X2 electromagnetic tracking system"
+    },
+    {
+      "url": "https://www.ndigital.com/wp-content/uploads/2020/08/Aurora-FG-TT-1.jpg",
+      "site": "https://www.ndigital.com/aurora/",
+      "caption": "NDI Aurora tabletop field generator"
+    },
+    {
+      "url": "https://www.ndigital.com/wp-content/uploads/2026/03/Aurora_Sensor_2_1.jpg",
+      "site": "https://www.ndigital.com/aurora/",
+      "caption": "Miniature electromagnetic tracking sensor coils"
+    }
+  ],
+  "tags": [
+    "Electromagnetic tracking",
+    "Commercial"
+  ],
+  "description": "Aurora is an electromagnetic (EM) tracking subsystem developed by [NDI (Northern Digital)](/company/ndi) since 2001 for medical navigation without line-of-sight requirements. A tabletop or planar magnetic field generator tracks miniature 5-DOF and 6-DOF sensor coils embedded inside flexible instruments such as catheters, guidewires, biopsy needles, and bronchoscopes during interventional, endoluminal, and research robotic procedures."
+}

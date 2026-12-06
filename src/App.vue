@@ -10,7 +10,7 @@
       <br />
       Last updated {{ commitDate }}
       <br />
-      {{ nbCompanies }} companies, {{ nbSystems }} systems
+      {{ nbCompanies }} companies, {{ nbSystems }} systems, {{ nbOem }} OEM subsystems
     </p>
   </footer>
 </template>
@@ -23,20 +23,25 @@ import DisclaimerModal from './components/DisclaimerModal.vue';
 const commitDate = __COMMIT_DATE__;
 const nbCompanies = ref('…');
 const nbSystems = ref('…');
+const nbOem = ref('…');
 
 onMounted(async () => {
   try {
-    const [companiesRes, robotsRes] = await Promise.all([
+    const [companiesRes, robotsRes, oemRes] = await Promise.all([
       fetch('/companies.json'),
       fetch('/robots.json'),
+      fetch('/oem.json'),
     ]);
     const companies = await companiesRes.json();
     const robots = await robotsRes.json();
-    nbCompanies.value = companies.length;
+    const oem = oemRes.ok ? await oemRes.json() : [];
+    nbCompanies.value = companies.filter(c => c.company_type !== 'oem').length;
     nbSystems.value = robots.length;
+    nbOem.value = oem.length;
   } catch (e) {
     nbCompanies.value = '?';
     nbSystems.value = '?';
+    nbOem.value = '?';
   }
 });
 

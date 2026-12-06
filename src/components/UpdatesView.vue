@@ -3,7 +3,7 @@
     <h1 class="visually-hidden">Updates</h1>
     <main class="container-fluid px-0 pt-1 pb-4">
       <p class="text-muted mb-3">
-        Chronological log of newly added surgical robots, company profiles, targeted dataset updates, and site features.
+        Chronological log of newly added clinical systems, company profiles, OEM subsystems, targeted dataset updates, and site features.
       </p>
 
       <!-- Filter Pills & Search -->
@@ -88,7 +88,7 @@
                         {{ item.title }}
                       </span>
 
-                      <span v-if="item.kind === 'new_robot' && item.company_name" class="small text-muted">
+                      <span v-if="(item.kind === 'new_robot' || item.kind === 'new_oem') && item.company_name" class="small text-muted">
                         by
                         <router-link v-if="item.company_route" :to="item.company_route">
                           {{ item.company_name }}
@@ -207,7 +207,7 @@ watch(searchQuery, () => {
 });
 
 const kindCounts = computed(() => {
-  const counts = { all: updates.value.length, new_robot: 0, new_company: 0, data_update: 0, site_feature: 0 };
+  const counts = { all: updates.value.length, new_robot: 0, new_company: 0, new_oem: 0, data_update: 0, site_feature: 0 };
   for (const item of updates.value) {
     if (item.kind in counts) counts[item.kind] += 1;
   }
@@ -216,8 +216,9 @@ const kindCounts = computed(() => {
 
 const filterTabs = computed(() => [
   { value: 'all', label: 'All', count: kindCounts.value.all },
-  { value: 'new_robot', label: 'New Robots', count: kindCounts.value.new_robot },
+  { value: 'new_robot', label: 'New Systems', count: kindCounts.value.new_robot },
   { value: 'new_company', label: 'New Companies', count: kindCounts.value.new_company },
+  { value: 'new_oem', label: 'OEM Subsystems', count: kindCounts.value.new_oem },
   { value: 'data_update', label: 'Data Updates', count: kindCounts.value.data_update },
   { value: 'site_feature', label: 'Site Features', count: kindCounts.value.site_feature },
 ]);
@@ -261,8 +262,9 @@ const groupedVisibleUpdates = computed(() => {
 
 function kindLabel(kind) {
   switch (kind) {
-    case 'new_robot': return 'New Robot';
+    case 'new_robot': return 'New System';
     case 'new_company': return 'New Company';
+    case 'new_oem': return 'OEM Subsystem';
     case 'data_update': return 'Data Update';
     case 'site_feature': return 'Site Feature';
     default: return 'Update';
@@ -273,6 +275,7 @@ function kindBadgeClass(kind) {
   switch (kind) {
     case 'new_robot': return 'bg-success';
     case 'new_company': return 'bg-primary';
+    case 'new_oem': return 'bg-secondary';
     case 'data_update': return 'bg-warning text-dark';
     case 'site_feature': return 'badge-feature';
     default: return 'bg-secondary';

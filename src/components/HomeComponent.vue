@@ -276,7 +276,7 @@ const filteredItems = computed(() => {
 </style>
 
 <template>
-  <h1 class="visually-hidden">Robots</h1>
+  <h1 class="visually-hidden">Systems</h1>
   <main class="container-fluid pt-1 pb-4">
     <!-- Category Pill Bar -->
     <nav v-if="allCategories.length" class="mb-3" aria-label="Robot categories">

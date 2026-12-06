@@ -1,0 +1,12 @@
+{
+  "id": "ndi_stryker",
+  "source": "ndi",
+  "target": "stryker",
+  "type": "oem",
+  "subtype": "Polaris Optical Tracker OEM (Mako)",
+  "year": 2006,
+  "note": "Stryker's Mako orthopedic robotic-arm platform integrates NDI Polaris optical tracking cameras to track bone-mounted reference arrays and end-effector position.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5717071/"
+  ]
+}

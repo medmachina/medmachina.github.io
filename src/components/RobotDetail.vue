@@ -40,6 +40,18 @@
             <span v-if="unitsDeployedInfo.count">({{ unitsDeployedInfo.count.toLocaleString() }} units)</span>
             <a v-if="unitsDeployedInfo.source_url" :href="unitsDeployedInfo.source_url" target="_blank" rel="noopener noreferrer" class="ms-2 small text-muted">(source)</a>
           </p>
+          <p v-if="integratedOemSubsystems.length > 0" class="mb-2 d-flex flex-wrap align-items-center gap-2">
+            <strong>OEM Subsystems:</strong>
+            <router-link
+              v-for="oem in integratedOemSubsystems"
+              :key="oem.id"
+              :to="`/oem/${oem.id}`"
+              class="badge bg-warning text-dark text-decoration-none"
+              :title="`${oem.subsystem_type} by ${getOemSupplierName(oem.company_id)}`"
+            >
+              {{ oem.name }} ({{ oem.subsystem_type }})
+            </router-link>
+          </p>
           <p v-if="filteredProject.db_added" class="mb-2 text-muted" style="font-size:0.85em;">
             Added to MedMachina: {{ filteredProject.db_added }}
           </p>
@@ -267,6 +279,7 @@ import { getCountryName } from '../utils/countryCodes.js';
 const route = useRoute();
 const router = useRouter();
 const allRobots = ref([]);
+const allOem = ref([]);
 const project = ref(null);
 const companies = ref([]);
 const invalidPhotoUrls = ref(new Set()); // Set to store invalid image URLs
@@ -295,6 +308,10 @@ const projectUsages = computed(() => {
 function selectRobotById(id) {
   invalidPhotoUrls.value = new Set();
   project.value = allRobots.value.find(p => String(p.id) === String(id)) || null;
+  if (!project.value && allOem.value.some(o => String(o.id) === String(id))) {
+    router.replace(`/oem/${id}`);
+    return;
+  }
 
   // Update SEO Meta Tags & Structured Data
   if (project.value) {
@@ -336,14 +353,29 @@ watch(() => route.params.id, (newId) => {
 });
 
 onMounted(async () => {
-  const [resRobots, resCompanies] = await Promise.all([
+  const [resRobots, resCompanies, resOem] = await Promise.all([
     fetch('/robots.json'),
-    fetch('/companies.json')
+    fetch('/companies.json'),
+    fetch('/oem.json')
   ]);
   allRobots.value = await resRobots.json();
   companies.value = await resCompanies.json();
+  if (resOem.ok) {
+    allOem.value = await resOem.json();
+  }
   selectRobotById(route.params.id);
 });
+
+const integratedOemSubsystems = computed(() => {
+  if (!project.value?.id || !allOem.value.length) return [];
+  return allOem.value.filter(
+    o => Array.isArray(o.used_in) && o.used_in.includes(project.value.id)
+  );
+});
+
+function getOemSupplierName(companyId) {
+  return companies.value.find(c => c.id === companyId)?.name || companyId;
+}
 
 const projectPublications = computed(() => {
   if (!project.value?.publications) return [];

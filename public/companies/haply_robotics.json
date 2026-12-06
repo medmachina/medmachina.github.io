@@ -15,10 +15,8 @@
   ],
   "linkedin_url": "https://www.linkedin.com/company/haplyrobotics",
   "opencorporates_url": "https://opencorporates.com/companies/ca/10656151",
-  "robots": [
-    "haply_inverse3"
-  ],
-  "description": "Haply Robotics is a haptic technology company founded in 2018 in Montreal, Quebec, Canada. The company develops the [Inverse3](/robot/haply_inverse3) portable desktop force-feedback haptic controller for surgical simulation, medical training, and teleoperation research.",
+  "robots": [],
+  "description": "Haply Robotics is a haptic technology company founded in 2018 in Montreal, Quebec, Canada. The company develops the [Inverse3](/oem/haply_inverse3) portable desktop force-feedback haptic controller for surgical simulation, medical training, and teleoperation research.",
   "employee_count": "10-50",
   "patents": {
     "assignee_names": [
@@ -28,5 +26,9 @@
     "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Haply%20Robotics%22&s=_score&d=%2B&p=0&n=50"
   },
   "founded_year": 2018,
-  "db_added": "2025-11-05"
+  "db_added": "2025-11-05",
+  "company_type": "oem",
+  "oem_subsystems": [
+    "haply_inverse3"
+  ]
 }

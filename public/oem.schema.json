@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://medmachina.github.io/schemas/oem.schema.json",
+  "title": "OEM Surgical Robotics Subsystems Dataset",
+  "$defs": {
+    "UrlEntry": {
+      "type": "object",
+      "required": ["caption", "url"],
+      "properties": {
+        "caption": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "archive_url": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "Wayback Machine or web archive snapshot URL."
+        }
+      },
+      "additionalProperties": false
+    },
+    "PhotoEntry": {
+      "type": "object",
+      "required": ["url"],
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "site": { "type": "string", "format": "uri" },
+        "caption": { "type": "string" },
+        "archive_url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    },
+    "VideoEntry": {
+      "type": "object",
+      "required": ["url"],
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "title": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "SubsystemType": {
+      "oneOf": [
+        {
+          "const": "Robotic Arm",
+          "description": "Medical-ready serial or collaborative manipulator arms integrated into surgical platforms."
+        },
+        {
+          "const": "Haptic Master",
+          "description": "Force-feedback and desktop master interfaces integrated into teleoperated surgical consoles."
+        },
+        {
+          "const": "Optical Tracker",
+          "description": "Infrared stereoscopic optical tracking systems providing real-time 6-DOF pose measurement for surgical navigation."
+        },
+        {
+          "const": "Electromagnetic Tracker",
+          "description": "Line-of-sight-free electromagnetic tracking subsystems for catheters, needles, and flexible endoscopes."
+        },
+        {
+          "const": "3D Optics & Vision",
+          "description": "Stereoscopic endoscopic optics, camera heads, and visualization modules supplied to surgical robot OEMs."
+        }
+      ]
+    },
+    "LifecycleEntry": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["active", "discontinued", "development_halted", "premarket"]
+        },
+        "year": {
+          "type": ["integer", "null"],
+          "minimum": 1900,
+          "maximum": 2100
+        },
+        "note": { "type": "string" },
+        "source_url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "company_id", "subsystem_type"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_.&]+$",
+        "description": "Unique OEM subsystem identifier (snake_case slug matching filename)."
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "company_id": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_.&]+$",
+        "description": "Supplier company ID matching public/companies/<company_id>.json."
+      },
+      "subsystem_type": {
+        "$ref": "#/$defs/SubsystemType"
+      },
+      "also_known_as": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "introduction_year": {
+        "type": ["integer", "null"],
+        "minimum": 1900,
+        "maximum": 2100
+      },
+      "db_added": {
+        "type": ["string", "null"],
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "description": {
+        "type": "string"
+      },
+      "urls": {
+        "type": "array",
+        "items": { "$ref": "#/$defs/UrlEntry" }
+      },
+      "photos": {
+        "type": "array",
+        "items": { "$ref": "#/$defs/PhotoEntry" }
+      },
+      "videos": {
+        "type": "array",
+        "items": { "$ref": "#/$defs/VideoEntry" },
+        "maxItems": 4
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "uniqueItems": true
+      },
+      "used_in": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.&]+$"
+        },
+        "uniqueItems": true,
+        "description": "List of clinical robot IDs in public/robots/ confirmed to integrate this OEM subsystem."
+      },
+      "lifecycle": {
+        "$ref": "#/$defs/LifecycleEntry"
+      }
+    }
+  }
+}

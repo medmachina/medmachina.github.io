@@ -1,0 +1,53 @@
+{
+  "id": "ndi_polaris",
+  "name": "Polaris",
+  "company_id": "ndi",
+  "subsystem_type": "Optical Tracker",
+  "also_known_as": [
+    "Polaris Spectra",
+    "Polaris Vicra",
+    "Polaris Vega",
+    "Polaris Lyra"
+  ],
+  "introduction_year": 1996,
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "NDI: Polaris Optical Tracking",
+      "url": "https://www.ndigital.com/polaris/"
+    },
+    {
+      "caption": "NDI: CUREXO Case Study",
+      "url": "https://www.ndigital.com/case-study/unlocking-orthopaedic-innovation/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.ndigital.com/wp-content/uploads/2026/05/Perfect-Vega-XT.jpg",
+      "site": "https://www.ndigital.com/polaris/",
+      "caption": "NDI Polaris Vega XT optical tracking camera"
+    },
+    {
+      "url": "https://www.ndigital.com/wp-content/uploads/2026/05/Perfect-Lyra.jpg",
+      "site": "https://www.ndigital.com/polaris/",
+      "caption": "NDI Polaris Lyra optical tracking camera"
+    },
+    {
+      "url": "https://www.ndigital.com/wp-content/uploads/2026/03/Kuka-Vega-Blue.jpg",
+      "site": "https://www.ndigital.com/polaris/",
+      "caption": "NDI Polaris Vega tracking an articulated robotic arm"
+    }
+  ],
+  "tags": [
+    "Optical navigation",
+    "Commercial"
+  ],
+  "used_in": [
+    "curexo_cuvis_joint",
+    "curexo_cuvis_spine",
+    "meril_misso",
+    "stryker_mako",
+    "tinavi_tirobot_elite"
+  ],
+  "description": "Polaris is a family of near-infrared stereoscopic optical tracking systems developed by [NDI (Northern Digital)](/company/ndi) since 1996, spanning the Spectra, Vicra, Vega (ST, VT, XT), and Lyra models. Using dual infrared cameras to track passive retroreflective marker spheres or active infrared LEDs, Polaris computes real-time 6-DOF pose measurements of surgical tools, robot end-effectors, and bone-mounted reference frames. It is widely integrated as an OEM navigation subsystem in orthopedic, spine, and cranial robotic platforms, including [Stryker](/company/stryker)'s [Mako](/robot/stryker_mako), [Curexo](/company/curexo)'s [CUVIS-joint](/robot/curexo_cuvis_joint) and [CUVIS-spine](/robot/curexo_cuvis_spine), [TINAVI](/company/tinavi)'s [TiRobot Elite](/robot/tinavi_tirobot_elite), and [Meril Life Sciences](/company/meril)'s [MISSO](/robot/meril_misso)."
+}

@@ -123,7 +123,13 @@
         "type": "array",
         "items": {"type": "string", "pattern": "^[A-Za-z0-9_.&]+$"},
         "uniqueItems": true,
-        "description": "List of robot IDs associated with the company. Allowed characters: letters, digits, underscore, period, ampersand."
+        "description": "List of clinical robot IDs associated with the company. Allowed characters: letters, digits, underscore, period, ampersand."
+      },
+      "oem_subsystems": {
+        "type": "array",
+        "items": {"type": "string", "pattern": "^[A-Za-z0-9_.&]+$"},
+        "uniqueItems": true,
+        "description": "List of OEM subsystem IDs in public/oem/ supplied by this company."
       },
       "subsidiaries": {
         "type": "array",

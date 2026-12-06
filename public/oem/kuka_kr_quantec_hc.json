@@ -1,0 +1,36 @@
+{
+  "id": "kuka_kr_quantec_hc",
+  "name": "KR QUANTEC HC",
+  "company_id": "kuka",
+  "subsystem_type": "Robotic Arm",
+  "also_known_as": [
+    "KR 300 R2700-2 HC",
+    "KR QUANTEC HC"
+  ],
+  "introduction_year": 2011,
+  "db_added": "2026-07-30",
+  "description": "6-axis high-payload (up to 300 kg payload, 2,701 mm reach) industrial robot arm optimized for OEM integration into heavy medical equipment, such as radiation therapy systems (including the [Accuray CyberKnife](/robot/accuray_cyberknife)) and heavy C-arm X-ray imaging units. Features specialized medical safety enhancements including auxiliary brakes on axes 2 through 5, manual brake release mechanisms for power loss situations, integrated digital pressure sensors for abnormal load detection, and submillimeter positioning repeatability (±0.05 mm). Encapsulated structure rated IP65 with customizable protective covers for clinical environments.",
+  "urls": [
+    {
+      "caption": "KUKA, KR QUANTEC HC Medical Robot",
+      "url": "https://www.kuka.com/medical-robotics"
+    },
+    {
+      "caption": "Accuray CyberKnife on MedMachina",
+      "url": "https://medmachina.github.io/robot/accuray_cyberknife"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kuka_ipari_robot%2C_Automotive_2017_Hungexpo.jpg",
+      "site": "https://commons.wikimedia.org/wiki/File:Kuka_ipari_robot,_Automotive_2017_Hungexpo.jpg"
+    }
+  ],
+  "tags": [
+    "Robotic arm",
+    "Commercial"
+  ],
+  "used_in": [
+    "accuray_cyberknife"
+  ]
+}

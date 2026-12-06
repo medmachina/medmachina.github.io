@@ -5,6 +5,7 @@ node_modules
 **/dist/
 venv
 public/robots.json
+public/oem.json
 public/companies.json
 public/relationships.json
 public/updates.json

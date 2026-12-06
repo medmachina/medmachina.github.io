@@ -20,6 +20,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 ROBOTS_DIR = REPO_ROOT / 'public' / 'robots'
+OEM_DIR = REPO_ROOT / 'public' / 'oem'
 COMPANIES_DIR = REPO_ROOT / 'public' / 'companies'
 OUTPUT_FILE = REPO_ROOT / 'public' / 'updates.json'
 GITHUB_COMMIT_BASE = 'https://github.com/medmachina/medmachina.github.io/commit'
@@ -67,6 +68,10 @@ def clean_commit_title(subject: str) -> str:
 
 def infer_feature_route(files: list[str]) -> str | None:
     joined = ' '.join(files)
+    if 'ResourcesView.vue' in joined:
+        return '/resources'
+    if 'OemView.vue' in joined or 'OemDetail.vue' in joined:
+        return '/oem'
     if 'MapView.vue' in joined:
         return '/map'
     if 'UpdatesView.vue' in joined:
@@ -244,6 +249,12 @@ def build_updates():
         r = json.loads(p.read_text(encoding='utf-8'))
         robots_by_id[r['id']] = r
 
+    oem_by_id = {}
+    if OEM_DIR.exists():
+        for p in sorted(OEM_DIR.glob('*.json')):
+            o = json.loads(p.read_text(encoding='utf-8'))
+            oem_by_id[o['id']] = o
+
     companies_by_id = {}
     company_by_robot_id = {}
     for p in sorted(COMPANIES_DIR.glob('*.json')):
@@ -276,6 +287,28 @@ def build_updates():
             'photo_url': photo_url,
         })
 
+    # 1b. New OEM subsystems from db_added
+    for oid, o in oem_by_id.items():
+        added = o.get('db_added')
+        if not added:
+            continue
+        comp = companies_by_id.get(o.get('company_id'))
+        photos = o.get('photos') or []
+        photo_url = photos[0].get('url') if photos and isinstance(photos[0], dict) else None
+        entries.append({
+            'id': f'oem:{oid}',
+            'date': added,
+            'kind': 'new_oem',
+            'title': o['name'],
+            'route': f'/oem/{oid}',
+            'company_name': comp['name'] if comp else None,
+            'company_route': f"/company/{comp['id']}" if comp else None,
+            'categories': [o['subsystem_type']] if o.get('subsystem_type') else [],
+            'introduction_year': o.get('introduction_year'),
+            'summary': first_sentence(o.get('description', '')),
+            'photo_url': photo_url,
+        })
+
     # 2. New companies from db_added
     for cid, c in companies_by_id.items():
         added = c.get('db_added')
@@ -283,11 +316,16 @@ def build_updates():
             continue
         loc_city = (c.get('location') or {}).get('city')
         location_str = f"{loc_city}, {c['country']}" if loc_city else c.get('country', '')
-        robot_links = [
+        entity_links = [
             {'label': robots_by_id[rid]['name'], 'to': f'/robot/{rid}', 'kind': 'robot'}
             for rid in c.get('robots', [])
             if rid in robots_by_id
         ]
+        entity_links.extend(
+            {'label': oem_by_id[oid]['name'], 'to': f'/oem/{oid}', 'kind': 'oem'}
+            for oid in c.get('oem_subsystems', [])
+            if oid in oem_by_id
+        )
         entries.append({
             'id': f'company:{cid}',
             'date': added,
@@ -298,7 +336,7 @@ def build_updates():
             'founded_year': c.get('founded_year'),
             'status': (c.get('status') or {}).get('state', 'active'),
             'summary': first_sentence(c.get('description', '')),
-            'links': robot_links,
+            'links': entity_links,
         })
 
     # 3. Targeted data updates & notable site features from git history
@@ -309,6 +347,7 @@ def build_updates():
         'data_update': 1,
         'new_robot': 2,
         'new_company': 3,
+        'new_oem': 4,
     }
     entries.sort(key=lambda e: (kind_rank.get(e.get('kind'), 9), e.get('title', '').lower()))
     entries.sort(key=lambda e: e.get('date', ''), reverse=True)

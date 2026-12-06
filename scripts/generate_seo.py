@@ -58,11 +58,12 @@ def get_file_lastmod(filepath, fallback_date=None):
     except Exception:
         return fallback_date or today
 
-def generate_sitemap(robots_data, companies_data):
+def generate_sitemap(robots_data, companies_data, oem_data):
     today = datetime.now().strftime("%Y-%m-%d")
 
     robots_dir = os.path.join(PUBLIC_DIR, "robots")
     companies_dir = os.path.join(PUBLIC_DIR, "companies")
+    oem_dir = os.path.join(PUBLIC_DIR, "oem")
 
     urls = []
 
@@ -78,6 +79,20 @@ def generate_sitemap(robots_data, companies_data):
                 "lastmod": lm,
                 "priority": "0.9",
                 "changefreq": "weekly"
+            })
+
+    oem_lastmods = []
+    for oem in oem_data:
+        if "id" in oem:
+            o_id = oem["id"]
+            file_path = os.path.join(oem_dir, f"{o_id}.json")
+            lm = get_file_lastmod(file_path, fallback_date=oem.get("db_added"))
+            oem_lastmods.append(lm)
+            urls.append({
+                "loc": f"{BASE_URL}/oem/{o_id}",
+                "lastmod": lm,
+                "priority": "0.7",
+                "changefreq": "monthly"
             })
 
     company_lastmods = []
@@ -108,7 +123,8 @@ def generate_sitemap(robots_data, companies_data):
 
     latest_robot_mod = max(robot_lastmods) if robot_lastmods else today
     latest_company_mod = max(company_lastmods) if company_lastmods else today
-    latest_overall_mod = max(latest_robot_mod, latest_company_mod)
+    latest_oem_mod = max(oem_lastmods) if oem_lastmods else today
+    latest_overall_mod = max(latest_robot_mod, latest_company_mod, latest_oem_mod)
 
     contribute_src = os.path.join(os.path.dirname(__file__), "..", "src", "components", "HowToContribute.vue")
     links_src = os.path.join(os.path.dirname(__file__), "..", "src", "components", "Links.vue")
@@ -119,6 +135,8 @@ def generate_sitemap(robots_data, companies_data):
         {"loc": f"{BASE_URL}/companies", "lastmod": latest_company_mod, "priority": "0.8", "changefreq": "weekly"},
         {"loc": f"{BASE_URL}/map", "lastmod": latest_overall_mod, "priority": "0.8", "changefreq": "weekly"},
         {"loc": f"{BASE_URL}/updates", "lastmod": latest_overall_mod, "priority": "0.8", "changefreq": "daily"},
+        {"loc": f"{BASE_URL}/resources", "lastmod": latest_overall_mod, "priority": "0.7", "changefreq": "weekly"},
+        {"loc": f"{BASE_URL}/oem", "lastmod": latest_oem_mod, "priority": "0.7", "changefreq": "weekly"},
         {"loc": f"{BASE_URL}/publications", "lastmod": get_file_lastmod(pubs_src), "priority": "0.8", "changefreq": "weekly"},
         {"loc": f"{BASE_URL}/contribute", "lastmod": get_file_lastmod(contribute_src), "priority": "0.5", "changefreq": "monthly"},
         {"loc": f"{BASE_URL}/links", "lastmod": get_file_lastmod(links_src), "priority": "0.5", "changefreq": "monthly"},
@@ -203,7 +221,7 @@ def build_prerender_html(template, title, description, canonical_url, image_url,
 
     return html_out
 
-def prerender_dist(robots_data, companies_data):
+def prerender_dist(robots_data, companies_data, oem_data):
     index_path = os.path.join(DIST_DIR, "index.html")
     if not os.path.exists(index_path):
         print(f"Skipping prerender: {index_path} not found.")
@@ -326,8 +344,52 @@ def prerender_dist(robots_data, companies_data):
 
     print(f"Pre-rendered {len(companies_data)} company detail pages in dist/company/")
 
+    # Pre-render OEM subsystem pages
+    companies_by_id = {c.get("id"): c for c in companies_data if c.get("id")}
+    for oem in oem_data:
+        o_id = oem.get("id")
+        if not o_id:
+            continue
+        name = oem.get("name", o_id)
+        sup_name = (companies_by_id.get(oem.get("company_id")) or {}).get("name", "")
+        title = f"{name}{' by ' + sup_name if sup_name else ''} - OEM Subsystem | Med Machina"
+        desc_text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', oem.get("description", ""))
+        description = desc_text or f"OEM {oem.get('subsystem_type', 'subsystem')} supplied by {sup_name}."
+        canonical_url = f"{BASE_URL}/oem/{o_id}"
+        photos = oem.get("photos", [])
+        image_url = photos[0].get("url") if photos and isinstance(photos[0], dict) else "/og/og-home.png"
+        body_html = f"""
+<div class="container py-4">
+  <h1>{html.escape(name)}</h1>
+  <p class="lead">{html.escape(description)}</p>
+  <ul>
+    <li><strong>Supplier:</strong> {html.escape(sup_name or 'N/A')}</li>
+    <li><strong>Subsystem Type:</strong> {html.escape(oem.get('subsystem_type', 'N/A'))}</li>
+  </ul>
+</div>
+"""
+        rendered = build_prerender_html(template, title, description, canonical_url, image_url, None, body_html)
+        target_dir = os.path.join(DIST_DIR, "oem", o_id)
+        os.makedirs(target_dir, exist_ok=True)
+        with open(os.path.join(target_dir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(rendered)
+
+    print(f"Pre-rendered {len(oem_data)} OEM subsystem pages in dist/oem/")
+
     # Pre-render static sub-routes
     static_routes = [
+        {
+            "path": "resources",
+            "title": "Resources | Med Machina",
+            "description": "OEM subsystems, curated medical robotics publications, external registries and links, contribution guidelines, and site disclaimer.",
+            "body": "<div class='container py-4'><h1>Resources</h1><p>Explore OEM subsystems, curated medical robotics publications, external links, contribution guidelines, and disclaimer.</p></div>"
+        },
+        {
+            "path": "oem",
+            "title": "OEM Subsystems & Supply Chain | Med Machina",
+            "description": "Robotic arms, haptic master interfaces, optical and electromagnetic trackers, and visualization modules supplied by OEMs to surgical robotics manufacturers.",
+            "body": "<div class='container py-4'><h1>OEM Subsystems</h1><p>Non-clinical robotic arms, haptic masters, optical and electromagnetic trackers, and 3D optics modules supplied to surgical robot manufacturers.</p></div>"
+        },
         {
             "path": "companies",
             "title": "Medical Robotics Companies | Med Machina",
@@ -379,12 +441,13 @@ def prerender_dist(robots_data, companies_data):
 def main():
     robots_data = load_json("robots.json")
     companies_data = load_json("companies.json")
+    oem_data = load_json("oem.json")
 
     generate_robots_txt()
-    generate_sitemap(robots_data, companies_data)
+    generate_sitemap(robots_data, companies_data, oem_data)
     
     if os.path.exists(DIST_DIR):
-        prerender_dist(robots_data, companies_data)
+        prerender_dist(robots_data, companies_data, oem_data)
 
 if __name__ == "__main__":
     main()

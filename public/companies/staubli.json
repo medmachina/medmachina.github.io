@@ -15,10 +15,8 @@
   ],
   "linkedin_url": "https://www.linkedin.com/company/staubli/",
   "opencorporates_url": "",
-  "robots": [
-    "staubli_tx2_medx"
-  ],
-  "description": "Stäubli is a Swiss precision engineering and industrial mechatronics company founded in 1892 and headquartered in Pfäffikon, Switzerland. Its [TX2-60L MedX Ready](/robot/staubli_tx2_medx) series provides ISO 13485-compliant 6-axis robot arms for OEM integration into surgical and diagnostic systems.",
+  "robots": [],
+  "description": "Stäubli is a Swiss precision engineering and industrial mechatronics company founded in 1892 and headquartered in Pfäffikon, Switzerland. Its [TX2-60L MedX Ready](/oem/staubli_tx2_medx) series provides ISO 13485-compliant 6-axis robot arms for OEM integration into surgical and diagnostic systems.",
   "employee_count": "1000+",
   "patents": {
     "assignee_names": [
@@ -29,5 +27,9 @@
     "lens_url": "https://www.lens.org/lens/search/patent/list?q=%28applicant%3A%22Staubli%22%20OR%20applicant%3A%22St%C3%A4ubli%22%29&s=_score&d=%2B&p=0&n=50"
   },
   "founded_year": 1892,
-  "db_added": "2026-07-30"
+  "db_added": "2026-07-30",
+  "company_type": "oem",
+  "oem_subsystems": [
+    "staubli_tx2_medx"
+  ]
 }

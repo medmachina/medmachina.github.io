@@ -1,0 +1,13 @@
+{
+  "id": "ndi_curexo",
+  "source": "ndi",
+  "target": "curexo",
+  "type": "oem",
+  "subtype": "Polaris Optical Tracker OEM (CUVIS)",
+  "year": 2020,
+  "note": "Curexo integrates NDI Polaris optical tracking (including Polaris Vega) into its CUVIS-joint and CUVIS-spine orthopedic surgical robots.",
+  "sources": [
+    "https://www.ndigital.com/case-study/unlocking-orthopaedic-innovation/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10992634/"
+  ]
+}

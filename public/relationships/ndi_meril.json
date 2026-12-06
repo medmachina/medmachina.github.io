@@ -1,0 +1,12 @@
+{
+  "id": "ndi_meril",
+  "source": "ndi",
+  "target": "meril",
+  "type": "oem",
+  "subtype": "Polaris Optical Tracker OEM (MISSO)",
+  "year": 2024,
+  "note": "Meril Life Sciences integrates NDI's Polaris optical tracking system into the MISSO orthopedic knee arthroplasty robot.",
+  "sources": [
+    "https://www.merillife.com/our-products/surgical-robots/misso-robotic-system-surgical-robots"
+  ]
+}

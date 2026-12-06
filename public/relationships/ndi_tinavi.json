@@ -1,0 +1,12 @@
+{
+  "id": "ndi_tinavi",
+  "source": "ndi",
+  "target": "tinavi",
+  "type": "oem",
+  "subtype": "Polaris Optical Tracker OEM (TiRobot)",
+  "year": 2016,
+  "note": "TINAVI integrates NDI Polaris Vega optical tracking hardware into its TiRobot orthopedic navigation and robotic positioning systems.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8950953/"
+  ]
+}

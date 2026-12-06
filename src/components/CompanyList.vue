@@ -6,6 +6,13 @@
           <h5 class="card-title">
             {{ company.name }}
             <span
+              v-if="company.company_type === 'oem'"
+              class="badge ms-1 status-pill bg-warning text-dark"
+              title="OEM subsystem supplier"
+            >
+              OEM
+            </span>
+            <span
               v-if="company.status && company.status.state !== 'active'"
               class="badge ms-1 status-pill"
               :class="getCompanyStatusBadgeClass(company.status.state)"
@@ -33,6 +40,11 @@
               {{ getRobotName(robotId) }}
             </span>
           </div>
+          <div class="mb-2" v-if="company.oem_subsystems && company.oem_subsystems.length">
+            <span v-for="oemId in company.oem_subsystems" :key="oemId" class="badge bg-warning text-dark me-1 robot-link robot-badge-ellipsis" @click.stop="goToOem(oemId)" :title="getOemName(oemId)">
+              {{ getOemName(oemId) }}
+            </span>
+          </div>
         </div>
       </div>
     </div>
@@ -53,23 +65,35 @@ const props = defineProps({
 
 const router = useRouter();
 const robotsData = ref([]);
+const oemData = ref([]);
 
 onMounted(async () => {
   try {
-    const response = await fetch('/robots.json');
+    const [response, oemRes] = await Promise.all([
+      fetch('/robots.json'),
+      fetch('/oem.json'),
+    ]);
     if (response.ok) {
       robotsData.value = await response.json();
     } else {
       console.error('Failed to fetch robots data');
     }
+    if (oemRes.ok) {
+      oemData.value = await oemRes.json();
+    }
   } catch (error) {
-    console.error('Error fetching robots data:', error);
+    console.error('Error fetching robots/oem data:', error);
   }
 });
 
 function getRobotName(robotId) {
   const robot = robotsData.value.find(r => r.id === robotId);
   return robot ? robot.name : robotId;
+}
+
+function getOemName(oemId) {
+  const item = oemData.value.find(o => o.id === oemId);
+  return item ? item.name : oemId;
 }
 
 function getSortedRobotIds(robotIds) {
@@ -97,6 +121,10 @@ function goToDetail(company) {
 
 function goToRobot(robotId) {
   router.push(`/robot/${robotId}`);
+}
+
+function goToOem(oemId) {
+  router.push(`/oem/${oemId}`);
 }
 
 function formatCompanyState(state) {

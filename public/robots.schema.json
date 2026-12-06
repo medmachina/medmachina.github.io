@@ -296,10 +296,6 @@
           "description": "Robotic guidewire and catheter manipulation systems for vascular interventions."
         },
         {
-          "const": "OEM & Haptic Subsystems",
-          "description": "Non-clinical robotic arms and haptic master interfaces integrated as building blocks into medical systems."
-        },
-        {
           "const": "Simulation & Training",
           "description": "Virtual-reality and haptic surgical training simulators."
         }

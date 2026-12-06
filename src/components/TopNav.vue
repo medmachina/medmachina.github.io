@@ -7,7 +7,7 @@
           class="btn"
           :class="isRobotsActive ? 'btn-primary' : 'btn-outline-primary'"
         >
-          Robots
+          Systems
         </router-link>
         <router-link
           to="/companies"
@@ -30,16 +30,13 @@
         >
           Map
         </router-link>
-        <button
-          type="button"
+        <router-link
+          to="/resources"
           class="btn"
-          :class="isResourcesActive || resourcesOpen ? 'btn-primary' : 'btn-outline-primary'"
-          :aria-expanded="resourcesOpen"
-          aria-controls="resources-submenu"
-          @click="toggleResources"
+          :class="isResourcesActive ? 'btn-primary' : 'btn-outline-primary'"
         >
-          Resources <span class="ms-1 small">{{ resourcesOpen ? '▴' : '▾' }}</span>
-        </button>
+          Resources
+        </router-link>
       </nav>
 
       <router-link to="/" class="site-logo-link" style="display: flex; align-items: center; text-decoration: none; flex-shrink: 0;">
@@ -48,11 +45,18 @@
     </div>
 
     <nav
-      v-if="resourcesOpen"
+      v-if="isResourcesActive"
       id="resources-submenu"
       class="resources-submenu d-flex align-items-center flex-wrap gap-2 pt-2 mt-2 border-top"
       aria-label="Resources submenu"
     >
+      <router-link
+        to="/oem"
+        class="btn btn-sm"
+        :class="isOemActive ? 'btn-primary' : 'btn-outline-secondary'"
+      >
+        OEM Subsystems
+      </router-link>
       <router-link
         to="/publications"
         class="btn btn-sm"
@@ -86,13 +90,16 @@
 </template>
 
 <script setup>
-import { ref, computed, watch } from 'vue';
+import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 
 const route = useRoute();
 
-const RESOURCE_PATHS = ['/publications', '/links', '/contribute'];
+const RESOURCE_PATHS = ['/resources', '/oem', '/publications', '/links', '/contribute'];
 
+const isOemActive = computed(
+  () => route.path === '/oem' || route.path.startsWith('/oem/')
+);
 const isRobotsActive = computed(
   () => route.path === '/' || route.path.startsWith('/robot/')
 );
@@ -101,20 +108,9 @@ const isCompaniesActive = computed(
 );
 const isUpdatesActive = computed(() => route.path === '/updates');
 const isMapActive = computed(() => route.path === '/map');
-const isResourcesActive = computed(() => RESOURCE_PATHS.includes(route.path));
-
-const resourcesOpen = ref(isResourcesActive.value);
-
-watch(
-  () => route.path,
-  (newPath) => {
-    resourcesOpen.value = RESOURCE_PATHS.includes(newPath);
-  }
+const isResourcesActive = computed(
+  () => isOemActive.value || RESOURCE_PATHS.includes(route.path)
 );
-
-function toggleResources() {
-  resourcesOpen.value = !resourcesOpen.value;
-}
 
 function openDisclaimer() {
   window.dispatchEvent(new Event('open-disclaimer'));

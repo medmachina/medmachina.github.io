@@ -156,6 +156,19 @@
               </div>
             </template>
 
+            <div class="form-check form-switch mb-0">
+              <input
+                id="toggle-oem"
+                v-model="showOem"
+                class="form-check-input"
+                type="checkbox"
+                role="switch"
+              />
+              <label class="form-check-label small" for="toggle-oem">
+                Show OEM suppliers
+              </label>
+            </div>
+
             <div
               v-if="activeMarketCompany"
               class="small d-flex align-items-center flex-wrap gap-1"
@@ -401,7 +414,7 @@
               <span class="d-inline-flex align-items-center gap-1">
                 <span class="legend-line" style="border-top: 2px solid #3b82f6;"></span> M&amp;A
               </span>
-              <span class="d-inline-flex align-items-center gap-1">
+              <span v-if="showOem" class="d-inline-flex align-items-center gap-1">
                 <span class="legend-line" style="border-top: 2px dashed #f59e0b;"></span> OEM Supply
               </span>
               <span class="d-inline-flex align-items-center gap-1">
@@ -553,6 +566,7 @@ const selectedYear = ref(MIN_YEAR);
 const isPlaying = ref(true);
 const showLinks = ref(false);
 const showExited = ref(true);
+const showOem = ref(false);
 
 // Selection & hover state
 const selectedCompanyId = ref(null);
@@ -659,12 +673,13 @@ const companiesById = computed(() => {
   return m;
 });
 
-// Search autocomplete matches
+// Search autocomplete matches (includes OEM suppliers when Show OEM suppliers is enabled)
 const searchMatches = computed(() => {
   const q = searchQuery.value.trim().toLowerCase();
   if (!q) return [];
   const scored = [];
   for (const c of companies.value) {
+    if (!showOem.value && c.company_type === 'oem') continue;
     if (!c.location) continue;
     const nameL = c.name.toLowerCase();
     const cityL = (c.location.city || '').toLowerCase();
@@ -948,14 +963,15 @@ const selectedActiveRelationships = computed(() => {
   const cid = selectedCompanyId.value;
   const year = selectedYear.value;
   return relationships.value.filter((rel) => {
+    if (!showOem.value && rel.type === 'oem') return false;
     if (rel.year && Number(rel.year) > year) return false;
     return rel.source === cid || rel.target === cid;
   });
 });
 
-// Companies visible on the map:
+// Companies visible on the map (respects showOem toggle):
 // - When a company is selected, show ONLY that company (once founded) and partners whose relationship exists by selectedYear
-// - Otherwise show all companies founded by selectedYear (respecting exited toggle)
+// - Otherwise show all companies founded by selectedYear (respecting exited and OEM toggles)
 const visibleCompanies = computed(() => {
   const year = selectedYear.value;
 
@@ -965,7 +981,7 @@ const visibleCompanies = computed(() => {
     const seen = new Set();
 
     const main = companiesById.value.get(cid);
-    if (main && main.location && typeof main.location.lat === 'number' && typeof main.location.lng === 'number') {
+    if (main && (showOem.value || main.company_type !== 'oem') && main.location && typeof main.location.lat === 'number' && typeof main.location.lng === 'number') {
       const founded = main.founded_year ? Number(main.founded_year) : MIN_YEAR;
       if (founded <= year) {
         result.push(main);
@@ -979,6 +995,7 @@ const visibleCompanies = computed(() => {
       const partner = companiesById.value.get(partnerId);
       if (
         partner &&
+        (showOem.value || partner.company_type !== 'oem') &&
         partner.location &&
         typeof partner.location.lat === 'number' &&
         typeof partner.location.lng === 'number'
@@ -991,6 +1008,7 @@ const visibleCompanies = computed(() => {
   }
 
   return companies.value.filter((c) => {
+    if (!showOem.value && c.company_type === 'oem') return false;
     if (!c.location || typeof c.location.lat !== 'number' || typeof c.location.lng !== 'number') {
       return false;
     }
@@ -1015,6 +1033,7 @@ const activeRelationships = computed(() => {
     );
   }
   return relationships.value.filter((rel) => {
+    if (!showOem.value && rel.type === 'oem') return false;
     if (rel.year && Number(rel.year) > year) return false;
     return vis.has(rel.source) && vis.has(rel.target);
   });
@@ -1644,8 +1663,15 @@ watch(hoveredCompanyId, () => {
   updateMarkerHighlights();
 });
 
-// Re-render markers when selection (isolate vs all), year, links, exited filter, or theme change
-watch([selectedCompanyId, selectedYear, showLinks, showExited, isDark], () => {
+// Clear selection if user hides OEM suppliers while an OEM supplier is isolated
+watch(showOem, (val) => {
+  if (!val && selectedCompany.value?.company_type === 'oem') {
+    clearSelection();
+  }
+});
+
+// Re-render markers when selection (isolate vs all), year, links, exited/OEM filters, or theme change
+watch([selectedCompanyId, selectedYear, showLinks, showExited, showOem, isDark], () => {
   renderCompaniesLayer(true);
 });
 

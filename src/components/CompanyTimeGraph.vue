@@ -19,7 +19,7 @@
           <span class="legend-line line-collab"></span> Alliance / JV / IP
         </span>
         <span class="legend-item">
-          <span class="legend-dot"></span> Robot launch
+          <span class="legend-dot"></span> System launch
         </span>
       </div>
 
@@ -359,7 +359,7 @@
 
       <!-- Clickable robot pills inside company popover -->
       <div v-if="tooltip.robots && tooltip.robots.length" class="mb-2">
-        <div class="small text-muted mb-1">Robots:</div>
+        <div class="small text-muted mb-1">Systems:</div>
         <div class="d-flex flex-wrap gap-1">
           <router-link
             v-for="r in tooltip.robots"

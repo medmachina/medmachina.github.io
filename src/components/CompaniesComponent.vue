@@ -39,6 +39,18 @@
           <CompanyList :companies="filteredCompanies" />
         </section>
         <aside class="col-md-3">
+          <div class="form-check form-switch mb-3">
+            <input
+              id="toggle-oem-suppliers"
+              v-model="showOemSuppliers"
+              class="form-check-input"
+              type="checkbox"
+              role="switch"
+            />
+            <label class="form-check-label small" for="toggle-oem-suppliers">
+              Show OEM suppliers ({{ oemSuppliersCount }})
+            </label>
+          </div>
           <h2 class="h5 mb-3">Countries</h2>
           <ul class="list-group">
             <li
@@ -71,6 +83,7 @@ const companies = ref([])
 const originalCompanies = ref([])
 const search = ref('')
 const selectedCountries = ref([])
+const showOemSuppliers = ref(false)
 const sortMode = ref('random') // 'random', 'alphabetical', or 'added'
 
 onMounted(async () => {
@@ -112,9 +125,19 @@ function sortByAdded() {
   })
 }
 
+const oemSuppliersCount = computed(() =>
+  companies.value.filter(c => c.company_type === 'oem').length
+)
+
+const visiblePool = computed(() =>
+  showOemSuppliers.value
+    ? companies.value
+    : companies.value.filter(c => c.company_type !== 'oem')
+)
+
 const allCountries = computed(() => {
   const countries = new Set()
-  companies.value.forEach(company => {
+  visiblePool.value.forEach(company => {
     if (company.country) {
       countries.add(company.country)
     }
@@ -130,7 +153,7 @@ const allCountries = computed(() => {
 })
 
 function countCompaniesByCountry(country) {
-  return companies.value.filter(company => company.country === country).length
+  return visiblePool.value.filter(company => company.country === country).length
 }
 
 function toggleCountry(country) {
@@ -143,7 +166,7 @@ function toggleCountry(country) {
 }
 
 const filteredCompanies = computed(() => {
-  return companies.value.filter(company => {
+  return visiblePool.value.filter(company => {
     // Recursive function to search in all fields
     const checkValue = (value, term) => {
       if (!value) return false

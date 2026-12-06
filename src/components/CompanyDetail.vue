@@ -1,7 +1,8 @@
 <template>
   <div v-if="company">
-    <div class="mb-3 pb-2 border-bottom">
+    <div class="mb-3 pb-2 border-bottom d-flex flex-wrap align-items-center gap-2">
       <h1 class="mb-0">{{ company.name }}</h1>
+      <span v-if="company.company_type === 'oem'" class="badge bg-warning text-dark">OEM Supplier</span>
     </div>
 
     <div class="container pt-2 pb-4">
@@ -113,9 +114,33 @@
         </div>
       </div>
 
+      <div class="card mb-4" v-if="companyOemSubsystems.length > 0">
+        <div class="card-body">
+          <h2 class="card-title h5">OEM Subsystems</h2>
+          <div class="row g-3">
+            <div v-for="oem in companyOemSubsystems" :key="oem.id" class="col-12 col-md-6 col-lg-4">
+              <div class="card h-100 shadow-sm card-clickable" @click="goToOemDetail(oem)">
+                <template v-if="getFirstPhotoUrl(oem)">
+                  <img :src="getFirstPhotoUrl(oem)" alt="photo" class="card-img-top rounded-top"
+                       style="object-fit:contain; max-height:180px; background:#fff; border-top-left-radius:1rem; border-top-right-radius:1rem;"
+                       @error="handleImageError" />
+                </template>
+                <div class="card-body">
+                  <h5 class="card-title">{{ oem.name }}</h5>
+                  <div class="mb-2">
+                    <span class="badge bg-warning text-dark me-1">{{ oem.subsystem_type }}</span>
+                    <span v-for="tag in (oem.tags || []).slice(0, 3)" :key="tag" class="badge bg-secondary me-1">{{ tag }}</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="card mb-4" v-if="companyRobots.length > 0">
         <div class="card-body">
-          <h2 class="card-title h5">Robots</h2>
+          <h2 class="card-title h5">Systems</h2>
           <div class="row g-3">
             <div v-for="robot in companyRobots" :key="robot.id" class="col-12 col-md-6 col-lg-4">
               <div class="card h-100 shadow-sm card-clickable" @click="goToRobotDetail(robot)">
@@ -173,6 +198,7 @@ const router = useRouter();
 const company = ref(null);
 const allCompanies = ref([]);
 const allRobots = ref([]);
+const allOem = ref([]);
 const allRelationships = ref([]);
 
 function normalizeSlug(str) {
@@ -269,14 +295,18 @@ const descriptionParagraphs = computed(() => {
 
 onMounted(async () => {
   try {
-    const [companyResponse, robotsResponse, relationshipsResponse] = await Promise.all([
+    const [companyResponse, robotsResponse, oemResponse, relationshipsResponse] = await Promise.all([
       fetch('/companies.json'),
       fetch('/robots.json'),
+      fetch('/oem.json'),
       fetch('/relationships.json')
     ]);
     allCompanies.value = await companyResponse.json();
     company.value = resolveCompany(route.params.name);
     allRobots.value = await robotsResponse.json();
+    if (oemResponse.ok) {
+      allOem.value = await oemResponse.json();
+    }
     if (relationshipsResponse.ok) {
       allRelationships.value = await relationshipsResponse.json();
     }
@@ -322,8 +352,21 @@ const companyRobots = computed(() => {
   });
 });
 
+const companyOemSubsystems = computed(() => {
+  if (!company.value || !allOem.value.length) return [];
+  const cid = companyId.value;
+  const listed = company.value.oem_subsystems || [];
+  return allOem.value
+    .filter(o => o.company_id === cid || listed.includes(o.id))
+    .sort((a, b) => (a.introduction_year ?? 9999) - (b.introduction_year ?? 9999) || a.name.localeCompare(b.name));
+});
+
 function goToRobotDetail(robot) {
   router.push(`/robot/${robot.id}`);
+}
+
+function goToOemDetail(oem) {
+  router.push(`/oem/${oem.id}`);
 }
 
 function getFirstPhotoUrl(item) {

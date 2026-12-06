@@ -1,0 +1,26 @@
+{
+  "id": "haption_virtuoso",
+  "name": "Virtuoso",
+  "company_id": "haption",
+  "subsystem_type": "Haptic Master",
+  "introduction_year": 2015,
+  "db_added": "2025-07-30",
+  "description": "The Virtuose 6D family by Haption consists of motorized serial-kinematic haptic master devices providing 6 active degrees of freedom (3 translations and 3 rotations) of position tracking and force/torque feedback. Designed with static mechanical spring weight-balancing for gravity compensation and a 1 kHz control loop over Ethernet/EtherCAT, the devices are available in desktop, large-workspace virtual reality (RV), and teleoperation (TAO) configurations with an optional 7th-DOF analog finger trigger. They are used as OEM master controllers for bilateral robot teleoperation, surgical robotics research, and CAD/VR simulation with APIs for C/C++, Python, and ROS/ROS 2.",
+  "urls": [
+    {
+      "caption": "Haption, Virtuoso",
+      "url": "https://www.haption.com"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://images.squarespace-cdn.com/content/v1/65a0fbd6a8419c511349c9f6/ce09e0a7-f879-4c01-a729-e2635bc2c821/medical-surgical-robotic-assistant-laparoscopy-minimum-invasive-isir-haption-1.jpg?format=1500w",
+      "site": "squarespace-cdn.com"
+    }
+  ],
+  "tags": [
+    "Haptic device",
+    "Commercial",
+    "Force feedback"
+  ]
+}

@@ -16,6 +16,7 @@
   - Link the first mention of any robot or company in `description` text—including a company's own robots on its company page, and a robot's manufacturer or OEM/commercial partners on its robot page.
   - Company links: `[Company Name](/company/company_id)` (always use snake_case IDs with `_`, e.g., `/company/karl_storz`, `/company/virtuoso_surgical`).
   - Robot links: `[Robot Name](/robot/robot_id)` (e.g., `/robot/medtronic_hugo_ras`).
+  - OEM subsystem links: `[Subsystem Name](/oem/oem_id)` (e.g., `/oem/kuka_lbr_med`, `/oem/ndi_polaris`).
   - **Never use `%20` or raw spaces in internal URLs.**
 - **FDA Regulatory URLs:**
   - **De Novo:** Always use `?ID=`, never `?denovo=`:  
@@ -31,6 +32,7 @@
 
 ## 4. Dataset Consistency & Schema
 - Every robot file in `public/robots/<id>.json` must be listed in its company's `robots` array in `public/companies/<company_id>.json`.
+- **OEM Subsystems (`public/oem/<id>.json`):** Non-clinical hardware building blocks (robotic arms, haptic masters, optical/EM trackers, 3D optics) live in `public/oem/<id>.json` (validated against `public/oem.schema.json` and aggregated into `public/oem.json` by `scripts/build_oem.py`) rather than `public/robots/`. Pure OEM suppliers set `"company_type": "oem"` and list their hardware IDs under `"oem_subsystems"` in `public/companies/<company_id>.json` (leaving `"robots": []`).
 - All companies must have valid `id` (snake_case slug), `name`, `country`, `founded_year` (integer), `db_added` (`YYYY-MM-DD`, today's date when created), `urls`, and `robots` fields.
 - **Company Ecosystem Relationships (`public/relationships/<source>_<target>.json`):** Mergers, acquisitions, OEM hardware/optics/haptics supply contracts, and strategic distribution/investment/JV alliances are stored as standalone files in `public/relationships/<source>_<target>.json` (`{ "id": "<source>_<target>", "source": "company_a", "target": "company_b", "type": "acquired" | "merged" | "oem" | "collaboration", "subtype": "...", "year": 2026, "note": "...", "sources": ["https://..."] }`) and aggregated into `public/relationships.json` by `scripts/build_relationships.py`.
 - **Prose ↔ Relationship Consistency (Preventing Divergence):**
@@ -48,7 +50,9 @@
   This command automatically:
   1. Runs `scripts/build_companies.py` to aggregate `public/companies.json`.
   2. Runs `scripts/build_robots.py` to aggregate `public/robots.json`.
-  3. Runs `scripts/build_relationships.py` to aggregate and validate `public/relationships.json`.
-  4. Builds Vite assets (`dist/`).
-  5. Runs `scripts/generate_seo.py` to update `sitemap.xml`, `robots.txt`, and generate pre-rendered HTML pages.
+  3. Runs `scripts/build_oem.py` to aggregate and validate `public/oem.json`.
+  4. Runs `scripts/build_relationships.py` to aggregate and validate `public/relationships.json`.
+  5. Runs `scripts/build_updates.py` to aggregate `public/updates.json`.
+  6. Builds Vite assets (`dist/`).
+  7. Runs `scripts/generate_seo.py` to update `sitemap.xml`, `robots.txt`, and generate pre-rendered HTML pages.
 

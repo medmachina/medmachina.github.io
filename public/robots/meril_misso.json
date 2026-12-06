@@ -70,7 +70,7 @@
   "usages": [
     "Knee"
   ],
-  "description": "MISSO is an orthopedic surgical robot for total knee arthroplasty (TKA) developed in India by [Meril Life Sciences](/company/meril) and launched in June 2024. The CT-based system pairs a mobile cart carrying a 6-axis articulated arm (using burr, saw guide, and drill attachments for femoral and tibial bone cuts) with a navigation cart housing an NDI Polaris optical tracker and touchscreen display. Preoperative CT scans are used for 3D bone segmentation and implant planning, with intraoperative gap-balancing adjustments before bone resection. Cleared by India's CDSCO, MISSO was evaluated in a 2026 multicenter clinical study of 102 patients (116 knees) and exceeded 50 installations in India by early 2025.",
+  "description": "MISSO is an orthopedic surgical robot for total knee arthroplasty (TKA) developed in India by [Meril Life Sciences](/company/meril) and launched in June 2024. The CT-based system pairs a mobile cart carrying a 6-axis articulated arm (using burr, saw guide, and drill attachments for femoral and tibial bone cuts) with a navigation cart housing an [NDI](/company/ndi) [Polaris](/oem/ndi_polaris) optical tracker and touchscreen display. Preoperative CT scans are used for 3D bone segmentation and implant planning, with intraoperative gap-balancing adjustments before bone resection. Cleared by India's CDSCO, MISSO was evaluated in a 2026 multicenter clinical study of 102 patients (116 knees) and exceeded 50 installations in India by early 2025.",
   "regulatory": [
     {
       "body": "CDSCO",
