@@ -1,0 +1,12 @@
+{
+  "id": "staubli_zimmer_biomet",
+  "source": "staubli",
+  "target": "zimmer_biomet",
+  "type": "oem",
+  "subtype": "6-Axis Robotic Arm OEM (ROSA)",
+  "year": 2009,
+  "note": "Stäubli supplies the 6-axis robotic arm integrated into Zimmer Biomet's ROSA (originally developed by Medtech SA) neurosurgical and orthopedic platforms.",
+  "sources": [
+    "https://roboticsandautomationnews.com/2026/04/23/staubli-launches-tx2-60l-medx-ready-medical-robot/100936/"
+  ]
+}

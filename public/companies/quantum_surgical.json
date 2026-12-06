@@ -1,0 +1,40 @@
+{
+  "id": "quantum_surgical",
+  "name": "Quantum Surgical",
+  "country": "France",
+  "location": {
+    "city": "Montpellier",
+    "lat": 43.6108,
+    "lng": 3.8767
+  },
+  "founded_year": 2017,
+  "employee_count": "100-250",
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Quantum Surgical Official Website",
+      "url": "https://www.quantumsurgical.com/"
+    },
+    {
+      "caption": "Epione Robotic Platform",
+      "url": "https://www.quantumsurgical.com/epione/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/quantumsurgical/",
+  "opencorporates_url": "",
+  "robots": [
+    "quantum_surgical_epione"
+  ],
+  "subsidiaries": [
+    "Quantum Surgical SAS",
+    "Precision IO Group"
+  ],
+  "description": "Quantum Surgical is a medical robotics company co-founded in 2017 in Montpellier, France, by Bertin Nahum (founder of Medtech SA, creator of [ROSA](/robot/zimmer_rosa)) and later combined with NeuWave Medical under Precision IO Group. The company develops [Epione](/robot/quantum_surgical_epione), a CT-guided percutaneous tumor ablation robot combining a 6-axis [Stäubli](/company/staubli) robotic arm with [NDI](/company/ndi) [Polaris](/oem/ndi_polaris) Vega optical tracking for needle-guide positioning in interventional oncology across abdominal, lung, and musculoskeletal procedures.",
+  "patents": {
+    "assignee_names": [
+      "Quantum Surgical"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Quantum+Surgical%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Quantum%20Surgical%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

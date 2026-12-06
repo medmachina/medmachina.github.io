@@ -1,0 +1,91 @@
+{
+  "id": "cyber_surgery_alaya",
+  "name": "ALAYA",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "ALAYA Spine"
+  ],
+  "db_added": "2026-12-06",
+  "introduction_year": 2025,
+  "urls": [
+    {
+      "caption": "Cyber Surgery Official Website",
+      "url": "https://cyber-surgery.com/"
+    },
+    {
+      "caption": "Cyber Surgery: ALAYA Launch Announcement (2025)",
+      "url": "https://cyber-surgery.com/news/cyber-surgery-launches-alaya/"
+    },
+    {
+      "caption": "Cyber Surgery: CE MDR Certification (2025)",
+      "url": "https://cyber-surgery.com/news/alaya-sets-a-new-standard-for-trust-safety-and-clinical-excellence/"
+    },
+    {
+      "caption": "Cyber Surgery: Spain & Belgium Clinical Rollout (2026)",
+      "url": "https://cyber-surgery.com/news/alaya-spine-strengthens-its-clinical-presence-in-spain-and-expands-internationally/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://cyber-surgery.com/wp-content/uploads/2024/03/robot-benefits-alaya.webp",
+      "site": "https://cyber-surgery.com/",
+      "caption": "Cyber Surgery ALAYA spinal surgical robotic assistant"
+    },
+    {
+      "url": "https://cyber-surgery.com/wp-content/uploads/2023/03/min.jpg",
+      "site": "https://cyber-surgery.com/",
+      "caption": "ALAYA spinal robotic system in operating room setup"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=NsX0hQT6xVE",
+      "title": "Discover ALAYA. Explore the future of robotic surgery."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=EGdaDHsUHfM",
+      "title": "Cyber Surgery: ALAYA Spine Robot"
+    }
+  ],
+  "tags": [
+    "Open surgery",
+    "Commercial",
+    "Single patient cart",
+    "Robotic arm",
+    "Collaborative control"
+  ],
+  "usages": [
+    "Spine"
+  ],
+  "description": "ALAYA (ALAYA Spine) is a spinal surgery robotic assistant developed by [Cyber Surgery](/company/cyber_surgery) in San Sebastián, Spain, and launched in September 2025 following CE marking under EU MDR (2017/745). Built around a mobile cart carrying a 6-axis [Stäubli](/company/staubli) robotic arm, ALAYA aligns instrument guides for thoracic and lumbar pedicle screw placement in fusion, scoliosis, and trauma procedures. Rather than relying on an overhead infrared optical camera, the system tracks patient anatomy mechanically via a bone-referenced kinematic link positioned near the surgical field, avoiding optical line-of-sight occlusions and reducing operating-room footprint.",
+  "regulatory": [
+    {
+      "body": "CE MDR",
+      "year": 2025,
+      "url": "https://cyber-surgery.com/news/alaya-sets-a-new-standard-for-trust-safety-and-clinical-excellence/",
+      "last_verified": "2026-12-06"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "ES",
+      "year": 2026,
+      "url": "https://cyber-surgery.com/news/alaya-spine-strengthens-its-clinical-presence-in-spain-and-expands-internationally/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2026,
+      "url": "https://cyber-surgery.com/news/alaya-spine-strengthens-its-clinical-presence-in-spain-and-expands-internationally/",
+      "type": "clinical_trial"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "CE certified under EU MDR and commercially launched in Europe in September 2025.",
+    "source_url": "https://cyber-surgery.com/news/cyber-surgery-launches-alaya/"
+  }
+}

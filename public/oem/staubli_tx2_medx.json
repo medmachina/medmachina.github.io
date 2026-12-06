@@ -6,23 +6,36 @@
   "also_known_as": [
     "TX2-60L MedX"
   ],
-  "introduction_year": 2018,
+  "introduction_year": 2025,
   "db_added": "2026-07-30",
-  "description": "6-axis robot arm developed under an ISO 13485:2016-compliant quality management system for OEM integration into medical and surgical systems. Features a hygienic encapsulated design resistant to clinical disinfectants, submillimeter repeatability, and IP65/IP67 protection. Optional MedXguiding interface provides intuitive manual hand-guiding with configurable force transparency modes for clinical positioning. Not classified as a medical device itself; intended for integration into medical equipment by OEM manufacturers. Applications include orthopedics, neurosurgery, interventional oncology, diagnostics, robot-assisted imaging, and rehabilitation.",
+  "description": "6-axis serial robotic arm introduced by [Stäubli](/company/staubli) in 2025 under an ISO 13485:2016-compliant quality management system for OEM integration into surgical and medical systems. Features an encapsulated, disinfectant-resistant housing (IP65/IP67), ±0.02 mm repeatability, absolute calibration, and optional MedXguiding manual hand-guiding via an integrated force/torque sensor with configurable compliance modes. Intended as an OEM subsystem rather than a standalone medical device, it also serves as the manipulator inside the Romed:X mobile prototyping workstation developed with Conicio, SQI, and [Atracsys](/company/atracsys) optical tracking.",
   "urls": [
     {
-      "caption": "Stäubli, Medical Robotics",
+      "caption": "Stäubli: TX2-60L MedX Ready Medical Robot",
+      "url": "https://www.staubli.com/us/en/robotics/products/industrial-robots/medical-robot.html"
+    },
+    {
+      "caption": "Stäubli: Medical Robotics",
       "url": "https://www.staubli.com/en/robotics/industries/medical-robotics/"
     },
     {
-      "caption": "Stäubli, TX2-60L MedX Ready",
-      "url": "https://www.staubli.com/en/robotics/products/6-axis-robots/tx2-60l-medx-ready/"
+      "caption": "Surgical Robotics Technology: TX2-60L MedX Ready ecosystem (1-year overview)",
+      "url": "https://www.surgicalroboticstechnology.com/articles/tx2-60l-medx-ready-one-year-already-and-an-entire-ecosystem-coming-to-life/"
+    },
+    {
+      "caption": "Robotics & Automation News: TX2-60L MedX Ready launch",
+      "url": "https://roboticsandautomationnews.com/2026/04/23/staubli-launches-tx2-60l-medx-ready-medical-robot/100936/"
+    },
+    {
+      "caption": "Stäubli: Romed:X Workstation Datasheet (PDF)",
+      "url": "https://www.staubli.com/content/dam/robotics/products/robots/sensitive-environments/medx-ready/romedX_datasheet_en.pdf"
     }
   ],
   "photos": [
     {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Staeubli_Robots_line.jpg",
-      "site": "https://commons.wikimedia.org/wiki/File:Staeubli_Robots_line.jpg"
+      "url": "https://roboticsandautomationnews.com/wp-content/uploads/2026/04/staubli-medical-robot-1.jpeg",
+      "site": "https://roboticsandautomationnews.com/2026/04/23/staubli-launches-tx2-60l-medx-ready-medical-robot/100936/",
+      "caption": "Stäubli TX2-60L MedX Ready 6-axis medical robotic arm"
     }
   ],
   "tags": [

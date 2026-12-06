@@ -16,7 +16,7 @@
   "linkedin_url": "https://www.linkedin.com/company/staubli/",
   "opencorporates_url": "",
   "robots": [],
-  "description": "Stäubli is a Swiss precision engineering and industrial mechatronics company founded in 1892 and headquartered in Pfäffikon, Switzerland. Its [TX2-60L MedX Ready](/oem/staubli_tx2_medx) series provides ISO 13485-compliant 6-axis robot arms for OEM integration into surgical and diagnostic systems.",
+  "description": "Stäubli is a Swiss mechatronics and industrial robotics manufacturer founded in 1892 and headquartered in Pfäffikon, Switzerland. Its medical robotics lineage includes the Unimation PUMA 560 arm used in the 1985 stereotactic brain biopsy, and the company supplies 6-axis robotic arms (including the ISO 13485-compliant [TX2-60L MedX Ready](/oem/staubli_tx2_medx)) to surgical OEMs. Documented clinical integrations include [Zimmer Biomet](/company/zimmer_biomet)'s [ROSA](/robot/zimmer_rosa), [Quantum Surgical](/company/quantum_surgical)'s [Epione](/robot/quantum_surgical_epione), [Cyber Surgery](/company/cyber_surgery)'s [ALAYA](/robot/cyber_surgery_alaya), and [United Imaging Surgical](/company/united_imaging_surgical)'s [uIGS Brain 750 / 730](/robot/uis_uigs_brain).",
   "employee_count": "1000+",
   "patents": {
     "assignee_names": [

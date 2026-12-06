@@ -1,0 +1,39 @@
+{
+  "id": "cyber_surgery",
+  "name": "Cyber Surgery",
+  "country": "Spain",
+  "location": {
+    "city": "San Sebastián",
+    "lat": 43.3183,
+    "lng": -1.9812
+  },
+  "founded_year": 2017,
+  "employee_count": "11-50",
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Cyber Surgery Official Website",
+      "url": "https://cyber-surgery.com/"
+    },
+    {
+      "caption": "Cyber Surgery Clinical Expansion News",
+      "url": "https://cyber-surgery.com/news/alaya-spine-strengthens-its-clinical-presence-in-spain-and-expands-internationally/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/cyber-surgery/",
+  "opencorporates_url": "",
+  "robots": [
+    "cyber_surgery_alaya"
+  ],
+  "subsidiaries": [
+    "Cyber Surgery S.L."
+  ],
+  "description": "Cyber Surgery is a medical robotics company founded in 2017 in San Sebastián, Basque Country, Spain, spun out of industrial robotics research at Egile Mechanics. The company develops [ALAYA](/robot/cyber_surgery_alaya), a CE-marked spinal surgery robot integrating a 6-axis [Stäubli](/company/staubli) robotic arm and a mechanical patient-tracking reference link for pedicle screw placement without an overhead optical camera.",
+  "patents": {
+    "assignee_names": [
+      "Cyber Surgery"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Cyber+Surgery%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Cyber%20Surgery%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

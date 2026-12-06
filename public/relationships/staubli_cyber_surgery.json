@@ -1,0 +1,12 @@
+{
+  "id": "staubli_cyber_surgery",
+  "source": "staubli",
+  "target": "cyber_surgery",
+  "type": "oem",
+  "subtype": "6-Axis Robotic Arm OEM (ALAYA)",
+  "year": 2025,
+  "note": "Cyber Surgery integrates a Stäubli 6-axis robotic arm into its ALAYA spinal surgery robotic assistant.",
+  "sources": [
+    "https://roboticsandautomationnews.com/2026/04/23/staubli-launches-tx2-60l-medx-ready-medical-robot/100936/"
+  ]
+}

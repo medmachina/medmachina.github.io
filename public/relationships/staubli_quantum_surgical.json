@@ -1,0 +1,12 @@
+{
+  "id": "staubli_quantum_surgical",
+  "source": "staubli",
+  "target": "quantum_surgical",
+  "type": "oem",
+  "subtype": "6-Axis Robotic Arm OEM (Epione)",
+  "year": 2021,
+  "note": "Quantum Surgical integrates a Stäubli 6-axis robotic arm into the Epione CT-guided percutaneous tumor ablation platform.",
+  "sources": [
+    "https://roboticsandautomationnews.com/2026/04/23/staubli-launches-tx2-60l-medx-ready-medical-robot/100936/"
+  ]
+}

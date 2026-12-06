@@ -1,0 +1,13 @@
+{
+  "id": "ndi_quantum_surgical",
+  "source": "ndi",
+  "target": "quantum_surgical",
+  "type": "oem",
+  "subtype": "Polaris Vega Optical Tracker OEM (Epione)",
+  "year": 2021,
+  "note": "Quantum Surgical integrates an NDI Polaris Vega near-infrared optical tracking camera on the mobile navigation cart of the Epione CT-guided percutaneous ablation system to track patient markers and respiratory motion.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8901810/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10646656/"
+  ]
+}

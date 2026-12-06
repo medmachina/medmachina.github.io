@@ -443,6 +443,12 @@ ROBOT_QUERIES = {
         'regex': r'\b(yakebot|yekebot)\b',
         'platform': 'yakebot',
     },
+    'quantum_surgical_epione': {
+        'query': '(TITLE:"Epione" OR ABSTRACT:"Epione") AND (ABSTRACT:"Quantum Surgical" OR ABSTRACT:"ablation" OR ABSTRACT:"percutaneous" OR ABSTRACT:"robot")',
+        'methods_query': 'METHODS:"Epione" AND (METHODS:"Quantum Surgical" OR METHODS:"ablation" OR METHODS:"percutaneous")',
+        'regex': r'\bepione\b',
+        'platform': 'epione',
+    },
     'zimmer_rosa': {
         'query': '(TITLE:"ROSA" OR ABSTRACT:"ROSA") AND (ABSTRACT:"Zimmer" OR ABSTRACT:"Medtech" OR ABSTRACT:"arthroplasty" OR ABSTRACT:"stereotactic" OR ABSTRACT:"SEEG") AND (ABSTRACT:"robot" OR ABSTRACT:"robotic")',
         'methods_query': 'METHODS:"ROSA" AND (METHODS:"Zimmer" OR METHODS:"Medtech") AND METHODS:"robot"',

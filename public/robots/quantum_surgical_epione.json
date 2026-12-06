@@ -1,0 +1,105 @@
+{
+  "id": "quantum_surgical_epione",
+  "name": "Epione",
+  "categories": [
+    "Percutaneous, Diagnostic & Radiosurgery"
+  ],
+  "also_known_as": [
+    "Epione Robotic Platform"
+  ],
+  "db_added": "2026-12-06",
+  "introduction_year": 2021,
+  "urls": [
+    {
+      "caption": "Quantum Surgical: Epione",
+      "url": "https://www.quantumsurgical.com/epione/"
+    },
+    {
+      "caption": "Quantum Surgical: CE Mark expansion to bone tumors",
+      "url": "https://www.quantumsurgical.com/news/quantum-surgical-obtains-ce-mark-approval-to-treat-patients-with-bone-tumors-and-lesions-using-its-epione-r-robot-7lvrr"
+    },
+    {
+      "caption": "Fierce Biotech: FDA clearance for Epione (2022)",
+      "url": "https://www.fiercebiotech.com/medtech/fda-clears-quantum-surgicals-liver-cancer-focused-ablation-robot"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://cdn.prod.website-files.com/678e22486326cdcf67145a2b/6851404f0a905d16289e4e68_y4vyt7wa-p-1080.png",
+      "site": "https://www.quantumsurgical.com/epione/",
+      "caption": "Quantum Surgical Epione CT-guided percutaneous ablation robot"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6799fe15d43f8ebcc192cf63/6931a0e647e8d02d7205b67e_M20251008_025%20Epione%20procedure%20Z65_5205-p-1080.jpg",
+      "site": "https://www.quantumsurgical.com/",
+      "caption": "Epione positioned alongside a CT scanner during a percutaneous ablation procedure"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=yEp2rP-KR_k",
+      "title": "Epione Overview Video"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Single patient cart",
+    "Robotic arm",
+    "Optical navigation",
+    "Biopsy",
+    "X-Ray"
+  ],
+  "usages": [
+    "Abdominal",
+    "Lung"
+  ],
+  "description": "Epione is a CT-guided percutaneous tumor ablation robot developed by [Quantum Surgical](/company/quantum_surgical) (Montpellier, France) and cleared in Europe (CE mark, 2021) and the United States (FDA 510(k) K211645 in 2022 and K223758 in 2023). The mobile system pairs a cart-mounted 6-axis [Stäubli](/company/staubli) robotic arm with an [NDI](/company/ndi) [Polaris](/oem/ndi_polaris) Vega near-infrared optical tracking camera (monitoring patient markers and respiratory motion) and CT trajectory-planning software. After preoperative or intraoperative CT registration, the robotic arm aligns a needle guide along single or multiple planned trajectories while the interventional radiologist manually inserts the ablation probe, followed by post-procedure CT margin verification across liver, kidney, abdominal, lung, and musculoskeletal tumors.",
+  "regulatory": [
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211645",
+      "body": "FDA 510k",
+      "year": 2022,
+      "product_code": "JAK",
+      "panel": "RA"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223758",
+      "body": "FDA 510k",
+      "year": 2023,
+      "product_code": "JAK",
+      "panel": "RA"
+    },
+    {
+      "url": "https://www.quantumsurgical.com/news/quantum-surgical-obtains-ce-mark-approval-to-treat-patients-with-bone-tumors-and-lesions-using-its-epione-r-robot-7lvrr",
+      "body": "CE",
+      "year": 2021,
+      "last_verified": "2026-12-06"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Evaluation of a New CT-Guided Robotic System for Percutaneous Needle Insertion for Thermal Ablation of Liver Tumors: A Prospective Pilot Study",
+      "url": "https://doi.org/10.1007/s00270-022-03267-z",
+      "year": 2022,
+      "journal": "CardioVascular and Interventional Radiology",
+      "doi": "10.1007/s00270-022-03267-z",
+      "pmid": "36127519",
+      "citations": 55
+    },
+    {
+      "title": "Robotic assistance for percutaneous needle insertion in the kidney: preclinical proof on a swine animal model",
+      "url": "https://doi.org/10.1186/s41747-022-00265-1",
+      "year": 2022,
+      "journal": "European Radiology Experimental",
+      "doi": "10.1186/s41747-022-00265-1",
+      "pmid": "35257224",
+      "citations": 23
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2021,
+    "note": "CE marked in September 2021 and FDA 510(k) cleared in February 2022 for CT-guided percutaneous tumor ablation.",
+    "source_url": "https://www.fiercebiotech.com/medtech/fda-clears-quantum-surgicals-liver-cancer-focused-ablation-robot"
+  }
+}

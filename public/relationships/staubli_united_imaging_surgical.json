@@ -1,0 +1,12 @@
+{
+  "id": "staubli_united_imaging_surgical",
+  "source": "staubli",
+  "target": "united_imaging_surgical",
+  "type": "oem",
+  "subtype": "6-Axis Robotic Arm OEM (uIGS Brain 750)",
+  "year": 2025,
+  "note": "United Imaging Surgical integrates a Stäubli 6-axis robotic arm into its uIGS Brain 750 cranial neurosurgery platform.",
+  "sources": [
+    "https://roboticsandautomationnews.com/2026/04/23/staubli-launches-tx2-60l-medx-ready-medical-robot/100936/"
+  ]
+}
