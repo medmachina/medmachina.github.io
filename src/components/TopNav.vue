@@ -39,9 +39,20 @@
         </router-link>
       </nav>
 
-      <router-link to="/" class="site-logo-link" style="display: flex; align-items: center; text-decoration: none; flex-shrink: 0;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
+      <div class="logo-wrap">
+        <router-link
+          to="/"
+          class="site-logo-link"
+          aria-describedby="logo-pronunciation"
+        >
+          <img src="/text-logo.svg" alt="Med Machina logo" class="global-logo" />
+        </router-link>
+        <div id="logo-pronunciation" role="tooltip" class="logo-pronunciation-popup">
+          <div class="pronunciation-ipa">/mɛd ˈmɑː.kɪ.nə/</div>
+          <div class="pronunciation-plain">med <strong>MAH</strong>-kih-nuh</div>
+          <div class="pronunciation-note">from Latin <em>māchina</em></div>
+        </div>
+      </div>
     </div>
 
     <nav
@@ -130,6 +141,76 @@ function openDisclaimer() {
   border-color: var(--color-border) !important;
 }
 
+.logo-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.site-logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo-pronunciation-popup {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 300;
+  min-width: 190px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  background-color: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.logo-pronunciation-popup::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  right: 28px;
+  width: 10px;
+  height: 10px;
+  background-color: var(--color-background-soft);
+  border-top: 1px solid var(--color-border);
+  border-left: 1px solid var(--color-border);
+  transform: rotate(45deg);
+}
+
+.logo-wrap:hover .logo-pronunciation-popup,
+.logo-wrap:focus-within .logo-pronunciation-popup {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pronunciation-ipa {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--color-heading);
+  letter-spacing: 0.01em;
+}
+
+.pronunciation-plain {
+  font-size: 0.82rem;
+  margin-top: 0.1rem;
+}
+
+.pronunciation-note {
+  font-size: 0.72rem;
+  opacity: 0.72;
+  margin-top: 0.15rem;
+}
+
 @media (max-width: 768px) {
   .top-nav-bar {
     flex-direction: column-reverse;
@@ -143,6 +224,23 @@ function openDisclaimer() {
 
   .resources-submenu {
     justify-content: center;
+  }
+
+  .logo-pronunciation-popup {
+    right: auto;
+    left: 50%;
+    transform: translate(-50%, -4px);
+  }
+
+  .logo-pronunciation-popup::before {
+    right: auto;
+    left: 50%;
+    margin-left: -5px;
+  }
+
+  .logo-wrap:hover .logo-pronunciation-popup,
+  .logo-wrap:focus-within .logo-pronunciation-popup {
+    transform: translate(-50%, 0);
   }
 }
 </style>
