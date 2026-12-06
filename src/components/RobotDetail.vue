@@ -245,6 +245,99 @@
         </div>
       </div>
 
+      <!-- Related Systems card -->
+      <div v-if="hasAnyRelatedSystems" class="card mb-4">
+        <div class="card-body">
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+            <div>
+              <h2 class="card-title h5 mb-0">Related Systems</h2>
+              <p class="small text-muted mb-0">
+                Systems sharing clinical applications, tracking or kinematics, or OEM hardware.
+              </p>
+            </div>
+            <div class="btn-group btn-group-sm" role="group" aria-label="Related systems filter">
+              <button
+                type="button"
+                class="btn related-mode-btn"
+                :class="relatedMode === 'all' ? 'btn-primary' : 'btn-outline-secondary'"
+                @click="relatedMode = 'all'"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="btn related-mode-btn"
+                :class="relatedMode === 'clinical' ? 'btn-primary' : 'btn-outline-secondary'"
+                @click="relatedMode = 'clinical'"
+              >
+                Clinical peers
+              </button>
+              <button
+                type="button"
+                class="btn related-mode-btn"
+                :class="relatedMode === 'architecture' ? 'btn-primary' : 'btn-outline-secondary'"
+                @click="relatedMode = 'architecture'"
+              >
+                Architecture &amp; OEM
+              </button>
+            </div>
+          </div>
+
+          <div v-if="relatedSystems.length > 0" class="row g-3">
+            <div
+              v-for="item in relatedSystems"
+              :key="item.robot.id"
+              class="col-12 col-md-6 col-lg-4"
+            >
+              <div
+                class="card h-100 related-system-card"
+                role="link"
+                tabindex="0"
+                @click="goToRobot(item.robot.id)"
+                @keydown.enter="goToRobot(item.robot.id)"
+              >
+                <img
+                  v-if="getRobotCardPhoto(item.robot)"
+                  :src="getRobotCardPhoto(item.robot)"
+                  :alt="item.robot.name"
+                  class="card-img-top related-card-img"
+                  loading="lazy"
+                  @error="handleRelatedThumbError"
+                />
+                <div class="card-body py-2 px-3 d-flex flex-column">
+                  <div class="d-flex align-items-start justify-content-between gap-2">
+                    <div class="fw-semibold related-card-title">{{ item.robot.name }}</div>
+                    <span v-if="item.robot.introduction_year" class="small text-muted flex-shrink-0">
+                      {{ item.robot.introduction_year }}
+                    </span>
+                  </div>
+                  <div v-if="item.company" class="small text-muted mb-2">
+                    {{ item.company.name }}
+                  </div>
+                  <div v-if="item.reasons.length > 0" class="mt-auto pt-1 d-flex flex-wrap gap-1">
+                    <router-link
+                      v-for="(reason, rIdx) in item.reasons"
+                      :key="`${item.robot.id}-${rIdx}`"
+                      :to="getReasonRoute(reason)"
+                      class="badge text-decoration-none related-reason-badge"
+                      :class="getReasonBadgeClass(reason)"
+                      :title="getReasonTooltip(reason)"
+                      @click.stop
+                    >
+                      {{ reason.label }}
+                    </router-link>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p v-else class="small text-muted mb-0">
+            No strong matches in this view. Try switching to <strong>All</strong>.
+          </p>
+        </div>
+      </div>
+
     </div>
 
     <div v-if="!project">
@@ -275,14 +368,17 @@ import { updateSeo } from '../utils/seo';
 import { getCategoryDescription, getTagDescription, getUsageDescription } from '../utils/tagDescriptions.js';
 import { getUnitsCategory } from '../utils/unitsDeployed.js';
 import { getCountryName } from '../utils/countryCodes.js';
+import { getRelatedSystems } from '../utils/relatedSystems.js';
 
 const route = useRoute();
 const router = useRouter();
 const allRobots = ref([]);
 const allOem = ref([]);
+const allRelationships = ref([]);
 const project = ref(null);
 const companies = ref([]);
 const invalidPhotoUrls = ref(new Set()); // Set to store invalid image URLs
+const relatedMode = ref('all');
 
 // Computed property for project categories
 const projectCategories = computed(() => {
@@ -307,6 +403,7 @@ const projectUsages = computed(() => {
 
 function selectRobotById(id) {
   invalidPhotoUrls.value = new Set();
+  relatedMode.value = 'all';
   project.value = allRobots.value.find(p => String(p.id) === String(id)) || null;
   if (!project.value && allOem.value.some(o => String(o.id) === String(id))) {
     router.replace(`/oem/${id}`);
@@ -353,18 +450,89 @@ watch(() => route.params.id, (newId) => {
 });
 
 onMounted(async () => {
-  const [resRobots, resCompanies, resOem] = await Promise.all([
+  const [resRobots, resCompanies, resOem, resRelationships] = await Promise.all([
     fetch('/robots.json'),
     fetch('/companies.json'),
-    fetch('/oem.json')
+    fetch('/oem.json'),
+    fetch('/relationships.json')
   ]);
   allRobots.value = await resRobots.json();
   companies.value = await resCompanies.json();
   if (resOem.ok) {
     allOem.value = await resOem.json();
   }
+  if (resRelationships.ok) {
+    allRelationships.value = await resRelationships.json();
+  }
   selectRobotById(route.params.id);
 });
+
+const relatedSystemsAll = computed(() => {
+  if (!project.value?.id || !allRobots.value.length) return [];
+  return getRelatedSystems(project.value.id, {
+    robots: allRobots.value,
+    companies: companies.value,
+    oem: allOem.value,
+    relationships: allRelationships.value,
+    mode: 'all',
+    limit: 6,
+  });
+});
+
+const hasAnyRelatedSystems = computed(() => relatedSystemsAll.value.length > 0);
+
+const relatedSystems = computed(() => {
+  if (!project.value?.id || !allRobots.value.length) return [];
+  if (relatedMode.value === 'all') return relatedSystemsAll.value;
+  return getRelatedSystems(project.value.id, {
+    robots: allRobots.value,
+    companies: companies.value,
+    oem: allOem.value,
+    relationships: allRelationships.value,
+    mode: relatedMode.value,
+    limit: 6,
+  });
+});
+
+function goToRobot(id) {
+  router.push(`/robot/${id}`);
+}
+
+function getRobotCardPhoto(robot) {
+  if (!Array.isArray(robot?.photos)) return null;
+  const valid = robot.photos.find(p => p && p.url && isUrl(p.url));
+  return valid ? valid.url : null;
+}
+
+function handleRelatedThumbError(event) {
+  event.target.src = '/text-logo.svg';
+}
+
+function getReasonRoute(reason) {
+  if (reason.kind === 'oem') return `/oem/${reason.id}`;
+  if (reason.kind === 'oem_supplier' || reason.kind === 'company') return `/company/${reason.id}`;
+  if (reason.queryKey && reason.queryVal) {
+    return { path: '/', query: { [reason.queryKey]: reason.queryVal } };
+  }
+  return '/';
+}
+
+function getReasonBadgeClass(reason) {
+  if (reason.kind === 'oem' || reason.kind === 'oem_supplier') return 'bg-warning text-dark';
+  if (reason.kind === 'usage') return 'bg-success';
+  if (reason.kind === 'category') return 'category-cloud-badge';
+  if (reason.kind === 'company') return 'bg-primary';
+  return 'bg-secondary';
+}
+
+function getReasonTooltip(reason) {
+  if (reason.kind === 'tag') return getTagDescription(reason.queryVal) || `Shared feature: ${reason.label}`;
+  if (reason.kind === 'usage') return getUsageDescription(reason.queryVal) || `Shared clinical usage: ${reason.label}`;
+  if (reason.kind === 'category') return getCategoryDescription(reason.queryVal) || `Shared category: ${reason.label}`;
+  if (reason.kind === 'oem') return `Shared OEM subsystem: ${reason.label}`;
+  if (reason.kind === 'oem_supplier') return `Shared OEM supplier: ${reason.label}`;
+  return reason.label;
+}
 
 const integratedOemSubsystems = computed(() => {
   if (!project.value?.id || !allOem.value.length) return [];
@@ -883,5 +1051,39 @@ h3 {
 .url-title-btn:hover {
   background-color: rgba(var(--color-primary-rgb), 0.1);
   text-decoration: underline;
+}
+
+.related-mode-btn {
+  min-width: auto;
+  font-size: 0.8rem;
+}
+
+.related-system-card {
+  cursor: pointer;
+  background-color: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.related-system-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+}
+
+.related-card-img {
+  height: 140px;
+  object-fit: cover;
+  background-color: #fff;
+}
+
+.related-card-title {
+  color: var(--color-heading);
+}
+
+.related-reason-badge {
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
 }
 </style>

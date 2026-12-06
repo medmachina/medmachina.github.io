@@ -392,6 +392,18 @@
           "description": "Integrates optical camera tracking of fiducial markers for registration and tool guidance."
         },
         {
+          "const": "Mechanical tracking",
+          "description": "Tracks patient anatomy via a physical kinematic link arm attached to the patient or bone rather than an optical camera."
+        },
+        {
+          "const": "Electromagnetic navigation",
+          "description": "Tracks catheters, needles, or instruments inside a low-intensity electromagnetic field without optical line-of-sight constraints."
+        },
+        {
+          "const": "Shape sensing",
+          "description": "Measures real-time 3D catheter or instrument shape using embedded fiber-optic sensors."
+        },
+        {
           "const": "Motorized table",
           "description": "Includes integrated powered patient positioning table."
         },
