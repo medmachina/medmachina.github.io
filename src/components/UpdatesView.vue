@@ -1,18 +1,6 @@
 <template>
   <div class="updates-page">
-    <header class="d-flex align-items-center justify-content-between px-0 py-2 mb-3 border-bottom">
-      <div class="d-flex align-items-center flex-wrap gap-2">
-        <h1 class="mb-0 me-3">Updates</h1>
-        <router-link to="/" class="btn btn-outline-primary">Robots</router-link>
-        <router-link to="/companies" class="btn btn-outline-primary">Companies</router-link>
-        <router-link to="/map" class="btn btn-outline-primary">Map</router-link>
-        <router-link to="/publications" class="btn btn-outline-primary">Publications</router-link>
-      </div>
-      <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
-    </header>
-
+    <h1 class="visually-hidden">Updates</h1>
     <main class="container-fluid px-0 pt-1 pb-4">
       <p class="text-muted mb-3">
         Chronological log of newly added surgical robots, company profiles, targeted dataset updates, and site features.

@@ -1,12 +1,7 @@
 <template>
   <div v-if="company">
-    <div class="header-with-logo d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
-      <h1 class="mb-0">
-        <router-link to="/companies" class="btn btn-outline-primary btn-lg" style="vertical-align:middle;">Companies</router-link> {{ company.name }}
-      </h1>
-      <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
+    <div class="mb-3 pb-2 border-bottom">
+      <h1 class="mb-0">{{ company.name }}</h1>
     </div>
 
     <div class="container pt-2 pb-4">

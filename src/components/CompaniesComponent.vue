@@ -1,19 +1,7 @@
 <template>
   <div>
-    <header class="d-flex align-items-center justify-content-between px-0 py-2 mb-3 border-bottom">
-      <div class="d-flex align-items-center flex-wrap gap-2">
-        <h1 class="mb-0 me-3">Companies</h1>
-        <router-link to="/" class="btn btn-outline-primary">Robots</router-link>
-        <router-link to="/map" class="btn btn-outline-primary">Map</router-link>
-        <router-link to="/updates" class="btn btn-outline-primary">Updates</router-link>
-        <router-link to="/publications" class="btn btn-outline-primary">Publications</router-link>
-      </div>
-      <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
-    </header>
-
-    <main class="container-fluid pt-2 pb-4">
+    <h1 class="visually-hidden">Companies</h1>
+    <main class="container-fluid pt-1 pb-4">
       <div class="row">
         <section class="col-md-9 mb-4">
           <div class="d-flex align-items-center mb-3">

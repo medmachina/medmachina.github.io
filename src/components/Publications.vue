@@ -1,19 +1,7 @@
 <template>
   <div>
-    <header class="d-flex align-items-center justify-content-between px-0 py-2 mb-3 border-bottom">
-      <div class="d-flex align-items-center flex-wrap gap-2">
-        <h1 class="mb-0 me-3">Publications</h1>
-        <router-link to="/" class="btn btn-outline-primary">Robots</router-link>
-        <router-link to="/companies" class="btn btn-outline-primary">Companies</router-link>
-        <router-link to="/map" class="btn btn-outline-primary">Map</router-link>
-        <router-link to="/updates" class="btn btn-outline-primary">Updates</router-link>
-      </div>
-      <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
-    </header>
-
-    <main class="container-fluid pt-2 pb-4">
+    <main class="container-fluid px-0 pt-1 pb-4">
+      <h1 class="h3 mb-2">Publications</h1>
       <p class="text-muted mb-3">
         Articles covering the field of medical and surgical robotics.
       </p>

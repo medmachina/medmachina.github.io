@@ -1,18 +1,6 @@
 <template>
   <div class="map-page">
-    <header class="d-flex align-items-center justify-content-between px-0 py-2 mb-3 border-bottom">
-      <div class="d-flex align-items-center flex-wrap gap-2">
-        <h1 class="mb-0 me-3">Map</h1>
-        <router-link to="/" class="btn btn-outline-primary">Robots</router-link>
-        <router-link to="/companies" class="btn btn-outline-primary">Companies</router-link>
-        <router-link to="/updates" class="btn btn-outline-primary">Updates</router-link>
-        <router-link to="/publications" class="btn btn-outline-primary">Publications</router-link>
-      </div>
-      <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
-    </header>
-
+    <h1 class="visually-hidden">Map</h1>
     <main class="container-fluid px-0 pt-1 pb-4">
       <!-- Top Search & Controls Bar -->
       <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">

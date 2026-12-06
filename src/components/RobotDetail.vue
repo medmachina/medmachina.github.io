@@ -1,14 +1,10 @@
 <template>
   <div class="project-detail">
-    <div class="header d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
+    <div class="mb-3 pb-2 border-bottom">
       <h1 class="project-title mb-0">
-        <router-link to="/" class="btn btn-outline-primary btn-lg" style="vertical-align:middle;">Robots</router-link>
         {{ filteredProject["name"] }}
         <span v-if="companyInfo" style="font-size:.85em;">(<router-link :to="`/company/${companyInfo.name}`">{{ companyInfo.name }}</router-link>)</span>
       </h1>
-      <router-link to="/" style="display: flex; align-items: center; text-decoration: none; flex-shrink: 0; margin-left: 1rem;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
     </div>
 
     <div class="container-fluid px-0">

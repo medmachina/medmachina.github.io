@@ -1,14 +1,9 @@
 <template>
-  <div class="container">
+  <div class="container px-0">
     <!-- Header -->
-    <div class="header-with-logo d-flex align-items-center justify-content-between mb-4">
-      <div>
-        <h1 class="mb-1 title">How to Contribute</h1>
-        <p class="text-muted mb-0">Help build and refine the open-source medical and surgical robotics directory</p>
-      </div>
-      <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
+    <div class="mb-4">
+      <h1 class="h3 mb-1 title">How to Contribute</h1>
+      <p class="text-muted mb-0">Help build and refine the open-source medical and surgical robotics directory</p>
     </div>
 
     <!-- Introduction Card -->

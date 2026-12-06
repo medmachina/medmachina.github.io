@@ -1,11 +1,6 @@
 <template>
-  <div class="container">
-    <div class="d-flex align-items-center justify-content-between mb-4">
-      <h1 class="mb-0 title">Links</h1>
-      <router-link to="/" style="display: flex; align-items: center; text-decoration: none;">
-        <img src="/text-logo.svg" alt="medmachina logo" class="global-logo" />
-      </router-link>
-    </div>
+  <div class="container px-0">
+    <h1 class="h3 mb-3 title">Links</h1>
 
     <div class="card mb-4">
       <div class="card-body">

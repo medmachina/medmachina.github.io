@@ -1,11 +1,10 @@
 <template>
+  <TopNav />
   <router-view />
   <DisclaimerModal />
   <footer class="footer">
     <p>
-      <a href="#" @click.prevent="openDisclaimer">Disclaimer</a> |
-      <router-link to="/contribute">How to Contribute</router-link> |
-      <router-link to="/links">Links</router-link>
+      <a href="#" @click.prevent="openDisclaimer">Disclaimer</a>
       <br />
       Joris Deguet, Anton Deguet, Aravind S. Kumar
       <br />
@@ -18,6 +17,7 @@
 
 <script setup>
 import { ref, onMounted } from 'vue';
+import TopNav from './components/TopNav.vue';
 import DisclaimerModal from './components/DisclaimerModal.vue';
 
 const commitDate = __COMMIT_DATE__;
