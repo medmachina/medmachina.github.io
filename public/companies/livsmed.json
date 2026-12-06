@@ -2,6 +2,11 @@
   "id": "livsmed",
   "name": "LivsMed",
   "country": "South Korea",
+  "location": {
+    "city": "Seongnam",
+    "lat": 37.4201,
+    "lng": 127.1262
+  },
   "urls": [
     {
       "caption": "LivsMed",

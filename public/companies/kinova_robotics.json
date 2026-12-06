@@ -2,6 +2,11 @@
   "id": "kinova_robotics",
   "name": "Kinova Robotics",
   "country": "Canada",
+  "location": {
+    "city": "Boisbriand, QC",
+    "lat": 45.6167,
+    "lng": -73.8333
+  },
   "urls": [
     {
       "caption": "Kinova Medical Robotics",

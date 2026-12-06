@@ -5,7 +5,7 @@
     "Flexible & Endoluminal"
   ],
   "db_added": "2025-07-30",
-  "introduction_year": 2025,
+  "introduction_year": 2023,
   "urls": [
     {
       "caption": "Noah Medical",
@@ -50,6 +50,20 @@
       "year": 2023,
       "product_code": "EOQ",
       "panel": "EN"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42723703/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42182645/",
+      "type": "commercial"
     }
   ],
   "units_deployed": {

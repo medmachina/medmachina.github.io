@@ -91,5 +91,13 @@
       "pmid": "32936390",
       "citations": 18
     }
+  ],
+  "installations": [
+    {
+      "country_code": "KR",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27873012/",
+      "type": "commercial"
+    }
   ]
 }

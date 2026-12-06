@@ -133,6 +133,68 @@
       "panel": "CV"
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27189238/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AE",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30671266/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31217793/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31366804/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35282671/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35764819/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38116535/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38365501/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37001986/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43011793/",
+      "type": "commercial"
+    }
+  ],
   "db_added": "2026-09-18",
   "lifecycle": {
     "status": "discontinued",

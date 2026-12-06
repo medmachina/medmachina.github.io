@@ -92,6 +92,122 @@
       "panel": "SU"
     }
   ],
+  "installations": [
+    {
+      "country_code": "CL",
+      "year": 2021,
+      "url": "https://news.medtronic.com/2021-06-22-First-Procedure-in-the-World-with-Medtronic-Hugo-TM-Robotic-Assisted-Surgery-System-Performed-at-Clinica-Santa-Maria-in-Chile",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2021,
+      "url": "https://news.medtronic.com/Robotic-Assisted-Surgery-Technologies",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PA",
+      "year": 2021,
+      "url": "https://news.medtronic.com/Robotic-Assisted-Surgery-Technologies",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2022,
+      "url": "https://www.massdevice.com/medtronic-performs-first-procedure-with-hugo-surgical-robot-in-europe/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37901385/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ES",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37060760/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IL",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37603037/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37342791/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DK",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38031442/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38741376/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PT",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39458021/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41825812/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CA",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43007560/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127133/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IE",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42474832/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42503844/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SA",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43005769/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42828618/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2026,
+      "url": "https://www.prnewswire.com/news-releases/medtronic-announces-first-surgery-with-hugo-robotic-assisted-surgery-system-in-the-us-performed-at-cleveland-clinic-302689203.html",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Robot-assisted Radical Prostatectomy with the Novel Hugo Robotic System: Initial Experience and Optimal Surgical Set-up at a Tertiary Referral Robotic Center",

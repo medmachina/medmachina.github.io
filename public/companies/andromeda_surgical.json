@@ -2,6 +2,11 @@
   "id": "andromeda_surgical",
   "name": "Andromeda Surgical",
   "country": "United States",
+  "location": {
+    "city": "San Francisco, CA",
+    "lat": 37.7749,
+    "lng": -122.4194
+  },
   "founded_year": 2023,
   "employee_count": "10-50",
   "urls": [

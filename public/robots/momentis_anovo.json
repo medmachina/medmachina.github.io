@@ -89,6 +89,14 @@
       "panel": "SU"
     }
   ],
+  "installations": [
+    {
+      "country_code": "IL",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40442741/",
+      "type": "commercial"
+    }
+  ],
   "units_deployed": {
     "count": 20,
     "source_url": "https://www.momentissurgical.com"

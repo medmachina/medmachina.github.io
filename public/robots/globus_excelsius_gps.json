@@ -106,6 +106,44 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32922884/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38957773/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40649093/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ES",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39674279/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ID",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40636917/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40312043/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Next-Generation Robotic Spine Surgery: First Report on Feasibility, Safety, and Learning Curve",

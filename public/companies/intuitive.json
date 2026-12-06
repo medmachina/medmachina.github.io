@@ -2,6 +2,11 @@
   "id": "intuitive",
   "name": "Intuitive",
   "country": "United States",
+  "location": {
+    "city": "Sunnyvale, CA",
+    "lat": 37.3688,
+    "lng": -122.0363
+  },
   "urls": [
     {
       "caption": "Intuitive",

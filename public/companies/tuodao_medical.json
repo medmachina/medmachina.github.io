@@ -2,6 +2,11 @@
   "id": "tuodao_medical",
   "name": "Tuodao Medical",
   "country": "China",
+  "location": {
+    "city": "Nanjing",
+    "lat": 32.0603,
+    "lng": 118.7969
+  },
   "urls": [
     {
       "caption": "Tuodao Medical",

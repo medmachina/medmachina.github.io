@@ -149,6 +149,16 @@ def verify_all_urls(robots_data: List[Dict], verify_photos: bool = True) -> Tupl
                     if site_url:
                         all_urls.append((robot_name, 'photo:site', site_url))
 
+        # Collect installation source URLs
+        installations_array = robot.get('installations') or []
+        for inst_entry in installations_array:
+            if isinstance(inst_entry, dict):
+                inst_url = inst_entry.get('url')
+                cc = inst_entry.get('country_code', '?')
+                yr = inst_entry.get('year', '?')
+                if inst_url:
+                    all_urls.append((robot_name, f"installation:{cc}:{yr}", inst_url))
+
     valid_urls = []
     invalid_urls = []
 
@@ -260,6 +270,21 @@ def main():
             logger.error("  ... (additional errors truncated)")
         sys.exit(1)
     logger.info("✓ Schema validation passed")
+
+    # Validate installation uniqueness & chronological bounds
+    from build_robots import validate_installations, _load_company_founded_by_robot
+    company_founded_by_robot = _load_company_founded_by_robot()
+    inst_errors = []
+    for robot in robots_data:
+        inst_errors.extend(
+            validate_installations(robot, Path(f"{robot.get('id', 'unknown')}.json"), company_founded_by_robot)
+        )
+    if inst_errors:
+        logger.error(f"\n✗ Installation validation failed: {len(inst_errors)} error(s)")
+        for err in inst_errors:
+            logger.error(f"  - {err}")
+        sys.exit(1)
+    logger.info("✓ Installation validation passed")
     
     # Verify URLs (always include photos)
     valid_urls, invalid_urls = verify_all_urls(robots_data, verify_photos=True)

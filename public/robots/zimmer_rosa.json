@@ -5,7 +5,7 @@
     "Orthopedic, Spine & Cranial"
   ],
   "db_added": "2025-11-24",
-  "introduction_year": 2012,
+  "introduction_year": 2009,
   "urls": [
     {
       "caption": "Zimmer Biomet ROSA",
@@ -226,6 +226,158 @@
       "year": 2014,
       "product_code": "",
       "panel": ""
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "FR",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25170634/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24448180/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28254596/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30078277/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30481770/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29408592/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36013044/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37280658/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GR",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35552535/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RO",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37959414/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37861507/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38706810/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38923248/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38461736/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38326363/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RU",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38334728/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TH",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39152500/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40095071/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ID",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41458901/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NL",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39815282/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39564082/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ES",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42671717/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IL",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41144626/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "MY",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42355452/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PL",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117431/",
+      "type": "commercial"
     }
   ],
   "publications": [

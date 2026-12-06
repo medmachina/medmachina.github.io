@@ -53,5 +53,13 @@
   "units_deployed": {
     "count": 35,
     "source_url": "http://www.medbotsurgical.com/en/"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34249612/",
+      "type": "commercial"
+    }
+  ]
 }

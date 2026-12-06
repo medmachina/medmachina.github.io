@@ -2,6 +2,11 @@
   "id": "lem_surgical",
   "name": "LEM Surgical",
   "country": "Switzerland",
+  "location": {
+    "city": "Bern",
+    "lat": 46.948,
+    "lng": 7.4474
+  },
   "urls": [
     {
       "caption": "LEM Surgical",

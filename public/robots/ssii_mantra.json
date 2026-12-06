@@ -5,7 +5,7 @@
     "RAMIS"
   ],
   "db_added": "2025-07-30",
-  "introduction_year": 2024,
+  "introduction_year": 2022,
   "urls": [
     {
       "caption": "SSI, Mantra",
@@ -53,5 +53,25 @@
   "units_deployed": {
     "count": 65,
     "source_url": "https://ssinnovations.com/ssi-mantra/"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "IN",
+      "year": 2022,
+      "url": "https://ssinnovations.com/mantra-the-journey-has-begun/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AE",
+      "year": 2023,
+      "url": "https://www.massdevice.com/ss-innovations-international-surgical-robot-sale/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "EC",
+      "year": 2025,
+      "url": "https://www.medtechdive.com/news/SS-Innovations-Mantra-3-robot-cardiac-surgery-Ecuador/750867/",
+      "type": "commercial"
+    }
+  ]
 }

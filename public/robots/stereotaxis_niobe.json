@@ -87,6 +87,62 @@
       "panel": "CV"
     }
   ],
+  "installations": [
+    {
+      "country_code": "DE",
+      "year": 2004,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14697720/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16580527/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16775896/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NL",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18307222/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2009,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19263204/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PT",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23790283/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26017889/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25783219/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28040291/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Initial Experience With Remote Catheter Ablation Using a Novel Magnetic Navigation System",

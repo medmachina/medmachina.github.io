@@ -2,6 +2,11 @@
   "id": "haply_robotics",
   "name": "Haply Robotics",
   "country": "Canada",
+  "location": {
+    "city": "Montreal, QC",
+    "lat": 45.5017,
+    "lng": -73.5673
+  },
   "urls": [
     {
       "caption": "Haply Robotics",

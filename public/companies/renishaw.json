@@ -2,6 +2,11 @@
   "id": "renishaw",
   "name": "Renishaw",
   "country": "United Kingdom",
+  "location": {
+    "city": "Wotton-under-Edge",
+    "lat": 51.6376,
+    "lng": -2.3502
+  },
   "urls": [
     {
       "caption": "Renishaw",

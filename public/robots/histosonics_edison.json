@@ -69,6 +69,14 @@
       "panel": "SU"
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41265042/",
+      "type": "commercial"
+    }
+  ],
   "lifecycle": {
     "status": "active",
     "year": 2023,

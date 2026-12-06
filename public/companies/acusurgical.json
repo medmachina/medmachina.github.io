@@ -2,6 +2,11 @@
   "id": "acusurgical",
   "name": "AcuSurgical",
   "country": "France",
+  "location": {
+    "city": "Montpellier",
+    "lat": 43.6108,
+    "lng": 3.8767
+  },
   "urls": [
     {
       "caption": "AcuSurgical ",

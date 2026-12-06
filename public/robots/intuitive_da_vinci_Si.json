@@ -93,6 +93,236 @@
       "panel": "GU"
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2009,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19683769/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2011,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21948180/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23158485/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21868422/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22179472/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CA",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23674418/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23709448/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RO",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23700070/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AE",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25438110/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23846665/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24680161/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NL",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26158026/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25084245/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25360767/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26176248/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ES",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24574007/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26530845/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28044247/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28232904/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "EG",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30245874/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PL",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29732201/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31672035/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29582801/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AR",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33912513/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IL",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33928114/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SE",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34778356/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TH",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34104636/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FI",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34935090/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RU",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36098582/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CL",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37229062/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DK",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37389741/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KW",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38569485/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NO",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39252077/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BG",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40485579/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "EC",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41303156/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GR",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40878526/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ZA",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39800908/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "VN",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41559924/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Face, content and construct validity of a novel robotic surgery simulator",

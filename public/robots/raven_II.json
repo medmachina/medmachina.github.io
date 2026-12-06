@@ -79,5 +79,19 @@
     "year": 2026,
     "note": "Commercial manufacturing and support through Applied Dexterity ended after the company ceased operations; existing open-source units remain in academic research laboratories.",
     "source_url": "https://web.archive.org/web/20260607231038/https://applieddexterity.com/"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23204264/",
+      "type": "research"
+    },
+    {
+      "country_code": "FR",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28914409/",
+      "type": "research"
+    }
+  ]
 }

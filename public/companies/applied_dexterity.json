@@ -2,6 +2,11 @@
   "id": "applied_dexterity",
   "name": "Applied Dexterity",
   "country": "United States",
+  "location": {
+    "city": "Seattle, WA",
+    "lat": 47.6062,
+    "lng": -122.3321
+  },
   "urls": [
     {
       "caption": "Applied Dexterity (Original Site)",

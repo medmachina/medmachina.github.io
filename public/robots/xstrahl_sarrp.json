@@ -125,5 +125,79 @@
       "pmid": "29542820",
       "citations": 16
     }
+  ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18982656/",
+      "type": "research"
+    },
+    {
+      "country_code": "BE",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25069566/",
+      "type": "research"
+    },
+    {
+      "country_code": "DE",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28808749/",
+      "type": "research"
+    },
+    {
+      "country_code": "GB",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27524406/",
+      "type": "research"
+    },
+    {
+      "country_code": "CA",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29741161/",
+      "type": "research"
+    },
+    {
+      "country_code": "FR",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29701998/",
+      "type": "research"
+    },
+    {
+      "country_code": "BR",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31775123/",
+      "type": "research"
+    },
+    {
+      "country_code": "CH",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33179609/",
+      "type": "research"
+    },
+    {
+      "country_code": "AU",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35073960/",
+      "type": "research"
+    },
+    {
+      "country_code": "CN",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35467478/",
+      "type": "research"
+    },
+    {
+      "country_code": "ES",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38556454/",
+      "type": "research"
+    },
+    {
+      "country_code": "KR",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39740400/",
+      "type": "research"
+    }
   ]
 }

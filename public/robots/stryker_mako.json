@@ -5,7 +5,7 @@
     "Orthopedic, Spine & Cranial"
   ],
   "db_added": "2025-07-30",
-  "introduction_year": 2018,
+  "introduction_year": 2006,
   "urls": [
     {
       "caption": "Stryker, Mako",
@@ -218,6 +218,164 @@
       "year": 2025,
       "product_code": "OLO",
       "panel": "NE"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2010,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20014154/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27098321/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30370291/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31794587/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32114810/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GR",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32099707/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32952328/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33261303/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NZ",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32030503/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33368137/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TH",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32660619/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33880612/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35011960/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33141246/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33713872/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AT",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35864240/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35507089/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CA",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38383530/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "MY",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39105997/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38217557/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41227286/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CL",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40832623/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ES",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41221338/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42199871/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FI",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42690128/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SA",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42292191/",
+      "type": "commercial"
     }
   ],
   "publications": [

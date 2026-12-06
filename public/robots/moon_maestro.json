@@ -5,7 +5,7 @@
     "RAMIS"
   ],
   "db_added": "2025-07-30",
-  "introduction_year": 2024,
+  "introduction_year": 2022,
   "urls": [
     {
       "caption": "Moon Surgical, Maestro",
@@ -61,6 +61,26 @@
       "year": 2023,
       "product_code": "",
       "panel": ""
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "BE",
+      "year": 2022,
+      "url": "https://sofinnovapartners.com/news/moon-surgical-completes-first-human-clinical-study-maestro-tm-surgical",
+      "type": "clinical_trial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2023,
+      "url": "https://www.massdevice.com/moon-surgical-first-maestro-cases-france/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2023,
+      "url": "https://www.biospace.com/moon-surgical-announces-first-clinical-cases-in-the-u-s-using-maestro-system",
+      "type": "commercial"
     }
   ],
   "units_deployed": {

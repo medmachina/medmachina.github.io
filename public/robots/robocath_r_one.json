@@ -55,6 +55,26 @@
       "url": "https://www.robocath.com"
     }
   ],
+  "installations": [
+    {
+      "country_code": "DE",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39582771/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40232284/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39692117/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Evaluation of the R-One robotic system for percutaneous coronary intervention: the R-EVOLUTION study",

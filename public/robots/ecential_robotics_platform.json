@@ -87,6 +87,14 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "FR",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34111631/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Radiation Exposure Analysis on 274 Patients With Vertebral Augmentation Using the Surgivisio Intraoperative Navigation System",

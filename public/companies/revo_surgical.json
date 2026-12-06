@@ -2,6 +2,11 @@
   "id": "revo_surgical",
   "name": "Revo Surgical",
   "country": "South Korea",
+  "location": {
+    "city": "Hwaseong",
+    "lat": 37.1995,
+    "lng": 126.8312
+  },
   "urls": [
     {
       "caption": "Revo Surgical",

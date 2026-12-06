@@ -2,6 +2,11 @@
   "id": "remedy_robotics",
   "name": "Remedy Robotics",
   "country": "United States",
+  "location": {
+    "city": "San Francisco, CA",
+    "lat": 37.7749,
+    "lng": -122.4194
+  },
   "founded_year": 2021,
   "company_type": "Private",
   "employee_count": "11-50",

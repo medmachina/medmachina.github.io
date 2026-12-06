@@ -2,6 +2,11 @@
   "id": "sentante",
   "name": "Sentante",
   "country": "Lithuania",
+  "location": {
+    "city": "Kaunas",
+    "lat": 54.8985,
+    "lng": 23.9036
+  },
   "founded_year": 2017,
   "company_type": "Private",
   "status": {

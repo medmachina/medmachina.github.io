@@ -2,6 +2,11 @@
   "id": "dvrk_consortium",
   "name": "dVRK Consortium",
   "country": "United States",
+  "location": {
+    "city": "Baltimore, MD",
+    "lat": 39.3299,
+    "lng": -76.6205
+  },
   "urls": [
     {
       "caption": "dVRK Consortium home page",

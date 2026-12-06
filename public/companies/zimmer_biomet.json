@@ -2,6 +2,11 @@
   "id": "zimmer_biomet",
   "name": "Zimmer Biomet",
   "country": "United States",
+  "location": {
+    "city": "Warsaw, IN",
+    "lat": 41.2381,
+    "lng": -85.853
+  },
   "urls": [
     {
       "caption": "Zimmer Biomet",

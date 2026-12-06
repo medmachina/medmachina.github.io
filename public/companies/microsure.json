@@ -2,6 +2,11 @@
   "id": "microsure",
   "name": "Microsure",
   "country": "Netherlands",
+  "location": {
+    "city": "Eindhoven",
+    "lat": 51.4416,
+    "lng": 5.4697
+  },
   "urls": [
     {
       "caption": "Microsure",

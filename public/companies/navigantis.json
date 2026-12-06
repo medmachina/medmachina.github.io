@@ -2,6 +2,11 @@
   "id": "navigantis",
   "name": "Navigantis",
   "country": "United States",
+  "location": {
+    "city": "Miami, FL",
+    "lat": 25.7617,
+    "lng": -80.1918
+  },
   "founded_year": 2022,
   "db_added": "2026-12-04",
   "company_type": "Private",

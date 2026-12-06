@@ -2,6 +2,11 @@
   "id": "virtuoso_surgical",
   "name": "Virtuoso Surgical",
   "country": "United States",
+  "location": {
+    "city": "Nashville, TN",
+    "lat": 36.1627,
+    "lng": -86.7816
+  },
   "founded_year": 2016,
   "urls": [
     {

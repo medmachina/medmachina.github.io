@@ -123,6 +123,62 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29413734/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34966473/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IL",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35365145/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36561165/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CA",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37730623/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38310274/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38973970/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39816779/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40747275/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Accuracy of robot-guided versus freehand fluoroscopy-assisted pedicle screw insertion in thoracolumbar spinal surgery",

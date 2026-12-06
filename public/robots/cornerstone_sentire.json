@@ -65,6 +65,14 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "SG",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42892091/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Evaluation of the safety and efficacy of the Sentire Surgical System (C1000) for robot-assisted radical prostatectomy",

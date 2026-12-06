@@ -268,6 +268,260 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "GB",
+      "year": 2014,
+      "url": "https://cavuhb.nhs.wales/news/latest-news/celebrating-10-years-of-robotic-assisted-surgery-at-the-university-hospital-of-wales/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2014,
+      "url": "https://news.med.miami.edu/uhealth-20000-robotic-surgeries/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2015,
+      "url": "https://www.wesley.com.au/about-us/news/the-wesley-hospital-makes-history",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6940261/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27672677/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26840388/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26767824/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27661201/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26970451/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CA",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28121879/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28028750/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28532942/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "HK",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30550146/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29756674/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NL",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31500771/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30543043/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32095392/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32727478/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CZ",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32117485/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ES",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32617918/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34586205/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DK",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34635066/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IL",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33928114/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PL",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35485316/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SE",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34719466/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SI",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33885027/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "MX",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36327467/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RO",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34480464/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RU",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41761516/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FI",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37421570/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "HU",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37031441/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PT",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36633734/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "VN",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37244874/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NO",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39252077/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "EC",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41303156/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GR",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40676430/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "QA",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40892319/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SA",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40547422/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AT",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41800344/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BG",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42196908/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IE",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42168611/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TH",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42052358/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "The da Vinci Xi: a review of its capabilities, versatility, and potential role in robotic colorectal surgery",

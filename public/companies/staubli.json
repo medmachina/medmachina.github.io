@@ -2,6 +2,11 @@
   "id": "staubli",
   "name": "Stäubli",
   "country": "Switzerland",
+  "location": {
+    "city": "Pfäffikon",
+    "lat": 47.2022,
+    "lng": 8.7793
+  },
   "urls": [
     {
       "caption": "Stäubli Medical Robotics",

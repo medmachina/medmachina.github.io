@@ -2,6 +2,11 @@
   "id": "johnson_johnson_medtech",
   "name": "Johnson & Johnson MedTech",
   "country": "United States",
+  "location": {
+    "city": "New Brunswick, NJ",
+    "lat": 40.4862,
+    "lng": -74.4518
+  },
   "urls": [
     {
       "caption": "Johnson & Johnson MedTech",

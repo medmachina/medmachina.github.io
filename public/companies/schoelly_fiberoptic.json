@@ -2,6 +2,11 @@
   "id": "schoelly_fiberoptic",
   "name": "Schölly Fiberoptic",
   "country": "Germany",
+  "location": {
+    "city": "Denzlingen",
+    "lat": 48.0672,
+    "lng": 7.8828
+  },
   "founded_year": 1973,
   "urls": [
     {

@@ -2,6 +2,11 @@
   "id": "medtronic",
   "name": "Medtronic",
   "country": "United States",
+  "location": {
+    "city": "Minneapolis, MN",
+    "lat": 44.9778,
+    "lng": -93.265
+  },
   "urls": [
     {
       "caption": "Medtronic",

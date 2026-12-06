@@ -2,6 +2,11 @@
   "id": "neptune_medical",
   "name": "Neptune Medical",
   "country": "United States",
+  "location": {
+    "city": "Burlingame, CA",
+    "lat": 37.5841,
+    "lng": -122.3661
+  },
   "urls": [
     {
       "caption": "Official Website",

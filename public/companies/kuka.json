@@ -2,6 +2,11 @@
   "id": "kuka",
   "name": "KUKA",
   "country": "Germany",
+  "location": {
+    "city": "Augsburg",
+    "lat": 48.3705,
+    "lng": 10.8978
+  },
   "urls": [
     {
       "caption": "KUKA Medical Robotics",

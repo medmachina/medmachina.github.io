@@ -2,6 +2,11 @@
   "id": "karl_storz",
   "name": "Karl Storz",
   "country": "Germany",
+  "location": {
+    "city": "Tuttlingen",
+    "lat": 47.985,
+    "lng": 8.817
+  },
   "founded_year": 1945,
   "urls": [
     {

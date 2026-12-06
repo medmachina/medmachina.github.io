@@ -2,6 +2,11 @@
   "id": "microbot_medical",
   "name": "Microbot Medical",
   "country": "United States",
+  "location": {
+    "city": "Hingham, MA",
+    "lat": 42.2418,
+    "lng": -70.8898
+  },
   "founded_year": 2010,
   "company_type": "Public",
   "status": {

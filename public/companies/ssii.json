@@ -2,6 +2,11 @@
   "id": "ssii",
   "name": "SSII",
   "country": "India",
+  "location": {
+    "city": "Gurugram",
+    "lat": 28.4595,
+    "lng": 77.0266
+  },
   "urls": [
     {
       "caption": "SSInnovations",

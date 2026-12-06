@@ -2,6 +2,11 @@
   "id": "curexo",
   "name": "Curexo",
   "country": "South Korea",
+  "location": {
+    "city": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
+  },
   "urls": [
     {
       "caption": "Curexo",

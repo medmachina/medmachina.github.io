@@ -5,7 +5,7 @@
     "Flexible & Endoluminal"
   ],
   "db_added": "2025-07-30",
-  "introduction_year": 2023,
+  "introduction_year": 2018,
   "urls": [
     {
       "caption": "Johnson & Johnson MedTech (Monarch platform)",
@@ -84,6 +84,20 @@
       "year": 2018,
       "product_code": "EOQ",
       "panel": "GU"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31072355/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41050354/",
+      "type": "commercial"
     }
   ]
 }

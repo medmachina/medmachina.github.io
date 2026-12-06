@@ -2,6 +2,11 @@
   "id": "endoquest_robotics",
   "name": "EndoQuest Robotics",
   "country": "United States",
+  "location": {
+    "city": "Houston, TX",
+    "lat": 29.7604,
+    "lng": -95.3698
+  },
   "founded_year": 2017,
   "company_type": "Private",
   "employee_count": "51-200",

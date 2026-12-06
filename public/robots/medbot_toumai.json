@@ -61,6 +61,44 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2022,
+      "url": "https://microport.com/news/toumai-surgical-robot-achieves-global-commercialization-milestone-with-100-orders",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2024,
+      "url": "https://microport.com/news/toumai-robot-enables-first-ever-intra-eu-telesurgery-cases",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2024,
+      "url": "https://microport.com/news/toumai-laparoscopic-surgical-robot-achieves-milestone-with-first-implantation-in-europe",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2025,
+      "url": "https://www.medbotsurgical.com/en/news/278.html",
+      "type": "commercial"
+    },
+    {
+      "country_code": "MA",
+      "year": 2025,
+      "url": "https://microport.com/news/toumai-surgical-robot-achieves-global-commercialization-milestone-with-100-orders",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40112129/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Expanding Surgical Frontiers Across the Pacific Ocean: Insights from the First Telesurgery Procedures Connecting Orlando with Shanghai in Animal Models",

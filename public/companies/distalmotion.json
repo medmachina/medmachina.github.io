@@ -2,6 +2,11 @@
   "id": "distalmotion",
   "name": "Distalmotion",
   "country": "Switzerland",
+  "location": {
+    "city": "Epalinges (Lausanne)",
+    "lat": 46.5471,
+    "lng": 6.6716
+  },
   "urls": [
     {
       "caption": "Distalmotion",

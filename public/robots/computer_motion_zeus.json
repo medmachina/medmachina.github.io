@@ -69,6 +69,62 @@
       "panel": "GU"
     }
   ],
+  "installations": [
+    {
+      "country_code": "DE",
+      "year": 1999,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11276494/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 1999,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11276493/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CA",
+      "year": 2000,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11074972/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2001,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11585499/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2002,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11961647/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2003,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17670024/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IL",
+      "year": 2003,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17670042/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2005,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16385378/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16481296/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Robotic laparoscopic surgery: a comparison of the DA Vinci and Zeus systems",

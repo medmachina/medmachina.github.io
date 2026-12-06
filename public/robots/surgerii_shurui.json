@@ -99,5 +99,13 @@
   "units_deployed": {
     "count": 25,
     "source_url": "http://www.surgerii.com/"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36799073/",
+      "type": "commercial"
+    }
+  ]
 }

@@ -2,6 +2,11 @@
   "id": "medicaroid",
   "name": "Medicaroid",
   "country": "Japan",
+  "location": {
+    "city": "Kobe",
+    "lat": 34.6901,
+    "lng": 135.1956
+  },
   "urls": [
     {
       "caption": "Medicaroid",

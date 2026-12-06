@@ -201,6 +201,140 @@
       "panel": "GU"
     }
   ],
+  "installations": [
+    {
+      "country_code": "DE",
+      "year": 2000,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10683436/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2000,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11064890/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2000,
+      "url": "https://www.thelantern.com/2000/07/osu-approved-by-fda-to-use-robotic-surgery/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2001,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11760751/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2001,
+      "url": "https://www.imperial.ac.uk/stories/robotics-revolution",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2001,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11838336/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AT",
+      "year": 2002,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12350499/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2002,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11984681/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NL",
+      "year": 2002,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12008761/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DK",
+      "year": 2003,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12874944/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2004,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16352236/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2004,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15564188/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CA",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16749980/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17552038/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17130316/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "MY",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16607550/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NO",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17139995/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16488730/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GR",
+      "year": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17484644/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25484944/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SE",
+      "year": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17047900/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17638628/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Robotics in general surgery: personal experience in a large community hospital",

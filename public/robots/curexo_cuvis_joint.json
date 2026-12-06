@@ -5,7 +5,7 @@
     "Orthopedic, Spine & Cranial"
   ],
   "db_added": "2025-07-30",
-  "introduction_year": 2025,
+  "introduction_year": 2020,
   "urls": [
     {
       "caption": "Curexo company site",
@@ -70,6 +70,20 @@
       "year": 2021,
       "product_code": "",
       "panel": ""
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "IN",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38386217/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36638805/",
+      "type": "commercial"
     }
   ],
   "publications": [

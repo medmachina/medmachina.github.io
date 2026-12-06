@@ -2,6 +2,11 @@
   "id": "imperative_care",
   "name": "Imperative Care",
   "country": "United States",
+  "location": {
+    "city": "Campbell, CA",
+    "lat": 37.2872,
+    "lng": -121.95
+  },
   "founded_year": 2016,
   "company_type": "Private",
   "employee_count": "201-500",

@@ -43,5 +43,13 @@
       "last_verified": "2026-08-26"
     }
   ],
+  "installations": [
+    {
+      "country_code": "DK",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35941629/",
+      "type": "commercial"
+    }
+  ],
   "db_added": "2026-08-26"
 }

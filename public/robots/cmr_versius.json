@@ -75,6 +75,92 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "GB",
+      "year": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9360145/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2019,
+      "url": "https://www.massdevice.com/cmr-surgical-sells-first-versius-robot-in-india/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2020,
+      "url": "https://www.cic.vc/australia-a-world-renowned-surgical-robotics-market-introduces-first-versius-system/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2020,
+      "url": "https://www.cic.vc/versius-surgical-robotic-system-launched-in-france/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9360145/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2021,
+      "url": "https://www.surgicalroboticstechnology.com/news/first-cmr-surgical-versius-system-installed-in-germany/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AE",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38578369/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ES",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39041631/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PK",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38978251/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PL",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38645822/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40857548/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "EG",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40182578/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RU",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41288208/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JO",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42579233/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Usability assessment of Versius, a new robot-assisted surgical device for use in minimal access surgery",

@@ -2,6 +2,11 @@
   "id": "ln_robotics",
   "name": "LN Robotics",
   "country": "South Korea",
+  "location": {
+    "city": "Seoul",
+    "lat": 37.5266,
+    "lng": 127.1082
+  },
   "urls": [
     {
       "caption": "LN Robotics",

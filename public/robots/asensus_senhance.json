@@ -5,7 +5,7 @@
     "RAMIS"
   ],
   "db_added": "2025-07-30",
-  "introduction_year": 2023,
+  "introduction_year": 2016,
   "urls": [
     {
       "caption": "Asensus, Senhance",
@@ -148,6 +148,74 @@
       "year": 2023,
       "product_code": "",
       "panel": ""
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "GR",
+      "year": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25759065/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28905524/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30098933/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31161448/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31771424/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32383106/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "LT",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31301021/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "HR",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33900026/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33289238/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RU",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36398952/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NL",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38255425/",
+      "type": "commercial"
     }
   ],
   "publications": [

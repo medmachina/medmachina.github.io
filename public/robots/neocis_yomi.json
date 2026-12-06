@@ -51,6 +51,14 @@
       "panel": "DE"
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37633359/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Robot-Assisted and Haptic-Guided Endodontic Surgery: A Case Report",

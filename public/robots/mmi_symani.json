@@ -5,7 +5,7 @@
     "Microsurgery & Ophthalmic"
   ],
   "db_added": "2025-07-30",
-  "introduction_year": 2025,
+  "introduction_year": 2020,
   "urls": [
     {
       "caption": "MMI: Symani surgical system",
@@ -100,6 +100,56 @@
       "year": 2019,
       "product_code": "",
       "panel": ""
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "IT",
+      "year": 2020,
+      "url": "https://www.mpo-mag.com/breaking-news/mmi-launches-symani-surgical-system/",
+      "type": "clinical_trial"
+    },
+    {
+      "country_code": "AT",
+      "year": 2021,
+      "url": "https://www.businesswire.com/news/home/20210722005024/en/Medical-Microinstruments-Announces-First-Commercial-Installation-of-the-Symani-Surgical-System",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2021,
+      "url": "https://www.surgicalroboticstechnology.com/news/university-hospital-zurich-completes-first-cases-with-medical-microinstruments-symani-surgical-system/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37583397/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DK",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38749516/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2024,
+      "url": "https://www.clinicaltrialsarena.com/news/mmi-pioneers-symani-surgical-system-in-first-us-cases/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40694993/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39496315/",
+      "type": "commercial"
     }
   ],
   "publications": [

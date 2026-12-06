@@ -62,6 +62,26 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "JP",
+      "year": 2020,
+      "url": "https://www.sysmex-ap.com/sysmex-announces-first-overseas-product-introduction-and-clinical-use-of-the-hinotori-surgical-robot-system/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2022,
+      "url": "https://www.medicaroid.com/en/company/history.html",
+      "type": "research"
+    },
+    {
+      "country_code": "SG",
+      "year": 2024,
+      "url": "https://www.sysmex-ap.com/sysmex-announces-first-overseas-product-introduction-and-clinical-use-of-the-hinotori-surgical-robot-system/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Hinotori Surgical Robot System, a novel robot-assisted surgical platform: Preclinical and clinical evaluation",

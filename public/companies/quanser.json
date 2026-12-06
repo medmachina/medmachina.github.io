@@ -2,6 +2,11 @@
   "id": "quanser",
   "name": "Quanser",
   "country": "Canada",
+  "location": {
+    "city": "Markham, ON",
+    "lat": 43.8561,
+    "lng": -79.337
+  },
   "urls": [
     {
       "caption": "Quanser",

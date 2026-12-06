@@ -2,6 +2,11 @@
   "id": "momentis_surgical",
   "name": "Momentis Surgical",
   "country": "Israel",
+  "location": {
+    "city": "Or Yehuda (Tel Aviv)",
+    "lat": 32.0292,
+    "lng": 34.8579
+  },
   "urls": [
     {
       "caption": "Momentis Surgical",

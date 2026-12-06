@@ -134,6 +134,92 @@
       "panel": "GU"
     }
   ],
+  "installations": [
+    {
+      "country_code": "FR",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32671800/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33299281/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34684167/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RO",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33721461/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36504583/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36416620/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39300728/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DK",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39808377/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40507309/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PL",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40547837/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AT",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41655999/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42681166/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BR",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42307400/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42658777/",
+      "type": "commercial"
+    }
+  ],
   "units_deployed": {
     "count": 1500,
     "source_url": "https://www.intuitive.com/en-us/products-and-services/da-vinci"

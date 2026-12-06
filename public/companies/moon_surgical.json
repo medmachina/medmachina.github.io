@@ -2,6 +2,11 @@
   "id": "moon_surgical",
   "name": "Moon Surgical",
   "country": "France / United States",
+  "location": {
+    "city": "Paris / San Carlos, CA",
+    "lat": 48.8566,
+    "lng": 2.3522
+  },
   "urls": [
     {
       "caption": "Moon Surgical",

@@ -2,6 +2,11 @@
   "id": "noah_medical",
   "name": "Noah Medical",
   "country": "United States",
+  "location": {
+    "city": "San Carlos, CA",
+    "lat": 37.5072,
+    "lng": -122.2605
+  },
   "urls": [
     {
       "caption": "Noah Medical",

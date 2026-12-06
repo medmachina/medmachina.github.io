@@ -169,6 +169,33 @@
         </div>
       </div>
 
+      <!-- First Known Installations card -->
+      <div v-if="projectInstallations.length > 0" class="card mb-4">
+        <div class="card-body">
+          <h2 class="card-title h5">First Known Installations</h2>
+          <div class="regulatory-list">
+            <a
+              v-for="(inst, index) in projectInstallations"
+              :key="inst.country_code + '-' + index"
+              :href="inst.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="regulatory-badge"
+              :title="`${inst.countryName} (${inst.year})${inst.type ? ' — ' + inst.type.replace('_', ' ') : ''} · ${getUrlDomain(inst.url)}`"
+            >
+              <span class="reg-body">{{ inst.countryName }}</span>
+              <span class="reg-year">({{ inst.year }})</span>
+              <span v-if="inst.type && inst.type !== 'commercial'" class="reg-year text-muted">· {{ inst.type.replace('_', ' ') }}</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ms-1">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
       <!-- Key Publications card -->
       <div v-if="projectPublications.length > 0" class="card mb-4">
         <div class="card-body">
@@ -239,6 +266,7 @@ import { useRoute, useRouter } from 'vue-router';
 import { updateSeo } from '../utils/seo';
 import { getCategoryDescription, getTagDescription, getUsageDescription } from '../utils/tagDescriptions.js';
 import { getUnitsCategory } from '../utils/unitsDeployed.js';
+import { getCountryName } from '../utils/countryCodes.js';
 
 const route = useRoute();
 const router = useRouter();
@@ -324,6 +352,17 @@ onMounted(async () => {
 const projectPublications = computed(() => {
   if (!project.value?.publications) return [];
   return Array.isArray(project.value.publications) ? project.value.publications : [];
+});
+
+const projectInstallations = computed(() => {
+  if (!Array.isArray(project.value?.installations)) return [];
+  return [...project.value.installations]
+    .filter(inst => inst && inst.country_code && inst.year && inst.url)
+    .map(inst => ({
+      ...inst,
+      countryName: getCountryName(inst.country_code)
+    }))
+    .sort((a, b) => Number(a.year) - Number(b.year) || a.countryName.localeCompare(b.countryName));
 });
 
 const unitsDeployedInfo = computed(() => {

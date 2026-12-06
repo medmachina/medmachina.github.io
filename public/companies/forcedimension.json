@@ -2,6 +2,11 @@
   "id": "forcedimension",
   "name": "ForceDimension",
   "country": "Switzerland",
+  "location": {
+    "city": "Nyon",
+    "lat": 46.3833,
+    "lng": 6.2396
+  },
   "urls": [
     {
       "caption": "Force Dimension",

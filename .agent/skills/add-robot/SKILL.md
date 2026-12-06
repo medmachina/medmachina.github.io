@@ -14,12 +14,13 @@ Follow these steps to add a new surgical robot and maintain database integrity:
 - Assign appropriate `categories` (matching `public/robots.schema.json`), `usages`, and mechanical/clinical `tags`.
 - Draft a neutral, factual `description` adhering to the guidelines in `AGENTS.md` (no superlatives or PR copy).
 - Cross-link related platforms or manufacturers using snake_case router URLs (`[Company Name](/company/company_id)`).
+- **Installations (Optional):** When verified first-in-country installation announcements or clinical papers are available, add `{ "country_code": "US", "year": 2024, "url": "https://..." }` entries to `installations` (at most one earliest entry per ISO 3166-1 alpha-2 `country_code`, with `year >= introduction_year`; optional `type`: `"commercial"`, `"clinical_trial"`, or `"research"`).
 - **Publications (Optional):** Only add `publications` entries if you have verified that the study directly uses or evaluates the specific robot/system in research or clinical practice (avoid generic review papers or keyword false positives).
 
 ## 2. Update or Create Company Entry & Ecosystem Relationships
 - Check if manufacturer exists in `public/companies/<company_id>.json`.
 - If existing: append the new robot's `id` to its `robots` array.
-- If new: create `public/companies/<company_id>.json` with `id`, `name`, standardized full `country` name, `founded_year` (integer), `"db_added": "YYYY-MM-DD"` (today's date), official `urls`, `description`, and initialize `robots: ["<robot_id>"]`.
+- If new: create `public/companies/<company_id>.json` with `id`, `name`, standardized full `country` name, `location` (`{ "city": "...", "lat": ..., "lng": ... }`), `founded_year` (integer), `"db_added": "YYYY-MM-DD"` (today's date), official `urls`, `description`, and initialize `robots: ["<robot_id>"]`.
 - **Keep Prose and `public/relationships/` Synchronized:** If the robot or company uses OEM components from another company in the database (e.g. Force Dimension master controllers, KUKA/Stäubli/Kinova robot arms, KARL STORZ/Schölly optics) or involves an acquisition, merger, spin-off, or distribution partnership, you must **both**:
   1. Cross-link the partner/OEM company in the `description` text (`[Company Name](/company/company_id)`), and
   2. Create or update the corresponding `public/relationships/<source>_<target>.json` file (including a non-empty `"sources": ["https://..."]` array of full source URLs) so the Company Time Graph stays in sync with the prose.

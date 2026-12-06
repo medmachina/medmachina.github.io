@@ -2,6 +2,11 @@
   "id": "computer_motion",
   "name": "Computer Motion",
   "country": "United States",
+  "location": {
+    "city": "Goleta, CA",
+    "lat": 34.4358,
+    "lng": -119.8276
+  },
   "urls": [
     {
       "caption": "Computer Motion (Original Site)",

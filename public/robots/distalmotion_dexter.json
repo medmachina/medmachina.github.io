@@ -5,7 +5,7 @@
     "RAMIS"
   ],
   "db_added": "2025-11-21",
-  "introduction_year": 2024,
+  "introduction_year": 2020,
   "urls": [
     {
       "caption": "Distalmotion, Dexter",
@@ -73,6 +73,32 @@
       "year": 2020,
       "product_code": "",
       "panel": ""
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "CH",
+      "year": 2021,
+      "url": "https://www.surgicalroboticstechnology.com/news/distalmotion-announces-worlds-first-hybrid-robotic-surgery/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2022,
+      "url": "https://www.distalmotion.com/news/university-hospital-tubingen-carries-out-first-dexter-surgeries-in-germany",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2022,
+      "url": "https://www.distalmotion.com/news/saintonge-becomes-first-hospital-in-france-to-install-the-dexter-surgical-robot",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2024,
+      "url": "https://www.distalmotion.com/en-US/news/first-patients-in-us-treated-with-dexter",
+      "type": "commercial"
     }
   ],
   "units_deployed": {

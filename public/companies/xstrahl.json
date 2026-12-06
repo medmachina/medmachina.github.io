@@ -2,6 +2,11 @@
   "id": "xstrahl",
   "name": "Xstrahl",
   "country": "United Kingdom",
+  "location": {
+    "city": "Walsall",
+    "lat": 52.5862,
+    "lng": -1.9829
+  },
   "description": "Xstrahl is a medical technology company founded in 1997 with headquarters in Walsall, United Kingdom, and Suwanee, Georgia, USA. The company manufactures superficial and orthovoltage radiation therapy systems for dermatology and oncology, as well as the [SARRP](/robot/xstrahl_sarrp) (Small Animal Radiation Research Platform) preclinical robotic radiation system developed in collaboration with Johns Hopkins University.",
   "founded_year": 1997,
   "employee_count": "50-200",

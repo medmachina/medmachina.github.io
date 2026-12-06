@@ -11,7 +11,7 @@
     - **Relationships (`public/relationships/<source>_<target>.json`):** Must include a non-empty `"sources": ["https://...", ...]` array of full URLs (press releases, regulatory filings, product/partner pages) verifying the M&A, OEM, or collaboration relationship.
     - **Company & Robot Pages (`public/companies/*.json`, `public/robots/*.json`):** Must include full URLs in `"urls": [{ "caption": "...", "url": "https://..." }]`.
     - **Corporate Status Events (`status`):** Any non-active status (`acquired`, `merged`, `liquidated`, `restructuring`, `defunct`) must include `"source_url": "https://..."`.
-    - **Regulatory Clearances (`regulatory`) & Deployed Units (`units_deployed`):** Must include full `"url"` / `"source_url"` links to the regulatory database record, SEC filing, or press release.
+    - **Regulatory Clearances (`regulatory`), Installations (`installations`), & Deployed Units (`units_deployed`):** Must include full `"url"` / `"source_url"` links to the regulatory database record, SEC filing, hospital announcement, clinical paper, or press release.
 - **Internal Cross-Links (Wikipedia-Style First Mention):**
   - Link the first mention of any robot or company in `description` text—including a company's own robots on its company page, and a robot's manufacturer or OEM/commercial partners on its robot page.
   - Company links: `[Company Name](/company/company_id)` (always use snake_case IDs with `_`, e.g., `/company/karl_storz`, `/company/virtuoso_surgical`).
@@ -26,7 +26,8 @@
     `https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=Pxxxxxx`
 
 ## 3. Country Standardization
-- Always use the full, standard English country name in `country` fields (e.g., `"South Korea"`, not `"KR"`; `"United States"`, not `"US"` or `"USA"`).
+- Always use the full, standard English country name in company `country` fields (e.g., `"South Korea"`, not `"KR"`; `"United States"`, not `"US"` or `"USA"`).
+- In robot `installations` entries, always use uppercase ISO 3166-1 alpha-2 codes in `country_code` (e.g., `"US"`, `"GB"`, `"DE"`, `"KR"`), keeping only the **first known installation per country** dated on or after `introduction_year` (enforced automatically by `scripts/build_robots.py`). Optional `type` (`"commercial"`, `"clinical_trial"`, or `"research"`) may be recorded as metadata.
 
 ## 4. Dataset Consistency & Schema
 - Every robot file in `public/robots/<id>.json` must be listed in its company's `robots` array in `public/companies/<company_id>.json`.

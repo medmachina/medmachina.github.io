@@ -79,6 +79,62 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "NZ",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35325451/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36267390/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39492997/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38630711/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IL",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39259312/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40919492/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41185076/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41803394/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42665848/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Image-Free Robotic-Assisted Total Knee Arthroplasty Improves Implant Alignment Accuracy: A Cadaveric Study",

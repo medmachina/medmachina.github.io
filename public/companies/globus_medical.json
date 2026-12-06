@@ -2,6 +2,11 @@
   "id": "globus_medical",
   "name": "Globus Medical",
   "country": "United States",
+  "location": {
+    "city": "Audubon, PA",
+    "lat": 40.129,
+    "lng": -75.4307
+  },
   "founded_year": 2003,
   "company_type": "Public",
   "employee_count": "5000+",

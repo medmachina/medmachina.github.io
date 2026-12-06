@@ -2,6 +2,11 @@
   "id": "endorobotics",
   "name": "EndoRobotics",
   "country": "South Korea",
+  "location": {
+    "city": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
+  },
   "urls": [
     {
       "caption": "EndoRobotics Official Website",

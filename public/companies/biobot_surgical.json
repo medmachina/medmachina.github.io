@@ -2,6 +2,11 @@
   "id": "biobot_surgical",
   "name": "Biobot Surgical",
   "country": "Singapore",
+  "location": {
+    "city": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198
+  },
   "urls": [
     {
       "caption": "Biobot Surgical",

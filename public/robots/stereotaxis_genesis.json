@@ -84,6 +84,14 @@
       "panel": "CV"
     }
   ],
+  "installations": [
+    {
+      "country_code": "MX",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34261113/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "First in-human results of the MAGiC robotic magnetic navigation radiofrequency ablation catheter",

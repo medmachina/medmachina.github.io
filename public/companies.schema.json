@@ -66,6 +66,17 @@
           "url": {"type": "string", "format": "uri"}
         },
         "additionalProperties": false
+      },
+      "LocationEntry": {
+        "type": "object",
+        "description": "Primary headquarters city and geographic coordinates.",
+        "required": ["city", "lat", "lng"],
+        "properties": {
+          "city": {"type": "string", "minLength": 1},
+          "lat": {"type": "number", "minimum": -90, "maximum": 90},
+          "lng": {"type": "number", "minimum": -180, "maximum": 180}
+        },
+        "additionalProperties": false
       }
     },
   "type": "array",
@@ -81,6 +92,9 @@
       },
       "name": {"type": "string", "minLength": 1},
       "country": {"type": "string", "minLength": 1},
+      "location": {
+        "$ref": "#/$defs/LocationEntry"
+      },
       "description": {"type": "string"},
       "employee_count": {"type": ["integer", "string", "null"]},
       "founded_year": {

@@ -2,6 +2,11 @@
   "id": "tinavi",
   "name": "TINAVI",
   "country": "China",
+  "location": {
+    "city": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+  },
   "founded_year": 2005,
   "db_added": "2026-12-04",
   "company_type": "Public",

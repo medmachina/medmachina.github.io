@@ -72,6 +72,50 @@
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240657"
     }
   ],
+  "installations": [
+    {
+      "country_code": "KR",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35601367/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33330607/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33755941/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38584346/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SI",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40947933/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40854579/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42164688/",
+      "type": "commercial"
+    }
+  ],
   "units_deployed": {
     "count": 350,
     "source_url": "http://www.livsmed.com/"

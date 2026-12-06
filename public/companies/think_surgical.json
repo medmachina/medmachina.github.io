@@ -2,6 +2,11 @@
   "id": "think_surgical",
   "name": "Think Surgical",
   "country": "United States",
+  "location": {
+    "city": "Fremont, CA",
+    "lat": 37.5485,
+    "lng": -121.9886
+  },
   "urls": [
     {
       "caption": "Think Surgical",

@@ -2,6 +2,11 @@
   "id": "haption",
   "name": "Haption",
   "country": "France",
+  "location": {
+    "city": "Soulgé-sur-Ouette",
+    "lat": 48.0611,
+    "lng": -0.5711
+  },
   "urls": [
     {
       "caption": "Haption",

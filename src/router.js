@@ -77,6 +77,15 @@ const routes = [
       title: 'Medical Robotics Publications & Literature | Med Machina',
       description: 'Curated landmark research papers, clinical trials, and survey articles covering the field of medical and surgical robotics.'
     }
+  },
+  {
+    path: '/map',
+    name: 'Map',
+    component: () => import('./components/MapView.vue'),
+    meta: {
+      title: 'Global Surgical Robotics Map | Med Machina',
+      description: 'Interactive world map of surgical robotics companies, ecosystem relationships, and regulatory market access over time.'
+    }
   }
 ];
 

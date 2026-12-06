@@ -253,6 +253,92 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "HK",
+      "year": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30550146/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2018,
+      "url": "https://globalrobotics.adventhealth.com/global-robotics-institute/about-institute/da-vinci-sp-robot",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2019,
+      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=29597",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32789728/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33683638/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36386512/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2023,
+      "url": "https://pure.fujita-hu.ac.jp/en/publications/initial-experience-and-surgical-outcomes-of-robotic-assisted-tota/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ES",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38810240/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "MO",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41230291/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TW",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40875140/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42829482/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CH",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42445322/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40886767/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42702207/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "A novel robotic system for single-port urologic surgery: first clinical investigation",

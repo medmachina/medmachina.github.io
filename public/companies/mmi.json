@@ -2,6 +2,11 @@
   "id": "mmi",
   "name": "MMI",
   "country": "Italy",
+  "location": {
+    "city": "Calci (Pisa)",
+    "lat": 43.7244,
+    "lng": 10.5177
+  },
   "urls": [
     {
       "caption": "Medical Microinstruments",

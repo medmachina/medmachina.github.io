@@ -2,6 +2,11 @@
   "id": "ecential_robotics",
   "name": "eCential Robotics",
   "country": "France",
+  "location": {
+    "city": "Gières (Grenoble)",
+    "lat": 45.1833,
+    "lng": 5.7833
+  },
   "urls": [
     {
       "caption": "eCential Robotics",

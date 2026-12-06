@@ -158,6 +158,55 @@
       },
       "additionalProperties": false
     },
+    "InstallationEntry": {
+      "type": "object",
+      "description": "First known installation of this system in a country (keep only the earliest known installation per country_code).",
+      "required": [
+        "country_code",
+        "year",
+        "url"
+      ],
+      "properties": {
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "ISO 3166-1 alpha-2 country code (e.g. US, FR, DE, JP, CN, GB)."
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2100,
+          "description": "Year of the first known installation in this country (must be >= robot introduction_year)."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Direct source URL documenting the installation (press release, hospital announcement, or clinical publication)."
+        },
+        "type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "commercial",
+            "clinical_trial",
+            "research",
+            null
+          ],
+          "description": "Optional context for the installation (commercial, clinical_trial, or research); stored for metadata and not filtered on the map."
+        },
+        "archive_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "description": "Optional Wayback Machine or web archive snapshot URL."
+        }
+      },
+      "additionalProperties": false
+    },
     "UnitsDeployedEntry": {
       "type": "object",
       "description": "Information on the number of deployed or installed units worldwide.",
@@ -621,6 +670,13 @@
         "items": {
           "$ref": "#/$defs/RegulatoryEntry"
         }
+      },
+      "installations": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/InstallationEntry"
+        },
+        "description": "First known installations by country (at most one entry per ISO 3166-1 alpha-2 country_code, dated on or after introduction_year)."
       },
       "publications": {
         "type": "array",

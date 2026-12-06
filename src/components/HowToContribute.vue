@@ -285,6 +285,7 @@ git push origin add-new-robot</code></pre>
           <pre class="bg-dark text-light p-3 rounded"><code>{{ robotSampleJson }}</code></pre>
           <p class="small text-muted mb-3">
             Note: <code>db_added</code> is automatically injected by <code>scripts/build_robots.py</code> from the file's Git commit date.
+            <code>installations</code> records at most one earliest known installation per ISO 3166-1 alpha-2 <code>country_code</code> (validated to be on or after <code>introduction_year</code>, with an optional <code>type</code> of <code>commercial</code>, <code>clinical_trial</code>, or <code>research</code>).
             <code>publications</code> is optional—only include peer-reviewed papers that directly use or evaluate the specific system.
           </p>
 
@@ -460,6 +461,14 @@ const robotSampleJson = JSON.stringify({
       url: "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K123456",
       product_code: "NAY",
       panel: "SU"
+    }
+  ],
+  installations: [
+    {
+      country_code: "US",
+      year: 2024,
+      url: "https://example.com/first-us-installation",
+      type: "commercial"
     }
   ],
   units_deployed: {

@@ -2,6 +2,11 @@
   "id": "asensus_surgical",
   "name": "Asensus Surgical",
   "country": "United States",
+  "location": {
+    "city": "Durham, NC",
+    "lat": 35.994,
+    "lng": -78.8986
+  },
   "urls": [
     {
       "caption": "Asensus",

@@ -2,6 +2,11 @@
   "id": "titan_medical",
   "name": "Titan Medical",
   "country": "Canada",
+  "location": {
+    "city": "Toronto, ON",
+    "lat": 43.6532,
+    "lng": -79.3832
+  },
   "urls": [
     {
       "caption": "Titan Medical (Original Site)",

@@ -123,6 +123,32 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2024,
+      "url": "https://www.hackensackmeridianhealth.org/en/news/2024/04/10/hmhumc-among-first-hospitals-use-the-da-vinci-5",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2025,
+      "url": "https://www.urologie-gronau.com/de/2875.php",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2025,
+      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=29597",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42091583/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "First Impressions of the New da Vinci 5 Robotic Platform and Experience in Performing Robot-assisted Radical Prostatectomy",

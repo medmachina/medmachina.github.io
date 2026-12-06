@@ -101,6 +101,86 @@
       "panel": "GU"
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17784881/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18796473/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18814002/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27637216/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NL",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18564130/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SE",
+      "year": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27637511/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2009,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19263137/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22079308/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GR",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22538688/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22473107/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CA",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27001876/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23548223/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24497675/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Robotic thyroid surgery using a gasless, transaxillary approach and the da Vinci S system: the operative outcomes of 338 consecutive patients",

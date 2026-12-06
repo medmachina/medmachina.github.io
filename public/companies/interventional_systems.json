@@ -2,6 +2,11 @@
   "id": "interventional_systems",
   "name": "Interventional Systems",
   "country": "Austria",
+  "location": {
+    "city": "Kitzbühel",
+    "lat": 47.4492,
+    "lng": 12.3919
+  },
   "urls": [
     {
       "caption": "Interventional Systems",

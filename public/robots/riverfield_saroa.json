@@ -61,6 +61,14 @@
       "last_verified": "2026-09-17"
     }
   ],
+  "installations": [
+    {
+      "country_code": "JP",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36602754/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Initial experience of a novel surgical assist robot 'Saroa' featuring tactile feedback and a roll-clutch system in radical prostatectomy",

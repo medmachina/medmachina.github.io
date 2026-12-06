@@ -2,6 +2,11 @@
   "id": "surgical_science",
   "name": "Surgical Science",
   "country": "Sweden",
+  "location": {
+    "city": "Gothenburg",
+    "lat": 57.7089,
+    "lng": 11.9746
+  },
   "urls": [
     {
       "caption": "Surgical Science",

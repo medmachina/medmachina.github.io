@@ -2,6 +2,11 @@
   "id": "microport_medbot",
   "name": "MicroPort MedBot",
   "country": "China",
+  "location": {
+    "city": "Shanghai",
+    "lat": 31.2304,
+    "lng": 121.4737
+  },
   "urls": [
     {
       "caption": "MicroPort MedBot",

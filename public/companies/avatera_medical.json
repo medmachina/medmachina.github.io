@@ -2,6 +2,11 @@
   "id": "avatera_medical",
   "name": "Avatera Medical",
   "country": "Germany",
+  "location": {
+    "city": "Jena",
+    "lat": 50.9271,
+    "lng": 11.5892
+  },
   "urls": [
     {
       "caption": "Avatera Medical",

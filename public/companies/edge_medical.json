@@ -2,6 +2,11 @@
   "id": "edge_medical",
   "name": "Edge Medical",
   "country": "China",
+  "location": {
+    "city": "Shenzhen",
+    "lat": 22.5431,
+    "lng": 114.0579
+  },
   "urls": [
     {
       "caption": "Edge Medical Robotics",

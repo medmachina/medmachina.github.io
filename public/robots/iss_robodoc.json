@@ -63,6 +63,44 @@
       "panel": "OR"
     }
   ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 1998,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9755767/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AT",
+      "year": 2001,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11728074/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2001,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11892005/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2002,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12358108/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "KR",
+      "year": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17009027/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "SG",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25631894/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Primary and revision total hip replacement using the Robodoc system",

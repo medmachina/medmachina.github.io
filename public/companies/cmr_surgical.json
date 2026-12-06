@@ -2,6 +2,11 @@
   "id": "cmr_surgical",
   "name": "CMR Surgical",
   "country": "United Kingdom",
+  "location": {
+    "city": "Cambridge",
+    "lat": 52.2053,
+    "lng": 0.1218
+  },
   "urls": [
     {
       "caption": "CMR Surgical",

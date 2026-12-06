@@ -2,6 +2,11 @@
   "id": "neocis",
   "name": "Neocis",
   "country": "United States",
+  "location": {
+    "city": "Miami, FL",
+    "lat": 25.7617,
+    "lng": -80.1918
+  },
   "urls": [
     {
       "caption": "Neocis",

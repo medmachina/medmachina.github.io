@@ -81,5 +81,97 @@
   "units_deployed": {
     "count": 55,
     "source_url": "https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "CA",
+      "year": 2012,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "US",
+      "year": 2012,
+      "url": "https://lcsr.jhu.edu",
+      "type": "research"
+    },
+    {
+      "country_code": "GB",
+      "year": 2014,
+      "url": "https://www.imperial.ac.uk/hamlyn-centre/about-us",
+      "type": "research"
+    },
+    {
+      "country_code": "HU",
+      "year": 2014,
+      "url": "http://irob.uni-obuda.hu/?q=en",
+      "type": "research"
+    },
+    {
+      "country_code": "IT",
+      "year": 2014,
+      "url": "https://www.santannapisa.it/en/institute/biorobotics/surgical-robotics-and-allied-technologies-area",
+      "type": "research"
+    },
+    {
+      "country_code": "KR",
+      "year": 2014,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "AT",
+      "year": 2016,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "HK",
+      "year": 2016,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "IL",
+      "year": 2016,
+      "url": "http://bioroblab.weebly.com",
+      "type": "research"
+    },
+    {
+      "country_code": "DE",
+      "year": 2017,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "CN",
+      "year": 2019,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "NL",
+      "year": 2021,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "DK",
+      "year": 2024,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "BR",
+      "year": 2026,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    },
+    {
+      "country_code": "FR",
+      "year": 2026,
+      "url": "https://dvrk-community-publications.github.io/map.html",
+      "type": "research"
+    }
+  ]
 }

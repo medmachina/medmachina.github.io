@@ -2,6 +2,11 @@
   "id": "vicarious_surgical_inc",
   "name": "Vicarious Surgical Inc",
   "country": "United States",
+  "location": {
+    "city": "Waltham, MA",
+    "lat": 42.3765,
+    "lng": -71.2356
+  },
   "urls": [
     {
       "caption": "Vicarious Surgical",

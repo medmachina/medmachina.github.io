@@ -49,6 +49,14 @@
       "panel": ""
     }
   ],
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37727013/",
+      "type": "commercial"
+    }
+  ],
   "publications": [
     {
       "title": "Initial Urological Surgery Using a New Domestic Single-Port Surgical Robotic System",

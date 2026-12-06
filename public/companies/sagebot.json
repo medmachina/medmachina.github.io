@@ -2,6 +2,11 @@
   "id": "sagebot",
   "name": "Sagebot",
   "country": "China",
+  "location": {
+    "city": "Harbin",
+    "lat": 45.8038,
+    "lng": 126.5349
+  },
   "urls": [
     {
       "caption": "Sagebot",

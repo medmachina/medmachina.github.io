@@ -5,7 +5,7 @@
     "Percutaneous, Diagnostic & Radiosurgery"
   ],
   "db_added": "2025-11-05",
-  "introduction_year": 2024,
+  "introduction_year": 2011,
   "urls": [
     {
       "caption": "Biobot Mona Lisa",
@@ -80,6 +80,14 @@
       "year": 2021,
       "product_code": "IYO",
       "panel": "RA"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "SG",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32052276/",
+      "type": "commercial"
     }
   ],
   "publications": [

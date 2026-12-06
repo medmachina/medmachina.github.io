@@ -2,6 +2,11 @@
   "id": "histosonics",
   "name": "HistoSonics",
   "country": "United States",
+  "location": {
+    "city": "Plymouth, MN",
+    "lat": 45.0105,
+    "lng": -93.4555
+  },
   "founded_year": 2009,
   "db_added": "2026-12-01",
   "company_type": "Private",

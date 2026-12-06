@@ -81,6 +81,20 @@
       "panel": "CV"
     }
   ],
+  "installations": [
+    {
+      "country_code": "IT",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24633546/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25346514/",
+      "type": "commercial"
+    }
+  ],
   "lifecycle": {
     "status": "discontinued",
     "year": 2016,
