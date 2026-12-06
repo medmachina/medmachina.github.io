@@ -1,0 +1,233 @@
+{
+  "id": "smith_nephew_navio",
+  "name": "NAVIO",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "NAVIO Surgical System",
+    "NavioPFS"
+  ],
+  "db_added": "2026-12-06",
+  "introduction_year": 2012,
+  "urls": [
+    {
+      "caption": "MassDevice: Smith+Nephew NAVIO Total Knee Launch",
+      "url": "https://www.massdevice.com/smith-nephew-launches-total-knee-navio-robot-assisted-surgery-platform/"
+    },
+    {
+      "caption": "PRNewswire: Smith+Nephew acquisition of Blue Belt Technologies (2016)",
+      "url": "https://www.prnewswire.com/news-releases/healthpointcapital-completes-sale-of-blue-belt-technologies-to-smith--nephew-300201320.html"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://i.ytimg.com/vi/0UQDSDpG5bw/hqdefault.jpg",
+      "site": "https://www.youtube.com/watch?v=0UQDSDpG5bw",
+      "caption": "NAVIO Surgical System overview"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=0UQDSDpG5bw",
+      "title": "Animated overview of NAVIO Surgical System"
+    }
+  ],
+  "tags": [
+    "Open surgery",
+    "Commercial",
+    "Handheld",
+    "Optical navigation",
+    "Collaborative control",
+    "Retired"
+  ],
+  "usages": [
+    "Knee"
+  ],
+  "description": "NAVIO (originally cleared as NavioPFS in 2012) is a handheld robotic-assisted orthopedic surgery system developed by Blue Belt Technologies and acquired by [Smith+Nephew](/company/smith_nephew) in January 2016. The imageless platform combines a mobile cart, an overhead infrared optical tracking camera, and a surgeon-held motorized burr that retracts or modulates speed when reaching planned resection boundaries during unicompartmental and total knee arthroplasty. NAVIO received eight US FDA 510(k) clearances between 2012 and 2019 before being succeeded and phased out in favor of Smith+Nephew's compact [CORI](/robot/smith_nephew_cori) platform.",
+  "regulatory": [
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K121936",
+      "body": "FDA 510k",
+      "year": 2012,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K140596",
+      "body": "FDA 510k",
+      "year": 2014,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K143668",
+      "body": "FDA 510k",
+      "year": 2015,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K152574",
+      "body": "FDA 510k",
+      "year": 2015,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K160537",
+      "body": "FDA 510k",
+      "year": 2016,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K170360",
+      "body": "FDA 510k",
+      "year": 2017,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K180271",
+      "body": "FDA 510k",
+      "year": 2018,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K191223",
+      "body": "FDA 510k",
+      "year": 2019,
+      "product_code": "OLO",
+      "panel": "NE"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25002214/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31821293/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CL",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33251551/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32071518/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34259927/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "FR",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34009119/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34122757/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34007500/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33511584/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "BE",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37555860/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PL",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36837438/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36434261/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38835099/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NO",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40134288/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AE",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41664783/",
+      "type": "commercial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Robotic-Assisted Total Knee Arthroplasty Utilizing NAVIO, CORI Imageless Systems and Manual TKA Accurately Restore Femoral Rotational Alignment and Yield Satisfactory Clinical Outcomes: A Randomized Controlled Trial",
+      "url": "https://doi.org/10.3390/medicina59020236",
+      "year": 2023,
+      "journal": "Medicina (Kaunas)",
+      "doi": "10.3390/medicina59020236",
+      "pmid": "36837438",
+      "citations": 43
+    },
+    {
+      "title": "Comparison of accuracy and early outcomes in robotic total knee arthroplasty using NAVIO and ROSA",
+      "url": "https://doi.org/10.1038/s41598-024-53789-4",
+      "year": 2024,
+      "journal": "Scientific Reports",
+      "doi": "10.1038/s41598-024-53789-4",
+      "pmid": "38326363",
+      "citations": 17
+    },
+    {
+      "title": "Learning curve for robotic assisted total knee arthroplasty: our experience with imageless hand-held Navio system",
+      "url": "https://doi.org/10.1007/s11701-022-01423-8",
+      "year": 2023,
+      "journal": "Journal of Robotic Surgery",
+      "doi": "10.1007/s11701-022-01423-8",
+      "pmid": "35731337",
+      "citations": 16
+    }
+  ],
+  "lifecycle": {
+    "status": "discontinued",
+    "year": 2020,
+    "note": "Succeeded by Smith+Nephew's CORI handheld surgical system.",
+    "source_url": "https://www.prnewswire.com/news-releases/smithnephew-launches-real-intelligence-and-cori-surgical-system-next-generation-handheld-robotics-platform-301092801.html"
+  }
+}

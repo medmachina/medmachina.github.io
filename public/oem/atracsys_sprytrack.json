@@ -1,0 +1,39 @@
+{
+  "id": "atracsys_sprytrack",
+  "name": "spryTrack",
+  "company_id": "atracsys",
+  "subsystem_type": "Optical Tracker",
+  "also_known_as": [
+    "spryTrack 300",
+    "spryTrack 180"
+  ],
+  "introduction_year": 2018,
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Atracsys: spryTrack 300",
+      "url": "https://atracsys.com/product/sprytrack-300/"
+    },
+    {
+      "caption": "Atracsys: spryTrack 180",
+      "url": "https://atracsys.com/product/sprytrack-180/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://atracsys.com/wp-content/uploads/2025/07/sprytrack-300.webp",
+      "site": "https://atracsys.com/product/sprytrack-300/",
+      "caption": "Atracsys spryTrack 300 optical tracker"
+    },
+    {
+      "url": "https://atracsys.com/wp-content/uploads/2025/07/sprytrack-180.png",
+      "site": "https://atracsys.com/product/sprytrack-180/",
+      "caption": "Atracsys spryTrack 180 compact optical tracker"
+    }
+  ],
+  "tags": [
+    "Optical navigation",
+    "Commercial"
+  ],
+  "description": "spryTrack is a compact, onboard-processing optical tracking camera line developed by [Atracsys](/company/atracsys), comprising the spryTrack 300 and lightweight spryTrack 180 models. Designed for portable navigation carts, robotic-arm mounting, and compact operating-room setups, spryTrack performs 3D fiducial detection and 6-DOF pose computation internally on the camera bar over a single USB or Ethernet connection."
+}

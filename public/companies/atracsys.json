@@ -1,0 +1,50 @@
+{
+  "id": "atracsys",
+  "name": "Atracsys",
+  "country": "Switzerland",
+  "location": {
+    "city": "Puidoux",
+    "lat": 46.4914,
+    "lng": 6.7628
+  },
+  "founded_year": 2004,
+  "company_type": "oem",
+  "employee_count": "50-100",
+  "status": {
+    "state": "acquired",
+    "year": 2019,
+    "successor": "Smith+Nephew",
+    "note": "Acquired by Smith+Nephew in June 2019 while continuing to supply OEM optical tracking systems.",
+    "source_url": "https://www.smith-nephew.com/en/news/2019/06/11/20190611-sn-expands-digital-surgery-ecosystem-with-acquisition-of-innovator-in-optical-tracking-tech"
+  },
+  "urls": [
+    {
+      "caption": "Atracsys Official Website",
+      "url": "https://atracsys.com/"
+    },
+    {
+      "caption": "Atracsys fusionTrack 500",
+      "url": "https://atracsys.com/product/fusiontrack-500/"
+    },
+    {
+      "caption": "Atracsys spryTrack 300",
+      "url": "https://atracsys.com/product/sprytrack-300/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/atracsys-llc---measurement-solutions/",
+  "opencorporates_url": "",
+  "robots": [],
+  "oem_subsystems": [
+    "atracsys_fusiontrack",
+    "atracsys_sprytrack"
+  ],
+  "description": "Atracsys LLC is an optical tracking technology manufacturer founded in 2004 in Puidoux, Switzerland. The company develops the [fusionTrack](/oem/atracsys_fusiontrack) and [spryTrack](/oem/atracsys_sprytrack) stereo infrared camera systems for computer-assisted surgery and medical robotics. Acquired by [Smith+Nephew](/company/smith_nephew) in June 2019, Atracsys supplies the fusionTrack 500 optical tracker integrated into Smith+Nephew's [CORI](/robot/smith_nephew_cori) handheld orthopedic platform and the fusionTrack 250 integrated into [Yakebot](/company/yakebot)'s [Yakebot](/robot/yakebot_dental) autonomous dental implant robot.",
+  "patents": {
+    "assignee_names": [
+      "Atracsys"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=Atracsys",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Atracsys%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-06"
+}

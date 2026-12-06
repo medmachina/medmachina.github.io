@@ -1,0 +1,43 @@
+{
+  "id": "yakebot",
+  "name": "Yakebot",
+  "country": "China",
+  "location": {
+    "city": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+  },
+  "founded_year": 2017,
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Yakebot Official Website",
+      "url": "https://www.yakebot.com/"
+    },
+    {
+      "caption": "Yakebot Dental Implant Robot",
+      "url": "https://www.yakebot.com/product/robot.html"
+    },
+    {
+      "caption": "Atracsys: Yakebot Case Study",
+      "url": "https://atracsys.com/case-study/yakebot-autonomous-dental-robotics/"
+    }
+  ],
+  "linkedin_url": "",
+  "opencorporates_url": "",
+  "robots": [
+    "yakebot_dental"
+  ],
+  "subsidiaries": [
+    "Beijing Yakebot Technology Co., Ltd."
+  ],
+  "description": "Beijing Yakebot Technology Co., Ltd. (Yakebot) is a medical robotics company founded in 2017 in Beijing, China, originating from oral surgical robotics research at Beihang University (BUAA). The company develops the [Yakebot](/robot/yakebot_dental) autonomous dental implant surgical robot and DentalNavi planning software, integrating an [Atracsys](/company/atracsys) [fusionTrack](/oem/atracsys_fusiontrack) 250 optical tracking camera for real-time localization of the patient, drill, and robotic arm.",
+  "patents": {
+    "assignee_names": [
+      "Beijing Yakebot Technology",
+      "Yakebot"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=Yakebot",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Yakebot%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

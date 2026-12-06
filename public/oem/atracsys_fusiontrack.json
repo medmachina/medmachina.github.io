@@ -1,0 +1,56 @@
+{
+  "id": "atracsys_fusiontrack",
+  "name": "fusionTrack",
+  "company_id": "atracsys",
+  "subsystem_type": "Optical Tracker",
+  "also_known_as": [
+    "fusionTrack 500",
+    "fusionTrack 250"
+  ],
+  "introduction_year": 2014,
+  "db_added": "2026-12-06",
+  "urls": [
+    {
+      "caption": "Atracsys: fusionTrack 500",
+      "url": "https://atracsys.com/product/fusiontrack-500/"
+    },
+    {
+      "caption": "Atracsys: fusionTrack 250",
+      "url": "https://atracsys.com/product/fusiontrack-250/"
+    },
+    {
+      "caption": "Atracsys: Smith+Nephew CORI Case Study",
+      "url": "https://atracsys.com/case-study/optical-tracking-surgical-robotics-cori/"
+    },
+    {
+      "caption": "Atracsys: Yakebot Dental Robotics Case Study",
+      "url": "https://atracsys.com/case-study/yakebot-autonomous-dental-robotics/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://atracsys.com/wp-content/uploads/2025/07/fusiontrack-500.webp",
+      "site": "https://atracsys.com/product/fusiontrack-500/",
+      "caption": "Atracsys fusionTrack 500 optical tracking camera"
+    },
+    {
+      "url": "https://atracsys.com/wp-content/uploads/2025/07/fusiontrack-250.webp",
+      "site": "https://atracsys.com/product/fusiontrack-250/",
+      "caption": "Atracsys fusionTrack 250 optical tracking camera"
+    },
+    {
+      "url": "https://atracsys.com/wp-content/uploads/2025/07/fusiontrack-500-front-1024x191-1.png",
+      "site": "https://atracsys.com/product/fusiontrack-500/",
+      "caption": "Atracsys fusionTrack 500 front view"
+    }
+  ],
+  "tags": [
+    "Optical navigation",
+    "Commercial"
+  ],
+  "used_in": [
+    "smith_nephew_cori",
+    "yakebot_dental"
+  ],
+  "description": "fusionTrack is a family of stereo near-infrared optical tracking cameras developed by [Atracsys](/company/atracsys) (acquired by [Smith+Nephew](/company/smith_nephew) in 2019), comprising the fusionTrack 500 and compact fusionTrack 250 models. Designed for OEM integration into surgical navigation and robotic platforms, the cameras track passive retroreflective spheres and active infrared LEDs at high frame rates (up to 335 Hz on fusionTrack 500) to provide real-time 6-DOF pose measurements of surgical instruments and anatomical reference frames. Documented clinical integrations include Smith+Nephew's [CORI](/robot/smith_nephew_cori) handheld arthroplasty system (fusionTrack 500) and [Yakebot](/company/yakebot)'s [Yakebot](/robot/yakebot_dental) autonomous dental implant robot (fusionTrack 250)."
+}

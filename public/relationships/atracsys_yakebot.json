@@ -1,0 +1,12 @@
+{
+  "id": "atracsys_yakebot",
+  "source": "atracsys",
+  "target": "yakebot",
+  "type": "oem",
+  "subtype": "fusionTrack 250 Optical Tracker OEM",
+  "year": 2021,
+  "note": "Yakebot integrates the Atracsys fusionTrack 250 optical tracking camera into its autonomous dental implant robotic system to track the patient, drill, and robotic arm.",
+  "sources": [
+    "https://atracsys.com/case-study/yakebot-autonomous-dental-robotics/"
+  ]
+}

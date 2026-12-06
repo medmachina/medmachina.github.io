@@ -425,6 +425,24 @@ ROBOT_QUERIES = {
         'regex': r'\b(mako|makoplasty)\b',
         'platform': 'mako',
     },
+    'smith_nephew_cori': {
+        'query': '(TITLE:"CORI" OR ABSTRACT:"CORI") AND (ABSTRACT:"arthroplasty" OR ABSTRACT:"Smith" OR ABSTRACT:"Nephew" OR ABSTRACT:"knee") AND (ABSTRACT:"robot" OR ABSTRACT:"robotic")',
+        'methods_query': 'METHODS:"CORI" AND (METHODS:"Smith" OR METHODS:"Nephew") AND METHODS:"arthroplasty"',
+        'regex': r'\bcori\b',
+        'platform': 'cori',
+    },
+    'smith_nephew_navio': {
+        'query': '(TITLE:"NAVIO" OR ABSTRACT:"NAVIO" OR TITLE:"NavioPFS" OR ABSTRACT:"NavioPFS") AND (ABSTRACT:"arthroplasty" OR ABSTRACT:"knee" OR ABSTRACT:"Blue Belt" OR ABSTRACT:"Smith") AND (ABSTRACT:"robot" OR ABSTRACT:"robotic")',
+        'methods_query': 'METHODS:"NAVIO" AND (METHODS:"arthroplasty" OR METHODS:"knee")',
+        'regex': r'\b(navio|naviopfs)\b',
+        'platform': 'navio',
+    },
+    'yakebot_dental': {
+        'query': '(TITLE:"Yakebot" OR ABSTRACT:"Yakebot" OR TITLE:"Yekebot" OR ABSTRACT:"Yekebot")',
+        'methods_query': '(METHODS:"Yakebot" OR METHODS:"Yekebot")',
+        'regex': r'\b(yakebot|yekebot)\b',
+        'platform': 'yakebot',
+    },
     'zimmer_rosa': {
         'query': '(TITLE:"ROSA" OR ABSTRACT:"ROSA") AND (ABSTRACT:"Zimmer" OR ABSTRACT:"Medtech" OR ABSTRACT:"arthroplasty" OR ABSTRACT:"stereotactic" OR ABSTRACT:"SEEG") AND (ABSTRACT:"robot" OR ABSTRACT:"robotic")',
         'methods_query': 'METHODS:"ROSA" AND (METHODS:"Zimmer" OR METHODS:"Medtech") AND METHODS:"robot"',

@@ -1,0 +1,115 @@
+{
+  "id": "yakebot_dental",
+  "name": "Yakebot",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "Yakebot Dental Implant Robot",
+    "Yekebot"
+  ],
+  "db_added": "2026-12-06",
+  "introduction_year": 2021,
+  "urls": [
+    {
+      "caption": "Yakebot: Dental Implant Robotic System",
+      "url": "https://www.yakebot.com/product/robot.html"
+    },
+    {
+      "caption": "Yakebot: Company & Regulatory Milestones",
+      "url": "https://www.yakebot.com/about.html"
+    },
+    {
+      "caption": "Atracsys: Yakebot Case Study",
+      "url": "https://atracsys.com/case-study/yakebot-autonomous-dental-robotics/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://atracsys.com/wp-content/uploads/2026/11/yakebot_new-system-e1795712396498.webp",
+      "site": "https://atracsys.com/case-study/yakebot-autonomous-dental-robotics/",
+      "caption": "Yakebot autonomous dental implant robotic system"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/ZEp_Zv_TNHc/hqdefault.jpg",
+      "site": "https://www.youtube.com/watch?v=ZEp_Zv_TNHc",
+      "caption": "Yakebot dental robotic system overview"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=ZEp_Zv_TNHc",
+      "title": "Yakebot Dental Robotic System"
+    }
+  ],
+  "tags": [
+    "Open surgery",
+    "Commercial",
+    "Single patient cart",
+    "Robotic arm",
+    "Optical navigation",
+    "Autonomous",
+    "Force feedback"
+  ],
+  "usages": [
+    "Dental implant"
+  ],
+  "description": "Yakebot is an autonomous dental implant surgical robot developed by [Yakebot](/company/yakebot) (Beijing Yakebot Technology) and cleared by China's NMPA in 2021. The mobile platform pairs an articulated robotic arm carrying a dental handpiece with CBCT-based preoperative planning software (DentalNavi) and an [Atracsys](/company/atracsys) [fusionTrack](/oem/atracsys_fusiontrack) 250 stereo infrared optical tracker. Under clinician supervision via foot-pedal controls, the optical tracker monitors patient head motion, drill position, and arm pose while the robotic arm executes planned osteotomy preparation and implant placement with force-sensing feedback across single-tooth, full-arch, and zygomatic implant cases, as well as selected endodontic procedures in China.",
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2021,
+      "url": "https://www.yakebot.com/about.html",
+      "last_verified": "2026-12-06"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37728030/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "VN",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42242615/",
+      "type": "commercial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Accuracy of the Yakebot dental implant robotic system versus fully guided static computer-assisted implant surgery template in edentulous jaw implantation: A preliminary clinical study",
+      "url": "https://doi.org/10.1111/cid.13278",
+      "year": 2024,
+      "journal": "Clinical Implant Dentistry and Related Research",
+      "doi": "10.1111/cid.13278",
+      "pmid": "37728030",
+      "citations": 30
+    },
+    {
+      "title": "Autonomous robotic surgery for zygomatic implant placement and immediately loaded implant-supported full-arch prosthesis: a preliminary research",
+      "url": "https://doi.org/10.1186/s40729-023-00474-2",
+      "year": 2023,
+      "journal": "International Journal of Implant Dentistry",
+      "doi": "10.1186/s40729-023-00474-2",
+      "pmid": "37204483",
+      "citations": 29
+    },
+    {
+      "title": "Accuracy of autonomous robotic computer-assisted implant surgery in edentulous patients: a retrospective exploratory case series",
+      "url": "https://doi.org/10.1186/s12903-026-09348-6",
+      "year": 2026,
+      "journal": "BMC Oral Health",
+      "doi": "10.1186/s12903-026-09348-6",
+      "pmid": "42464277",
+      "citations": 0
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2021,
+    "note": "Cleared by China's NMPA as a Class III medical device in 2021.",
+    "source_url": "https://www.yakebot.com/about.html"
+  }
+}

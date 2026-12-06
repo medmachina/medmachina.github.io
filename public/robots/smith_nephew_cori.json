@@ -1,0 +1,256 @@
+{
+  "id": "smith_nephew_cori",
+  "name": "CORI",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "CORI Surgical System",
+    "REAL INTELLIGENCE CORI",
+    "CORI XT"
+  ],
+  "db_added": "2026-12-06",
+  "introduction_year": 2020,
+  "urls": [
+    {
+      "caption": "Smith+Nephew: CORI Surgical System",
+      "url": "https://www.smith-nephew.com/en-us/health-care-professionals/products/orthopaedics/cori"
+    },
+    {
+      "caption": "Atracsys: fusionTrack 500 & CORI Case Study",
+      "url": "https://atracsys.com/case-study/optical-tracking-surgical-robotics-cori/"
+    },
+    {
+      "caption": "Smith+Nephew: CORI launch announcement (2020)",
+      "url": "https://www.prnewswire.com/news-releases/smithnephew-launches-real-intelligence-and-cori-surgical-system-next-generation-handheld-robotics-platform-301092801.html"
+    },
+    {
+      "caption": "Smith+Nephew: First clinical cases with CORI XT (2026)",
+      "url": "https://www.smith-nephew.com/en/news/2026/06/08/first-clinical-cases-with-the-next-generation-cori-xt"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://smith-nephew.stylelabs.cloud/api/public/content/863ee704673e4f97a45c59ba321e6a58?v=baffc08a",
+      "site": "https://www.smith-nephew.com/en-us/health-care-professionals/products/orthopaedics/cori",
+      "caption": "CORI Surgical System console, optical camera bar, and handheld burr"
+    },
+    {
+      "url": "https://smith-nephew.stylelabs.cloud/api/public/content/67c821c0fa36455897a30c4ddb7d002e?v=1a43f6a0",
+      "site": "https://www.smith-nephew.com/en-us/health-care-professionals/products/orthopaedics/cori",
+      "caption": "CORI handheld robotic burr and optical tracking cart"
+    },
+    {
+      "url": "https://smith-nephew.stylelabs.cloud/api/public/content/5675a8adba0e4b13aac8391ac2cdf64b?v=c26ae88c",
+      "site": "https://www.smith-nephew.com/en/news/2026/06/08/first-clinical-cases-with-the-next-generation-cori-xt",
+      "caption": "CORI XT surgical platform"
+    },
+    {
+      "url": "https://www.therobotreport.com/wp-content/uploads/2020/07/tablet_drill.jpg",
+      "site": "https://www.therobotreport.com/cori-handheld-robotics-system-launched-smithandnephew/",
+      "caption": "CORI handheld burr and planning interface"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=sp-62kzjFDY",
+      "title": "CORI Surgical System"
+    }
+  ],
+  "tags": [
+    "Open surgery",
+    "Commercial",
+    "Handheld",
+    "Optical navigation",
+    "Collaborative control"
+  ],
+  "usages": [
+    "Knee",
+    "Hip"
+  ],
+  "description": "CORI is a handheld robotic-assisted orthopedic surgery system introduced in 2020 by [Smith+Nephew](/company/smith_nephew) as the successor to [NAVIO](/robot/smith_nephew_navio). Rather than a floor-mounted robotic arm, CORI uses a compact mobile cart carrying a planning display and an [Atracsys](/company/atracsys) [fusionTrack](/oem/atracsys_fusiontrack) 500 infrared optical tracking camera paired with a surgeon-held motorized burr handpiece. Bone surfaces are registered intraoperatively without requiring a preoperative CT scan, and the handpiece modulates burr exposure and speed to restrict cutting to the planned bone volume. Cleared by the US FDA (initially via 510(k) K193120 in February 2020, through CORI XT K252841 in December 2025 and K260601 in 2026) and CE marked, CORI supports unicompartmental, total, and revision knee arthroplasty as well as total hip arthroplasty navigation.",
+  "regulatory": [
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K193120",
+      "body": "FDA 510k",
+      "year": 2020,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K201022",
+      "body": "FDA 510k",
+      "year": 2020,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K212537",
+      "body": "FDA 510k",
+      "year": 2021,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K220255",
+      "body": "FDA 510k",
+      "year": 2022,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K220958",
+      "body": "FDA 510k",
+      "year": 2022,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K221224",
+      "body": "FDA 510k",
+      "year": 2022,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231963",
+      "body": "FDA 510k",
+      "year": 2023,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240139",
+      "body": "FDA 510k",
+      "year": 2024,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252841",
+      "body": "FDA 510k",
+      "year": 2025,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260601",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://orthospinenews.com/2025/05/05/smithnephew-to-showcase-its-cori-surgical-system-at-surgical-clinics-across-germany-austria-and-switzerland/",
+      "body": "CE",
+      "year": 2021,
+      "last_verified": "2026-12-06"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "DE",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35507089/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37382867/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "PL",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36837438/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IN",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38910981/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "US",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38881681/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "AU",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39927123/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "CN",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39848709/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "TR",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40805811/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "IT",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42828545/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "RU",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42592285/",
+      "type": "commercial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Robotic-Assisted Total Knee Arthroplasty Utilizing NAVIO, CORI Imageless Systems and Manual TKA Accurately Restore Femoral Rotational Alignment and Yield Satisfactory Clinical Outcomes: A Randomized Controlled Trial",
+      "url": "https://doi.org/10.3390/medicina59020236",
+      "year": 2023,
+      "journal": "Medicina (Kaunas)",
+      "doi": "10.3390/medicina59020236",
+      "pmid": "36837438",
+      "citations": 43
+    },
+    {
+      "title": "Complications and Learning Curve Associated with an Imageless Burr-Based (CORI) Robotic-Assisted Total Knee Arthroplasty System: Results from First 500 Cases",
+      "url": "https://doi.org/10.1007/s43465-024-01200-9",
+      "year": 2024,
+      "journal": "Indian Journal of Orthopaedics",
+      "doi": "10.1007/s43465-024-01200-9",
+      "pmid": "39087033",
+      "citations": 23
+    },
+    {
+      "title": "Comparison of early clinical outcomes between handheld milling-based Smith & nephew CORI robotic and cutting-guide ARTHROBOT knee systems in total knee arthroplasty",
+      "url": "https://doi.org/10.1007/s11701-025-02989-9",
+      "year": 2025,
+      "journal": "Journal of Robotic Surgery",
+      "doi": "10.1007/s11701-025-02989-9",
+      "pmid": "41266816",
+      "citations": 3
+    },
+    {
+      "title": "A comparative study of clinical and radiographic outcomes in total knee arthroplasty assisted by the CT-free Smith & Nephew CORI robotic system versus the Brainlab Knee3 navigation system",
+      "url": "https://doi.org/10.1007/s11701-026-03198-8",
+      "year": 2026,
+      "journal": "Journal of Robotic Surgery",
+      "doi": "10.1007/s11701-026-03198-8",
+      "pmid": "41663550",
+      "citations": 0
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2020,
+    "note": "Launched in 2020 as the successor to NAVIO, expanded with CORI XT in 2025–2026.",
+    "source_url": "https://www.smith-nephew.com/en/news/2026/06/08/first-clinical-cases-with-the-next-generation-cori-xt"
+  }
+}

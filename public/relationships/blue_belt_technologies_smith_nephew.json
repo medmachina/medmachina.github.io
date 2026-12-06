@@ -1,0 +1,14 @@
+{
+  "id": "blue_belt_technologies_smith_nephew",
+  "source": "blue_belt_technologies",
+  "source_name": "Blue Belt Technologies",
+  "source_founded_year": 2003,
+  "target": "smith_nephew",
+  "type": "acquired",
+  "subtype": "Acquisition ($275M, NAVIO)",
+  "year": 2016,
+  "note": "Smith+Nephew completed its $275 million acquisition of Blue Belt Technologies in January 2016, acquiring the handheld NAVIO knee arthroplasty robotics platform.",
+  "sources": [
+    "https://www.prnewswire.com/news-releases/healthpointcapital-completes-sale-of-blue-belt-technologies-to-smith--nephew-300201320.html"
+  ]
+}

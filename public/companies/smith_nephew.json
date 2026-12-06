@@ -1,0 +1,49 @@
+{
+  "id": "smith_nephew",
+  "name": "Smith+Nephew",
+  "country": "United Kingdom",
+  "location": {
+    "city": "Watford",
+    "lat": 51.6565,
+    "lng": -0.3903
+  },
+  "urls": [
+    {
+      "caption": "Smith+Nephew Official Website",
+      "url": "https://www.smith-nephew.com/"
+    },
+    {
+      "caption": "CORI Surgical System",
+      "url": "https://www.smith-nephew.com/en-us/health-care-professionals/products/orthopaedics/cori"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/smith-&-nephew/",
+  "opencorporates_url": "",
+  "robots": [
+    "smith_nephew_navio",
+    "smith_nephew_cori"
+  ],
+  "subsidiaries": [
+    "Blue Belt Technologies, Inc.",
+    "Blue Belt Technologies",
+    "Atracsys",
+    "Smith & Nephew"
+  ],
+  "description": "Smith+Nephew (Smith & Nephew plc) is a medical technology company founded in 1856 in Kingston upon Hull and headquartered in Watford, United Kingdom, operating in orthopaedics, sports medicine, ENT, and wound management. The company entered surgical robotics in January 2016 by acquiring Blue Belt Technologies for $275 million, adding the handheld [NAVIO](/robot/smith_nephew_navio) knee arthroplasty platform. In June 2019, Smith+Nephew acquired Swiss optical-tracking OEM [Atracsys](/company/atracsys), integrating its [fusionTrack](/oem/atracsys_fusiontrack) camera into the successor [CORI](/robot/smith_nephew_cori) handheld robotic-assisted surgery system launched in 2020.",
+  "employee_count": "5000+",
+  "patents": {
+    "assignee_names": [
+      "Smith & Nephew",
+      "Blue Belt Technologies"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Smith+%26+Nephew%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=%28applicant%3A%22Smith%20%26%20Nephew%22%20OR%20applicant%3A%22Blue%20Belt%20Technologies%22%29&s=_score&d=%2B&p=0&n=50"
+  },
+  "founded_year": 1856,
+  "stock": {
+    "ticker": "NYSE: SNN",
+    "cnbc_symbol": "SNN",
+    "url": "https://finance.yahoo.com/quote/SNN/"
+  },
+  "db_added": "2026-12-06"
+}
