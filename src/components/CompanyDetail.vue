@@ -9,7 +9,6 @@
 
       <div class="card mb-4">
         <div class="card-body">
-          <h2 class="card-title h5">Information</h2>
           <p v-if="company.status" class="mb-2">
             <strong>Status:</strong>
             <span class="badge ms-2 status-pill" :class="getCompanyStatusBadgeClass(company.status.state)">
@@ -25,7 +24,19 @@
             <span v-if="company.status.note" class="ms-2 small">{{ company.status.note }}</span>
             <a v-if="company.status.source_url" :href="company.status.source_url" target="_blank" rel="noopener noreferrer" class="ms-2 small text-muted">(source)</a>
           </p>
-          <p><strong>Country:</strong> {{ company.country }}</p>
+          <p class="d-flex flex-wrap align-items-center gap-2">
+            <span><strong>Country:</strong> {{ company.country }}</span>
+            <router-link
+              v-if="company.location"
+              :to="{ path: '/map', query: { company: companyId } }"
+              class="badge rounded-pill map-pill-btn text-decoration-none"
+              :title="`View ${company.name} on the map`"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="currentColor" viewBox="0 0 16 16" class="me-1" aria-hidden="true">
+                <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+              </svg>Map
+            </router-link>
+          </p>
           <p v-if="company.founded_year"><strong>Founded:</strong> {{ company.founded_year }}</p>
           <p v-if="company.employee_count"><strong>Employees:</strong> {{ company.employee_count.toLocaleString() }}</p>
           <p v-if="company.stock" class="d-flex align-items-center gap-2">
@@ -62,16 +73,14 @@
                 Archived ↗
               </a>
             </li>
-            <li v-if="company.linkedin_url" class="mb-2">
-              <a :href="company.linkedin_url" target="_blank" rel="noopener noreferrer" class="linkedin-link">
+            <li v-if="company.linkedin_url || company.opencorporates_url" class="mb-2 d-flex flex-wrap align-items-center gap-2">
+              <a v-if="company.linkedin_url" :href="company.linkedin_url" target="_blank" rel="noopener noreferrer" class="linkedin-link">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="linkedin-icon">
                   <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
                 </svg>
                 <span>LinkedIn</span>
               </a>
-            </li>
-            <li v-if="company.opencorporates_url" class="mb-2">
-              <a :href="company.opencorporates_url" target="_blank" rel="noopener noreferrer" class="opencorporates-link">
+              <a v-if="company.opencorporates_url" :href="company.opencorporates_url" target="_blank" rel="noopener noreferrer" class="opencorporates-link">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" class="opencorporates-icon">
                   <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zM7 6.5C7 7.328 6.552 8 6 8s-1-.672-1-1.5S5.448 5 6 5s1 .672 1 1.5zM4.285 9.567a.5.5 0 0 1 .683.183A3.498 3.498 0 0 0 8 11.5a3.498 3.498 0 0 0 3.032-1.75.5.5 0 1 1 .866.5A4.498 4.498 0 0 1 8 12.5a4.498 4.498 0 0 1-3.898-2.25.5.5 0 0 1 .183-.683zM10 8c-.552 0-1-.672-1-1.5S9.448 5 10 5s1 .672 1 1.5S10.552 8 10 8z"/>
                 </svg>
@@ -519,5 +528,22 @@ function getCompanyStatusBadgeClass(state) {
   border-radius: 1rem;
   font-weight: 500;
   vertical-align: middle;
+}
+
+.map-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.25rem 0.65rem;
+  background-color: #0d6efd;
+  color: #fff;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.map-pill-btn:hover {
+  background-color: #0b5ed7;
+  color: #fff;
+  transform: translateY(-1px);
 }
 </style>

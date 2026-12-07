@@ -433,6 +433,7 @@
 
 <script setup>
 import { ref, computed, watch, onMounted, onBeforeUnmount, nextTick } from 'vue';
+import { useRoute, useRouter } from 'vue-router';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { feature as topoFeature } from 'topojson-client';
@@ -553,6 +554,8 @@ const EU_EEA_CH_CODES = [
 ];
 
 // Data refs
+const route = useRoute();
+const router = useRouter();
 const companies = ref([]);
 const robots = ref([]);
 const relationships = ref([]);
@@ -1152,6 +1155,11 @@ function clearSelection() {
     selectedYear.value = Math.max(MIN_YEAR, Math.min(maxYear.value, savedGlobalYear.value));
     savedGlobalYear.value = null;
   }
+  if (route.query.company) {
+    const nextQuery = { ...route.query };
+    delete nextQuery.company;
+    router.replace({ path: '/map', query: nextQuery });
+  }
 }
 
 function selectHighlightedSearchMatch() {
@@ -1162,16 +1170,42 @@ function selectHighlightedSearchMatch() {
 
 function selectCompanyFromSearch(company) {
   pausePlayback();
+  if (company.company_type === 'oem' && !showOem.value) {
+    showOem.value = true;
+  }
   searchQuery.value = company.name;
   searchDropdownOpen.value = false;
   searchHighlightIdx.value = 0;
 
-  if (!selectedCompanyId.value) {
+  if (!selectedCompanyId.value && savedGlobalYear.value === null) {
     savedGlobalYear.value = selectedYear.value;
   }
 
   hoveredCompanyId.value = null;
   selectedCompanyId.value = company.id;
+}
+
+function resolveCompanyParam(param) {
+  if (!param || !companies.value.length) return null;
+  const raw = Array.isArray(param) ? param[0] : String(param);
+  if (!raw) return null;
+  const direct = companiesById.value.get(raw);
+  if (direct) return direct;
+  const lower = raw.trim().toLowerCase();
+  return companies.value.find(
+    (c) => (c.id && c.id.toLowerCase() === lower) || (c.name && c.name.toLowerCase() === lower)
+  ) || null;
+}
+
+function applyRouteCompanyQuery() {
+  const target = resolveCompanyParam(route.query.company);
+  if (!target || !target.location) return false;
+  if (selectedCompanyId.value === target.id) return true;
+  if (savedGlobalYear.value === null) {
+    savedGlobalYear.value = maxYear.value;
+  }
+  selectCompanyFromSearch(target);
+  return true;
 }
 
 // Theme helpers
@@ -1228,6 +1262,12 @@ function resetMapView() {
   searchQuery.value = '';
   searchDropdownOpen.value = false;
   searchHighlightIdx.value = 0;
+
+  if (route.query.company) {
+    const nextQuery = { ...route.query };
+    delete nextQuery.company;
+    router.replace({ path: '/map', query: nextQuery });
+  }
 
   if (map) {
     map.fitBounds(FULL_WORLD_BOUNDS, { padding: [8, 8], animate: true });
@@ -1675,6 +1715,12 @@ watch([selectedCompanyId, selectedYear, showLinks, showExited, showOem, isDark],
   renderCompaniesLayer(true);
 });
 
+watch(() => route.query.company, () => {
+  if (companies.value.length && route.query.company) {
+    applyRouteCompanyQuery();
+  }
+});
+
 onMounted(async () => {
   document.addEventListener('click', handleDocumentClick);
   document.addEventListener('keydown', handleKeydown);
@@ -1702,10 +1748,16 @@ onMounted(async () => {
     loading.value = false;
     await nextTick();
     initMap();
-    renderCompaniesLayer(false);
-    styleMarketOverlay();
-    if (isPlaying.value) {
-      startPlaybackTimer();
+    if (!applyRouteCompanyQuery()) {
+      renderCompaniesLayer(false);
+      styleMarketOverlay();
+      if (isPlaying.value) {
+        startPlaybackTimer();
+      }
+    } else {
+      await nextTick();
+      renderCompaniesLayer(false);
+      styleMarketOverlay();
     }
   }
 });
