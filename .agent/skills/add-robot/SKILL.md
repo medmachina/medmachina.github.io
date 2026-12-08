@@ -12,7 +12,10 @@ Follow these steps to add a new surgical robot and maintain database integrity:
 - Set a clear `name`, unique snake_case `id`, and `"db_added": "YYYY-MM-DD"` (today's date).
 - Use `search_web` to locate official product pages, manufacturer announcements, and high-resolution product photos.
 - Assign appropriate `categories` (matching `public/robots.schema.json`), `usages`, and mechanical/clinical `tags`.
-- Draft a neutral, factual `description` adhering to the guidelines in `AGENTS.md` (no superlatives or PR copy).
+- Draft a **short, concise** (2–3 sentences), neutral, factual `description` adhering to the guidelines in `AGENTS.md`:
+  - Focus on core system architecture, kinematics/mechanism type, tracking/registration modality, and primary clinical indications.
+  - **No superlatives or PR copy** (e.g., avoid *"first"*, *"pioneering"*, *"next-generation"*, *"leading"*).
+  - **Do not report precision, accuracy, or repeatability claims** (e.g., omit bench-tested or clinical positional/angular error figures and pose repeatability numbers), and avoid verbose spec dumps, vendor compatibility lists, or regulatory timelines already captured in structured fields.
 - Cross-link related platforms or manufacturers using snake_case router URLs (`[Company Name](/company/company_id)`).
 - **Installations (Optional):** When verified first-in-country installation announcements or clinical papers are available, add `{ "country_code": "US", "year": 2024, "url": "https://..." }` entries to `installations` (at most one earliest entry per ISO 3166-1 alpha-2 `country_code`, with `year >= introduction_year`; optional `type`: `"commercial"`, `"clinical_trial"`, or `"research"`).
 - **Publications (Optional):** Only add `publications` entries if you have verified that the study directly uses or evaluates the specific robot/system in research or clinical practice (avoid generic review papers or keyword false positives).

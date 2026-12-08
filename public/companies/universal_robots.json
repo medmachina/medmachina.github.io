@@ -1,0 +1,39 @@
+{
+  "id": "universal_robots",
+  "name": "Universal Robots",
+  "country": "Denmark",
+  "location": {
+    "city": "Odense",
+    "lat": 55.3959,
+    "lng": 10.3883
+  },
+  "founded_year": 2005,
+  "company_type": "oem",
+  "employee_count": "1000+",
+  "urls": [
+    {
+      "caption": "Universal Robots Official Website",
+      "url": "https://www.universal-robots.com/"
+    },
+    {
+      "caption": "Universal Robots Collaborative Robot Products",
+      "url": "https://www.universal-robots.com/products/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/universal-robots-a-s/",
+  "opencorporates_url": "",
+  "robots": [],
+  "oem_subsystems": [
+    "universal_robots_ur5"
+  ],
+  "description": "Universal Robots A/S is a Danish collaborative robotics manufacturer founded in 2005 in Odense, Denmark (spun out of the University of Southern Denmark) and acquired by Teradyne, Inc. in 2015. The company manufactures 6-axis industrial collaborative robot arms (including the UR3/UR3e, [UR5 / UR5e](/oem/universal_robots_ur5), and UR10/UR10e series). Although Universal Robots supplies its manipulators as general-purpose industrial partly completed machinery without standalone medical device certification, third-party medical OEMs and clinical research groups have integrated UR arms into certified clinical platforms such as [Brain Navi](/company/brain_navi)'s [NaoTrac](/robot/brain_navi_naotrac) stereotactic neurosurgical system.",
+  "patents": {
+    "assignee_names": [
+      "Universal Robots A/S",
+      "Universal Robots"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Universal+Robots%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Universal%20Robots%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-08"
+}

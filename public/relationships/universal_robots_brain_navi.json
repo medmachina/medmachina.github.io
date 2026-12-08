@@ -1,0 +1,14 @@
+{
+  "id": "universal_robots_brain_navi",
+  "source": "universal_robots",
+  "target": "brain_navi",
+  "type": "oem",
+  "subtype": "UR5 6-Axis Collaborative Robotic Arm OEM (NaoTrac / NaoTrac S)",
+  "year": 2018,
+  "note": "Brain Navi integrates a 6-axis Universal Robots UR5 collaborative robotic arm into its NaoTrac and NaoTrac S stereotactic neurosurgical navigation trolleys.",
+  "sources": [
+    "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242575.pdf",
+    "https://brainnavi.com/product/naotrac-s/",
+    "https://www.universal-robots.com/blog/cobots-vs-covid-19-part-iii/"
+  ]
+}

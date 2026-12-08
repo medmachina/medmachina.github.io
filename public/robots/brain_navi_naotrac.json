@@ -1,0 +1,119 @@
+{
+  "id": "brain_navi_naotrac",
+  "name": "NaoTrac",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "NaoTrac S",
+    "Stereotaxic Guiding Surgical Devices, NaoTrac S"
+  ],
+  "introduction_year": 2018,
+  "db_added": "2026-12-08",
+  "urls": [
+    {
+      "caption": "Brain Navi — NaoTrac Product Page",
+      "url": "https://brainnavi.com/product/naotrac/"
+    },
+    {
+      "caption": "Brain Navi — NaoTrac S Product Page",
+      "url": "https://brainnavi.com/product/naotrac-s/"
+    },
+    {
+      "caption": "Brain Navi — U.S. FDA 510(k) Clearance Announcement (2025)",
+      "url": "https://brainnavi.com/naotrac-fda-clearance/"
+    },
+    {
+      "caption": "Brain Navi — India CDSCO Approval Announcement (2026)",
+      "url": "https://brainnavi.com/naotrac-wins-indias-cdsco-approval/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://brainnavi.com/wp-content/uploads/2022/07/20190903-8-989x1024.png",
+      "site": "https://brainnavi.com/product/naotrac-s/",
+      "caption": "NaoTrac mobile stereotactic neurosurgical trolley mounting a 6-axis Universal Robots UR5 arm and touchscreen display"
+    },
+    {
+      "url": "https://brainnavi.com/wp-content/uploads/2020/08/004-1024x708.jpg",
+      "site": "https://brainnavi.com/product/naotrac/",
+      "caption": "Close-up of the NaoTrac UR5 wrist, electrical flange insulator block, and stereotactic instrument guide holder"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Single patient cart",
+    "Robotic arm",
+    "Optical navigation",
+    "Collaborative control",
+    "Semi-autonomous",
+    "Biopsy"
+  ],
+  "usages": [
+    "Neurological"
+  ],
+  "description": "NaoTrac (also marketed as NaoTrac S) is a mobile stereotactic neurosurgical navigation and instrument-guiding robot developed by [Brain Navi](/company/brain_navi) for EVD placement, brain biopsy, sEEG, and DBS. Mounted on a wheeled trolley, it pairs a 6-axis [Universal Robots](/company/universal_robots) [UR5 / UR5e](/oem/universal_robots_ur5) collaborative arm with non-contact machine-vision facial surface registration to preoperative CT/MRI scans and an infrared patient-movement detector.",
+  "regulatory": [
+    {
+      "url": "https://brainnavi.com/naotrac-wins-indias-cdsco-approval/",
+      "body": "CDSCO",
+      "year": 2026,
+      "last_verified": "2026-12-08"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242575",
+      "body": "FDA 510k",
+      "year": 2025,
+      "product_code": "HAW",
+      "panel": "NE"
+    },
+    {
+      "url": "https://brainnavi.com/product/naotrac/",
+      "body": "TFDA",
+      "year": 2022,
+      "last_verified": "2026-12-08"
+    },
+    {
+      "url": "https://brainnavi.com/product/naotrac/",
+      "body": "CE",
+      "year": 2021,
+      "last_verified": "2026-12-08"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "TW",
+      "year": 2018,
+      "url": "https://doi.org/10.1007/s00701-022-05287-7",
+      "type": "clinical_trial"
+    },
+    {
+      "country_code": "DE",
+      "year": 2025,
+      "url": "https://brainnavi.com/new-era-in-brain-surgery-first-operations-with-naotrac-at-medizinische-universitat-lausitz-carl-thiem/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "ID",
+      "year": 2026,
+      "url": "https://brainnavi.com/driving-indonesian-neurosurgery-forward-with-advanced-robotic-navigation-technology-for-naotrac-at-dharmais/",
+      "type": "commercial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Pilot study of a new type of machine vision-assisted stereotactic neurosurgery for EVD placement",
+      "url": "https://doi.org/10.1007/s00701-022-05287-7",
+      "year": 2022,
+      "journal": "Acta Neurochirurgica",
+      "doi": "10.1007/s00701-022-05287-7",
+      "pmid": "35788905"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2021,
+    "note": "First evaluated in human clinical trials in Taiwan in 2018; received CE Mark in 2021, TFDA approval in 2022, US FDA 510(k) clearance (K242575, as NaoTrac S) in May 2025, and India CDSCO approval in April 2026.",
+    "source_url": "https://brainnavi.com/naotrac-fda-clearance/"
+  }
+}

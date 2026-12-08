@@ -1,0 +1,44 @@
+{
+  "id": "brain_navi",
+  "name": "Brain Navi",
+  "country": "Taiwan",
+  "location": {
+    "city": "Zhubei, Hsinchu",
+    "lat": 24.8058,
+    "lng": 121.0405
+  },
+  "founded_year": 2015,
+  "db_added": "2026-12-08",
+  "urls": [
+    {
+      "caption": "Brain Navi Official Website",
+      "url": "https://brainnavi.com/"
+    },
+    {
+      "caption": "Brain Navi — About Us",
+      "url": "https://brainnavi.com/about/"
+    },
+    {
+      "caption": "Brain Navi — NaoTrac S Product Page",
+      "url": "https://brainnavi.com/product/naotrac-s/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/brain-navi-ltd./",
+  "opencorporates_url": "",
+  "robots": [
+    "brain_navi_naotrac"
+  ],
+  "subsidiaries": [
+    "Brain Navi Biotechnology Co., Ltd.",
+    "Brain Navi Biotechnology"
+  ],
+  "description": "Brain Navi Biotechnology Co., Ltd. is a surgical robotics and medical device company founded in 2015 and headquartered in Zhubei City, Hsinchu County, Taiwan. The company develops the [NaoTrac](/robot/brain_navi_naotrac) (also marketed as NaoTrac S) stereotactic neurosurgical navigation robot—integrating non-contact machine-vision facial surface registration with a 6-axis [Universal Robots](/company/universal_robots) [UR5 / UR5e](/oem/universal_robots_ur5) collaborative arm—as well as the KrystoLens single-use neuroendoscope.",
+  "patents": {
+    "assignee_names": [
+      "Brain Navi Biotechnology Co., Ltd.",
+      "Brain Navi Biotechnology"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Brain+Navi+Biotechnology%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Brain%20Navi%20Biotechnology%22&s=_score&d=%2B&p=0&n=50"
+  }
+}
