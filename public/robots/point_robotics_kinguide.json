@@ -1,0 +1,150 @@
+{
+  "id": "point_robotics_kinguide",
+  "name": "Kinguide",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "POINT Kinguide",
+    "Kinguide Agile",
+    "Kinguide Agile Robotic Arm Surgical Stereotactic System",
+    "POINT Robotic Guidance System"
+  ],
+  "introduction_year": 2022,
+  "db_added": "2026-12-08",
+  "urls": [
+    {
+      "caption": "Point Robotics: Kinguide Platform",
+      "url": "https://www.pointroboticsinc.com/en/kinguide"
+    },
+    {
+      "caption": "Point Robotics: FDA 510(k) Clearance for Kinguide (2022)",
+      "url": "https://www.pointroboticsinc.com/en/posts/26"
+    },
+    {
+      "caption": "Point Robotics: TFDA Approval for Kinguide Agile Robotic Arm (2025)",
+      "url": "https://www.pointroboticsinc.com/en/posts/53"
+    },
+    {
+      "caption": "Point Robotics & Techman Robot MOU (2025)",
+      "url": "https://www.pointroboticsinc.com/en/posts/63"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.pointroboticsinc.com/img/product/showcase-robot.png",
+      "site": "https://www.pointroboticsinc.com/en/kinguide",
+      "caption": "Kinguide Agile 6-DOF stereotactic robotic arm cart with dual-opening end effector"
+    },
+    {
+      "url": "https://www.pointroboticsinc.com/img/product/showcase-optical.png",
+      "site": "https://www.pointroboticsinc.com/en/kinguide",
+      "caption": "Kinguide mobile optical tracking stand carrying an NDI Polaris Vega camera"
+    },
+    {
+      "url": "https://www.pointroboticsinc.com/img/product/showcase-workstation.png",
+      "site": "https://www.pointroboticsinc.com/en/kinguide",
+      "caption": "Kinguide Agile surgical planning and navigation workstation"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=hkhZVK7EzmI",
+      "title": "POINT Robotic Guidance System"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Open surgery",
+    "Single patient cart",
+    "Robotic arm",
+    "Optical navigation",
+    "Collaborative control",
+    "X-Ray"
+  ],
+  "usages": [
+    "Spine"
+  ],
+  "description": "Kinguide is a modular stereotactic spinal surgery platform developed by [Point Robotics](/company/point_robotics) for open and percutaneous posterior pedicle screw placement (T1–S1). It pairs a trajectory-planning workstation (compatible with intraoperative 3D C-arm and CT imaging) and an [NDI (Northern Digital)](/company/ndi) [Polaris](/oem/ndi_polaris) Vega optical tracking camera with either a handheld parallel manipulator (FDA 510(k) K220241, 2022) or the cart-mounted 6-DOF Kinguide Agile robotic arm (5 kg payload, 900 mm reach, dual-opening guide end effector; TFDA 2025, FDA 510(k) K252755, 2026).",
+  "regulatory": [
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252989",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252755",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.pointroboticsinc.com/en/posts/53",
+      "body": "TFDA",
+      "year": 2025,
+      "last_verified": "2026-12-08"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241130",
+      "body": "FDA 510k",
+      "year": 2024,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K230087",
+      "body": "FDA 510k",
+      "year": 2023,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K220241",
+      "body": "FDA 510k",
+      "year": 2022,
+      "product_code": "OLO",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.pointroboticsinc.com/en/about-us",
+      "body": "TFDA",
+      "year": 2022,
+      "last_verified": "2026-12-08"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "TW",
+      "year": 2024,
+      "url": "https://www.pointroboticsinc.com/en/about-us",
+      "type": "commercial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Results of using robotic-assisted navigational system in pedicle screw placement",
+      "url": "https://doi.org/10.1371/journal.pone.0220851",
+      "year": 2019,
+      "journal": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0220851",
+      "pmid": "31425528"
+    },
+    {
+      "title": "A Spine Robotic-Assisted Navigation System for Pedicle Screw Placement",
+      "url": "https://doi.org/10.3791/60924",
+      "year": 2020,
+      "journal": "Journal of Visualized Experiments",
+      "doi": "10.3791/60924",
+      "pmid": "32449705"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2022,
+    "note": "First cleared by TFDA and US FDA (K220241) in 2022; 6-DOF Kinguide Agile Robotic Arm module approved by TFDA in June 2025 (MOHW-MD-No.008661) and US FDA (K252755) in January 2026.",
+    "source_url": "https://www.pointroboticsinc.com/en/kinguide"
+  }
+}

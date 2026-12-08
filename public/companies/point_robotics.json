@@ -1,0 +1,44 @@
+{
+  "id": "point_robotics",
+  "name": "Point Robotics",
+  "country": "Taiwan",
+  "location": {
+    "city": "Zhubei, Hsinchu",
+    "lat": 24.8058,
+    "lng": 121.0405
+  },
+  "founded_year": 2016,
+  "db_added": "2026-12-08",
+  "urls": [
+    {
+      "caption": "Point Robotics Official Website",
+      "url": "https://www.pointroboticsinc.com/en/"
+    },
+    {
+      "caption": "Point Robotics: About Us",
+      "url": "https://www.pointroboticsinc.com/en/about-us"
+    },
+    {
+      "caption": "Point Robotics: Kinguide Platform",
+      "url": "https://www.pointroboticsinc.com/en/kinguide"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/pointrobotics/",
+  "opencorporates_url": "",
+  "robots": [
+    "point_robotics_kinguide"
+  ],
+  "subsidiaries": [
+    "Point Robotics MedTech Inc.",
+    "ITRUST MedTech Inc."
+  ],
+  "description": "Point Robotics (Point Robotics MedTech Inc.) is a surgical robotics company founded in 2016 in Taiwan, joining the Zhubei Biomedical Park and opening its headquarters at the Hsinchu Biomedical Science Park in 2023 (with a manufacturing and regulatory facility in Xindian District, New Taipei City). Mentored during its early development by Prof. Brian Davies of Imperial College London, the company develops the [Kinguide](/robot/point_robotics_kinguide) modular spinal navigation and stereotactic robotics platform integrating [NDI (Northern Digital)](/company/ndi) [Polaris](/oem/ndi_polaris) Vega optical tracking. In September 2025, Point Robotics signed a strategic MOU with Techman Robot Inc. on medical robotic arm integration.",
+  "patents": {
+    "assignee_names": [
+      "Point Robotics MedTech",
+      "Point Robotics"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Point+Robotics+MedTech%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Point%20Robotics%20MedTech%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

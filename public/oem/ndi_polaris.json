@@ -46,9 +46,10 @@
     "curexo_cuvis_joint",
     "curexo_cuvis_spine",
     "meril_misso",
+    "point_robotics_kinguide",
     "quantum_surgical_epione",
     "stryker_mako",
     "tinavi_tirobot_elite"
   ],
-  "description": "Polaris is a family of near-infrared stereoscopic optical tracking systems developed by [NDI (Northern Digital)](/company/ndi) since 1996, spanning the Spectra, Vicra, Vega (ST, VT, XT), and Lyra models. Using dual infrared cameras to track passive retroreflective marker spheres or active infrared LEDs, Polaris computes real-time 6-DOF pose measurements of surgical tools, robot end-effectors, and bone-mounted reference frames. It is widely integrated as an OEM navigation subsystem in orthopedic, spine, cranial, and percutaneous robotic platforms, including [Stryker](/company/stryker)'s [Mako](/robot/stryker_mako), [Curexo](/company/curexo)'s [CUVIS-joint](/robot/curexo_cuvis_joint) and [CUVIS-spine](/robot/curexo_cuvis_spine), [TINAVI](/company/tinavi)'s [TiRobot Elite](/robot/tinavi_tirobot_elite), [Meril Life Sciences](/company/meril)'s [MISSO](/robot/meril_misso), and [Quantum Surgical](/company/quantum_surgical)'s [Epione](/robot/quantum_surgical_epione)."
+  "description": "Polaris is a family of near-infrared stereoscopic optical tracking systems developed by [NDI (Northern Digital)](/company/ndi) since 1996, spanning the Spectra, Vicra, Vega (ST, VT, XT), and Lyra models. Using dual infrared cameras to track passive retroreflective marker spheres or active infrared LEDs, Polaris computes real-time 6-DOF pose measurements of surgical tools, robot end-effectors, and bone-mounted reference frames. It is widely integrated as an OEM navigation subsystem in orthopedic, spine, cranial, and percutaneous robotic platforms, including [Stryker](/company/stryker)'s [Mako](/robot/stryker_mako), [Curexo](/company/curexo)'s [CUVIS-joint](/robot/curexo_cuvis_joint) and [CUVIS-spine](/robot/curexo_cuvis_spine), [TINAVI](/company/tinavi)'s [TiRobot Elite](/robot/tinavi_tirobot_elite), [Meril Life Sciences](/company/meril)'s [MISSO](/robot/meril_misso), [Quantum Surgical](/company/quantum_surgical)'s [Epione](/robot/quantum_surgical_epione), and [Point Robotics](/company/point_robotics)'s [Kinguide](/robot/point_robotics_kinguide)."
 }

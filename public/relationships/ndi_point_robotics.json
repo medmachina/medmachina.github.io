@@ -1,0 +1,14 @@
+{
+  "id": "ndi_point_robotics",
+  "source": "ndi",
+  "target": "point_robotics",
+  "type": "oem",
+  "subtype": "Polaris Vega Optical Tracker OEM (Kinguide)",
+  "year": 2022,
+  "note": "Point Robotics integrates NDI's Polaris Vega near-infrared optical tracking camera into the Kinguide and Kinguide Agile spinal navigation and stereotactic robotic systems.",
+  "sources": [
+    "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K220241",
+    "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241130",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6699687/"
+  ]
+}
