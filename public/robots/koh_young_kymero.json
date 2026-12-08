@@ -1,0 +1,86 @@
+{
+  "id": "koh_young_kymero",
+  "name": "KYMERO",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "Kymero",
+    "Koh Young KYMERO"
+  ],
+  "introduction_year": 2016,
+  "db_added": "2026-12-08",
+  "urls": [
+    {
+      "caption": "Koh Young Technology — KYMERO Product Page",
+      "url": "https://kohyoung.com/en/kymero-2/"
+    },
+    {
+      "caption": "Geniant by Koh Young — Clinical Publications",
+      "url": "https://geniant.kohyoung.com/publications/"
+    },
+    {
+      "caption": "KED Global — Severance Hospital KYMERO Clinical Deployment",
+      "url": "https://www.kedglobal.com/medical-robots/newsView/ked202107070006"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.kedglobal.com/data/ked/image/2021/07/07/ked202107070009.jpg",
+      "site": "https://www.kedglobal.com/medical-robots/newsView/ked202107070006",
+      "caption": "KYMERO optical neuronavigation workstation cart and operating-table-mounted center-of-arc stereotactic robot"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Table-mounted",
+    "Mechanical RCM",
+    "Optical navigation",
+    "Biopsy",
+    "Semi-autonomous"
+  ],
+  "usages": [
+    "Neurological"
+  ],
+  "description": "KYMERO is a table-mounted stereotactic neurosurgical guidance robot and optical neuronavigation platform developed by [Koh Young Technology](/company/koh_young). Originating from a South Korean Ministry of Trade, Industry and Energy (MOTIE) medical robotics research program initiated in 2011, the system combines a mobile workstation cart carrying an overhead proprietary 3D optical tracking camera with a motorized center-of-arc (mechanical remote center of motion) stereotactic manipulator that clamps directly to the operating table and skull fixation frame. Using preoperative CT and MRI trajectory plans, KYMERO aligns instrument guides for deep brain stimulation (DBS), stereoelectroencephalography (sEEG), and stereotactic brain biopsy. Approved by South Korea's Ministry of Food and Drug Safety (MFDS) in July 2016 and adopted clinically beginning at Yonsei University's Severance Hospital in 2020, KYMERO has been used in over 1,000 neurosurgical procedures in South Korea and served as the technical foundation for the global [Geniant Cranial](/robot/koh_young_geniant_cranial) platform.",
+  "regulatory": [
+    {
+      "body": "MFDS",
+      "year": 2016,
+      "url": "https://geniant.kohyoung.com/publications/",
+      "last_verified": "2026-12-08"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "KR",
+      "year": 2020,
+      "url": "https://www.kedglobal.com/medical-robots/newsView/ked202107070006",
+      "type": "commercial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Safety and efficacy of stereoelectroencephalography using a novel robot based on the center-of-arc principle in patients with medically refractory epilepsy",
+      "url": "https://doi.org/10.3171/2025.6.JNS243235",
+      "year": 2026,
+      "journal": "Journal of Neurosurgery",
+      "doi": "10.3171/2025.6.JNS243235",
+      "pmid": "41135110"
+    },
+    {
+      "title": "Accuracy and Outcomes of KYMERO Robot-Guided Deep Brain Stimulation for Dystonia : Retrospective Cohort Analysis",
+      "url": "https://doi.org/10.3340/jkns.2025.0212",
+      "year": 2026,
+      "journal": "Journal of Korean Neurosurgical Society",
+      "doi": "10.3340/jkns.2025.0212",
+      "pmid": "41582458"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2016,
+    "note": "Approved by South Korea's MFDS in July 2016 and deployed in over 1,000 domestic neurosurgical procedures; succeeded internationally by Geniant Cranial in 2025.",
+    "source_url": "https://geniant.kohyoung.com/publications/"
+  }
+}

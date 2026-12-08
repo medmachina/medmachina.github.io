@@ -1,0 +1,45 @@
+{
+  "id": "koh_young",
+  "name": "Koh Young Technology",
+  "country": "South Korea",
+  "location": {
+    "city": "Yongin",
+    "lat": 37.3222,
+    "lng": 127.0975
+  },
+  "founded_year": 2002,
+  "db_added": "2026-12-08",
+  "stock": {
+    "ticker": "KOSDAQ: 098460",
+    "cnbc_symbol": "",
+    "url": "https://finance.yahoo.com/quote/098460.KQ/"
+  },
+  "linkedin_url": "https://www.linkedin.com/company/koh-young-technology-inc./",
+  "opencorporates_url": "",
+  "urls": [
+    {
+      "caption": "Koh Young Technology Official Website",
+      "url": "https://kohyoung.com/en/"
+    },
+    {
+      "caption": "Geniant by Koh Young (Medical Robotics)",
+      "url": "https://geniant.kohyoung.com/"
+    }
+  ],
+  "robots": [
+    "koh_young_kymero",
+    "koh_young_geniant_cranial"
+  ],
+  "subsidiaries": [
+    "Koh Young Technology, Inc.",
+    "Koh Young America, Inc."
+  ],
+  "description": "Koh Young Technology Inc. (KOSDAQ: 098460) is an optomechatronics and 3D measurement equipment manufacturer founded in 2002 and headquartered in Yongin, South Korea, with U.S. medical operations in San Diego, California. Expanding from 3D optical inspection systems for electronics manufacturing into surgical robotics in 2011, the company developed the [KYMERO](/robot/koh_young_kymero) stereotactic neurosurgical robot for the South Korean market and its global second-generation platform, [Geniant Cranial](/robot/koh_young_geniant_cranial), integrating in-house 3D optical tracking cameras, markers, and center-of-arc robotic trajectory guidance.",
+  "patents": {
+    "assignee_names": [
+      "Koh Young Technology"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Koh+Young+Technology%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Koh%20Young%20Technology%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

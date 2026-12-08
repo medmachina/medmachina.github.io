@@ -1,0 +1,83 @@
+{
+  "id": "koh_young_geniant_cranial",
+  "name": "Geniant Cranial",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "Geniant® Cranial",
+    "Geniant Cranial Navigated Neurosurgical Positioning Robot"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-08",
+  "urls": [
+    {
+      "caption": "Geniant by Koh Young — Official Website",
+      "url": "https://geniant.kohyoung.com/"
+    },
+    {
+      "caption": "Geniant Cranial Product Page",
+      "url": "https://geniant.kohyoung.com/geniant-cranial/"
+    },
+    {
+      "caption": "Koh Young Corporate Page — Geniant Cranial",
+      "url": "https://kohyoung.com/en/geniant-cranial/"
+    },
+    {
+      "caption": "Koh Young Wins Japan PMDA Approval for Geniant Cranial (2026)",
+      "url": "https://geniant.kohyoung.com/koh-young-wins-japan-pmda-approval-for-neurosurgery-robot-geniant-cranial/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://geniant.kohyoung.com/wp-content/uploads/2025/07/System-Image.png",
+      "site": "https://geniant.kohyoung.com/geniant-cranial/",
+      "caption": "Geniant Cranial table-docked stereotactic positioning robot (left) and mobile optical navigation workstation cart (right)"
+    },
+    {
+      "url": "https://geniant.kohyoung.com/wp-content/uploads/2025/07/reddot-4.jpg",
+      "site": "https://geniant.kohyoung.com/geniant-cranial-neurosurgical-robot/",
+      "caption": "Geniant Cranial robotic positioning unit docked behind the navigation workstation cart for transport"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Table-mounted",
+    "Mechanical RCM",
+    "Optical navigation",
+    "Biopsy",
+    "Semi-autonomous"
+  ],
+  "usages": [
+    "Neurological"
+  ],
+  "description": "Geniant Cranial is a 2-in-1 stereotactic neurosurgical positioning robot and standalone optical neuronavigation platform developed by [Koh Young Technology](/company/koh_young) as the global second-generation successor to [KYMERO](/robot/koh_young_kymero). The system pairs a mobile planning workstation carrying an overhead boom-mounted proprietary 3D infrared optical tracking camera and compact optical markers—tracking patient, robot, and instrument pose beneath surgical microscopes and supporting transsphenoidal probes—with an under-bed mobile robotic unit that clamps to the operating table rails and cranial skull fixation ring (supporting supine to 30° semi-sitting patient positioning). Using motorized translation stages and a center-of-arc stereotactic guide arm (mechanical remote center of motion) with preoperative CT/MRI trajectory planning and collision checking, the robot aligns instrument holders for deep brain stimulation (DBS), stereoelectroencephalography (sEEG), brain tumor biopsy, and laser ablation (bench-tested mean 3D positional error ≤ 1.5 mm and angular error ≤ 2.0°). Geniant Cranial received US FDA 510(k) clearance in January 2025 (K241333; updated in K253856 in September 2026) and Japan PMDA approval in January 2026.",
+  "regulatory": [
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253856",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "HAW",
+      "panel": "NE"
+    },
+    {
+      "url": "https://geniant.kohyoung.com/koh-young-wins-japan-pmda-approval-for-neurosurgery-robot-geniant-cranial/",
+      "body": "Japan PMDA",
+      "year": 2026,
+      "last_verified": "2026-12-08"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241333",
+      "body": "FDA 510k",
+      "year": 2025,
+      "product_code": "HAW",
+      "panel": "NE"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Cleared by the US FDA via 510(k) in January 2025 (K241333) and September 2026 (K253856), and approved by Japan's PMDA in January 2026.",
+    "source_url": "https://geniant.kohyoung.com/koh-young-wins-japan-pmda-approval-for-neurosurgery-robot-geniant-cranial/"
+  }
+}
