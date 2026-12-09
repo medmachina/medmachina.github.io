@@ -1,0 +1,39 @@
+{
+  "id": "capstan_medical",
+  "name": "Capstan Medical",
+  "country": "United States",
+  "location": {
+    "city": "Santa Cruz, CA",
+    "lat": 36.9741,
+    "lng": -122.0308
+  },
+  "founded_year": 2020,
+  "db_added": "2026-12-09",
+  "urls": [
+    {
+      "caption": "Capstan Medical Official Website",
+      "url": "https://capstanmedical.com/"
+    },
+    {
+      "caption": "Capstan Medical — First U.S. Robotic TMVR Procedure (Nov 2026)",
+      "url": "https://www.prnewswire.com/news-releases/capstan-medical-completes-first-us-procedure-with-investigational-robotic-mitral-valve-replacement-system-302939979.html"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/capstanmedical/",
+  "opencorporates_url": "",
+  "robots": [
+    "capstan_medical_compass"
+  ],
+  "subsidiaries": [
+    "Capstan Medical, Inc."
+  ],
+  "description": "Capstan Medical, Inc. is a structural heart medical device company founded in 2020 and headquartered in Santa Cruz, California. The company develops the investigational [Compass](/robot/capstan_medical_compass) robotic catheter delivery platform and proprietary transcatheter heart valve implants for mitral and tricuspid valve replacement.",
+  "patents": {
+    "assignee_names": [
+      "Capstan Medical",
+      "Capstan Medical, Inc."
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Capstan+Medical%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Capstan%20Medical%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

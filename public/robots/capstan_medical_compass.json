@@ -1,0 +1,87 @@
+{
+  "id": "capstan_medical_compass",
+  "name": "Compass",
+  "categories": [
+    "Endovascular & Catheter"
+  ],
+  "also_known_as": [
+    "Capstan Compass",
+    "Capstan Compass Robotic System"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-09",
+  "urls": [
+    {
+      "caption": "Capstan Medical Official Website",
+      "url": "https://capstanmedical.com/"
+    },
+    {
+      "caption": "Medical Design & Outsourcing — Capstan Medical Structural Heart Robot Photos (Sep 2025)",
+      "url": "https://www.medicaldesignandoutsourcing.com/capstan-medical-structural-heart-robot-photos/"
+    },
+    {
+      "caption": "PR Newswire — First U.S. Procedure with Investigational Capstan Compass (Nov 2026)",
+      "url": "https://www.prnewswire.com/news-releases/capstan-medical-completes-first-us-procedure-with-investigational-robotic-mitral-valve-replacement-system-302939979.html"
+    },
+    {
+      "caption": "The Christ Hospital — First U.S. Capstan Robotic TMVR Procedure (Nov 2026)",
+      "url": "https://www.thechristhospital.com/news-and-events/press-releases/first-capstan-procedure-in-united-states/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.medicaldesignandoutsourcing.com/wp-content/uploads/2025/09/Capstan-Medical-robot-September-2025.jpg",
+      "site": "https://www.medicaldesignandoutsourcing.com/capstan-medical-structural-heart-robot-photos/",
+      "caption": "Undraped Capstan Compass bedside robotic positioning arm and catheter drive unit during benchtop phantom testing"
+    },
+    {
+      "url": "https://www.medicaldesignandoutsourcing.com/wp-content/uploads/2025/09/Capstan-Medical-robot-clean-room.jpg",
+      "site": "https://www.medicaldesignandoutsourcing.com/capstan-medical-structural-heart-robot-photos/",
+      "caption": "Multi-axis robotic catheter drive sled and sterile rotary-disc actuation interface being loaded with the delivery catheter"
+    },
+    {
+      "url": "https://capstanmedical.com/wp-content/uploads/2026/11/Capstan-Medical-Completes-First-U-S-Procedure-With-Investigational-Robotic-Mitral-Valve-Replacement.jpg",
+      "site": "https://www.prnewswire.com/news-releases/capstan-medical-completes-first-us-procedure-with-investigational-robotic-mitral-valve-replacement-system-302939979.html",
+      "caption": "Investigational Capstan Compass robotic catheter delivery system draped at the bedside during a clinical trial TMVR procedure at The Christ Hospital"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Single patient cart",
+    "X-Ray",
+    "Ultrasound"
+  ],
+  "usages": [
+    "Cardiovascular",
+    "Endovascular"
+  ],
+  "description": "The Capstan Compass Robotic System is an investigational transcatheter structural heart delivery platform developed by [Capstan Medical](/company/capstan_medical) for mitral and tricuspid heart valve replacement. Operated via a bedside robotic catheter drive unit and handheld physician controller under fluoroscopic and echocardiographic guidance, it steers multi-axis flexible catheters to position and deploy proprietary heart valve implants.",
+  "regulatory": [
+    {
+      "body": "FDA IDE",
+      "year": 2026,
+      "url": "https://www.prnewswire.com/news-releases/capstan-medical-completes-first-us-procedure-with-investigational-robotic-mitral-valve-replacement-system-302939979.html",
+      "last_verified": "2026-12-09"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "CL",
+      "year": 2025,
+      "url": "https://www.massdevice.com/capstan-medical-completes-first-us-robotic-mitral-valve-procedure-in-clinical-study/",
+      "type": "clinical_trial"
+    },
+    {
+      "country_code": "US",
+      "year": 2026,
+      "url": "https://www.thechristhospital.com/news-and-events/press-releases/first-capstan-procedure-in-united-states/",
+      "type": "clinical_trial"
+    }
+  ],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Investigational device; completed first-in-human TMVR cases in Chile in March 2025 and initiated a US FDA-authorized Early Feasibility Study at The Christ Hospital in November 2026.",
+    "source_url": "https://www.prnewswire.com/news-releases/capstan-medical-completes-first-us-procedure-with-investigational-robotic-mitral-valve-replacement-system-302939979.html"
+  }
+}

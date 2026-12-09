@@ -1,0 +1,77 @@
+{
+  "id": "robogenix_valvtrix",
+  "name": "VALVTRIX",
+  "categories": [
+    "Endovascular & Catheter"
+  ],
+  "also_known_as": [
+    "ValvTrix",
+    "RoboGenix Platform",
+    "SurgiPulse TEER Robot"
+  ],
+  "introduction_year": 2023,
+  "db_added": "2026-12-09",
+  "urls": [
+    {
+      "caption": "RoboGenix Medical — VALVTRIX Official Website",
+      "url": "https://www.rgxmed.com/"
+    },
+    {
+      "caption": "Xiamen Cardiovascular Hospital — Transcontinental Robotic Mitral Intervention (2025)",
+      "url": "https://en.xmheart.com/news-125.html"
+    },
+    {
+      "caption": "CRF Connect (TCT 2026) — First-in-Human Transcontinental Robot-Assisted Mitral TEER",
+      "url": "https://www.crfconnect.com/episode/first-in-human-transcontinental-robot-assisted-mitral-teer-feasibility-safety-and-early-clinical-outcomes-with-the-robogenix-platform-7348"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://en.xmheart.com/uploadfile/1/ueditor/image/20251103/1762160993519611.png",
+      "site": "https://en.xmheart.com/news-125.html",
+      "caption": "Physicians operating the VALVTRIX / RoboGenix desktop doctor console during a transcontinental mitral TEER procedure between Bordeaux, France, and Xiamen, China"
+    },
+    {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3ae4/11618145/cae4663c6518/10554_2024_3227_Figa_HTML.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11618145/",
+      "caption": "System overview from the first-in-human clinical report showing the table-mounted robotic execution device, positioning arm, doctor console, and host trolley"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Table-mounted",
+    "Open console",
+    "X-Ray",
+    "Ultrasound",
+    "Add-on system"
+  ],
+  "usages": [
+    "Cardiovascular",
+    "Endovascular"
+  ],
+  "description": "VALVTRIX is a teleoperated robotic catheter platform developed by [RoboGenix Medical](/company/robogenix_medical) (originating from SurgiPulse Robotics) for transcatheter mitral edge-to-edge valve repair (M-TEER). It combines a table-mounted 13-DOF robotic execution platform that actuates third-party commercial delivery catheters (such as MitraClip G4 and PASCAL Precision), a mobile host trolley, and a radiation-shielded desktop joystick console supporting on-site and remote telerobotic operation.",
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s10554-024-03227-3",
+      "type": "clinical_trial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "First-in-human robotic-assisted transcatheter mitral edge-to-edge repair for treatment of severe mitral regurgitation",
+      "url": "https://doi.org/10.1007/s10554-024-03227-3",
+      "year": 2024,
+      "journal": "The International Journal of Cardiovascular Imaging",
+      "doi": "10.1007/s10554-024-03227-3",
+      "pmid": "39235725"
+    }
+  ],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2025,
+    "note": "Investigational device; granted NMPA Innovation Green Channel designation in September 2025 with multi-center clinical trials underway in China and FDA Pre-Submission in progress.",
+    "source_url": "https://www.rgxmed.com/"
+  }
+}
