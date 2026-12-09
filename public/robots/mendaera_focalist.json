@@ -1,0 +1,85 @@
+{
+  "id": "mendaera_focalist",
+  "name": "Focalist",
+  "categories": [
+    "Percutaneous, Diagnostic & Radiosurgery"
+  ],
+  "also_known_as": [
+    "Focalist System",
+    "Mendaera Guidance System"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-09",
+  "description": "Focalist is a handheld robotic instrument guidance system developed by [Mendaera](/company/mendaera) for ultrasound-guided percutaneous procedures in adults and children. The electromechanical arm attaches to a compatible ultrasound probe and aligns an instrument guide to a target selected on a cart-mounted touchscreen, which overlays the estimated needle tip on live 2D ultrasound while the clinician advances the needle manually. Reported uses include renal access for percutaneous nephrolithotomy, vascular access, and regional nerve blocks.",
+  "urls": [
+    {
+      "caption": "Mendaera Focalist Product Page",
+      "url": "https://www.mendaera.com/technology"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://cdn.prod.website-files.com/682e3019357b268eba902b84/6a29bbe3b9757793eb2a3aca_20250805_Mendaera_Robot_Hand_OnSurface_InPlane_Long_NeedleDown_NoGlove_0674_Spark.avif",
+      "site": "https://www.mendaera.com/",
+      "caption": "Focalist handheld robot, ultrasound probe, and needle guide"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/682e3019357b268eba902b84/6a29ae3f4e86514840106176_Mendaera_Hand_TouchScreen_01_Spark.avif",
+      "site": "https://www.mendaera.com/",
+      "caption": "Focalist touchscreen showing target selection and the planned needle trajectory"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Handheld",
+    "Ultrasound"
+  ],
+  "usages": [
+    "Urological"
+  ],
+  "regulatory": [
+    {
+      "body": "FDA 510k",
+      "year": 2025,
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250524",
+      "last_verified": "2026-12-09",
+      "product_code": "ITX",
+      "panel": "RA"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2025,
+      "url": "https://www.mendaera.com/press-releases/mendaera-announces-worlds-first-procedures-with-focalist-tm-handheld-robotic-system"
+    },
+    {
+      "country_code": "IN",
+      "year": 2025,
+      "url": "https://link.springer.com/article/10.1007/s00345-026-06618-4",
+      "type": "clinical_trial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Robot-assisted ultrasound-guided PCNL: initial experience in 10 consecutive cases",
+      "url": "https://mayoclinic.elsevierpure.com/en/publications/robot-assisted-ultrasound-guided-pcnl-initial-experience-in-10-co/",
+      "year": 2026,
+      "journal": "BJU International",
+      "doi": "10.1111/bju.70162"
+    },
+    {
+      "title": "Robotic guidance for ultrasound-guided percutaneous procedures: a prospective multispecialty feasibility study",
+      "url": "https://link.springer.com/article/10.1007/s00345-026-06618-4",
+      "year": 2026,
+      "journal": "World Journal of Urology",
+      "doi": "10.1007/s00345-026-06618-4"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "The FDA cleared the system on July 2, 2025. Mendaera announced the limited U.S. launch in urology in September 2025.",
+    "source_url": "https://www.mendaera.com/press-releases/mendaera-announces-worlds-first-procedures-with-focalist-tm-handheld-robotic-system"
+  }
+}

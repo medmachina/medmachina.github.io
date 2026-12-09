@@ -1,0 +1,28 @@
+{
+  "id": "mendaera",
+  "name": "Mendaera",
+  "country": "United States",
+  "location": {
+    "city": "San Mateo, CA",
+    "lat": 37.56299,
+    "lng": -122.32553
+  },
+  "founded_year": 2020,
+  "db_added": "2026-12-09",
+  "description": "Mendaera is a medical robotics company founded in 2020 and headquartered in San Mateo, California. Its [Focalist](/robot/mendaera_focalist) handheld system guides percutaneous instrument placement using live ultrasound imaging.",
+  "urls": [
+    {
+      "caption": "Mendaera Official Website",
+      "url": "https://www.mendaera.com/"
+    },
+    {
+      "caption": "Mendaera About Us",
+      "url": "https://www.mendaera.com/about"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/mendaera-inc/",
+  "opencorporates_url": "",
+  "robots": [
+    "mendaera_focalist"
+  ]
+}
