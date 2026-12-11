@@ -24,6 +24,7 @@ Follow these steps to add a new surgical robot and maintain database integrity:
 - Check if manufacturer exists in `public/companies/<company_id>.json`.
 - If existing: append the new robot's `id` to its `robots` array.
 - If new: create `public/companies/<company_id>.json` with `id`, `name`, standardized full `country` name, `location` (`{ "city": "...", "lat": ..., "lng": ... }`), `founded_year` (integer), `"db_added": "YYYY-MM-DD"` (today's date), official `urls`, `description`, and initialize `robots: ["<robot_id>"]`.
+- Source the company location from its official contact page or a registry record. Omit GeoNames links and standalone coordinate references from `urls`.
 - **Keep Prose and `public/relationships/` Synchronized:** If the robot or company uses OEM components from another company in the database (e.g. Force Dimension master controllers, KUKA/Stäubli/Kinova robot arms, KARL STORZ/Schölly optics) or involves an acquisition, merger, spin-off, or distribution partnership, you must **both**:
   1. Cross-link the partner/OEM company in the `description` text (`[Company Name](/company/company_id)`), and
   2. Create or update the corresponding `public/relationships/<source>_<target>.json` file (including a non-empty `"sources": ["https://..."]` array of full source URLs) so the Company Time Graph stays in sync with the prose.

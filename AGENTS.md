@@ -10,6 +10,7 @@
   - Keep at least one full, direct source URL (`https://...`) for all factual information entered into this database—never store bare domain names or unverified claims without a source link:
     - **Relationships (`public/relationships/<source>_<target>.json`):** Must include a non-empty `"sources": ["https://...", ...]` array of full URLs (press releases, regulatory filings, product/partner pages) verifying the M&A, OEM, or collaboration relationship.
     - **Company & Robot Pages (`public/companies/*.json`, `public/robots/*.json`):** Must include full URLs in `"urls": [{ "caption": "...", "url": "https://..." }]`.
+    - **Company locations:** Use the company's official contact page or a registry record to substantiate its location. Omit GeoNames links and standalone coordinate references from `urls`.
     - **Corporate Status Events (`status`):** Any non-active status (`acquired`, `merged`, `liquidated`, `restructuring`, `defunct`) must include `"source_url": "https://..."`.
     - **Regulatory Clearances (`regulatory`), Installations (`installations`), & Deployed Units (`units_deployed`):** Must include full `"url"` / `"source_url"` links to the regulatory database record, SEC filing, hospital announcement, clinical paper, or press release.
 - **Internal Cross-Links (Wikipedia-Style First Mention):**
