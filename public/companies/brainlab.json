@@ -1,0 +1,36 @@
+{
+  "id": "brainlab",
+  "name": "Brainlab",
+  "country": "Germany",
+  "location": {
+    "city": "Munich",
+    "lat": 48.13743,
+    "lng": 11.57549
+  },
+  "founded_year": 1989,
+  "db_added": "2026-12-11",
+  "description": "Brainlab develops image-guided surgery and treatment planning systems. It markets the [Cirq](/robot/brainlab_cirq) surgical alignment platform and acquired its original developer, [Medineering](/company/medineering), in 2019.",
+  "urls": [
+    {
+      "caption": "Brainlab",
+      "url": "https://www.brainlab.com/"
+    },
+    {
+      "caption": "Brainlab company background",
+      "url": "https://www.brainlab.com/career/"
+    },
+    {
+      "caption": "Brainlab acquisition of Medineering",
+      "url": "https://www.brainlab.com/press-releases-landingpage/brainlab-acquires-robotics-platform-company-medineering/"
+    },
+    {
+      "caption": "Munich city coordinates",
+      "url": "https://www.geonames.org/2867714/munich.html"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/brainlab/",
+  "opencorporates_url": "",
+  "robots": [
+    "brainlab_cirq"
+  ]
+}

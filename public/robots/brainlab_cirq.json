@@ -1,0 +1,132 @@
+{
+  "id": "brainlab_cirq",
+  "name": "Cirq",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "db_added": "2026-12-11",
+  "introduction_year": 2018,
+  "also_known_as": [
+    "Cirq Robotic Alignment System",
+    "Cirq Arm System 2.0"
+  ],
+  "description": "Cirq is a modular surgical alignment platform marketed by [Brainlab](/company/brainlab) and originally developed by [Medineering](/company/medineering). The operator positions a table-mounted arm with seven degrees of freedom by hand, and a powered module then uses infrared optical tracking to align an instrument guide to a planned trajectory. The platform supports spinal pedicle screw placement, stereotactic cranial biopsy, and stereoelectroencephalography (sEEG) electrode placement.",
+  "urls": [
+    {
+      "caption": "Brainlab Cirq Robotics",
+      "url": "https://www.brainlab.com/surgery-products/overview-platform-products/robotics/"
+    },
+    {
+      "caption": "Cirq spinal alignment mechanism, FDA 510(k) summary",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202320.pdf"
+    },
+    {
+      "caption": "Brainlab acquisition of Medineering",
+      "url": "https://www.brainlab.com/press-releases-landingpage/brainlab-acquires-robotics-platform-company-medineering/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.brainlab.com/cdn-cgi/image/w=7678,f=jpeg/https:/assetmanagement.brainlab.com/Images/Cirq%20Hero%200315%20Color%20purple%201920X1080_02.jpg",
+      "site": "https://www.brainlab.com/surgery-products/overview-spinal-trauma-products/cirq-robotics-spinal/",
+      "caption": "Cirq 2.0 with the spinal robotic alignment module"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=Ai6-Zl9v91A",
+      "title": "Cirq — Clinical Workflow for Spine Surgery"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Table-mounted",
+    "Optical navigation",
+    "Collaborative control",
+    "Biopsy"
+  ],
+  "usages": [
+    "Spine",
+    "Neurological"
+  ],
+  "regulatory": [
+    {
+      "body": "CE",
+      "year": 2020,
+      "url": "https://www.brainlab.com/press-releases-landingpage/brainlab-loop-x-mobile-imaging-robot-and-cirq-robotic-alignment-module-for-spine-receive-fda-clearance/"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K202320",
+      "body": "FDA 510k",
+      "year": 2020,
+      "product_code": "OLO",
+      "panel": "OR"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K210989",
+      "body": "FDA 510k",
+      "year": 2021,
+      "product_code": "HAW",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K221618",
+      "body": "FDA 510k",
+      "year": 2022,
+      "product_code": "OLO",
+      "panel": "OR"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K222966",
+      "body": "FDA 510k",
+      "year": 2022,
+      "product_code": "OLO",
+      "panel": "OR"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223864",
+      "body": "FDA 510k",
+      "year": 2023,
+      "product_code": "HAW",
+      "panel": "NE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243698",
+      "body": "FDA 510k",
+      "year": 2025,
+      "product_code": "HAW",
+      "panel": "NE"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "DE",
+      "year": 2018,
+      "url": "https://portal.fis.tum.de/en/publications/first-experience-with-the-jump-starting-robotic-assistance-device/"
+    },
+    {
+      "country_code": "FR",
+      "year": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32710770/"
+    },
+    {
+      "country_code": "US",
+      "year": 2020,
+      "url": "https://wtop.com/health-fitness/2020/11/d-c-surgeons-are-first-in-the-western-hemisphere-to-use-new-robotic-arm-technology/"
+    }
+  ],
+  "publications": [
+    {
+      "title": "First experience with the jump-starting robotic assistance device Cirq",
+      "url": "https://doi.org/10.3171/2018.7.FOCUSVID.18108",
+      "year": 2018,
+      "journal": "Neurosurgical Focus",
+      "doi": "10.3171/2018.7.FOCUSVID.18108",
+      "pmid": "29963918"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "source_url": "https://www.brainlab.com/surgery-products/overview-platform-products/robotics/"
+  }
+}

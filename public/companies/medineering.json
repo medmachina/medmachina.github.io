@@ -1,0 +1,32 @@
+{
+  "id": "medineering",
+  "name": "Medineering",
+  "country": "Germany",
+  "location": {
+    "city": "Munich",
+    "lat": 48.13743,
+    "lng": 11.57549
+  },
+  "founded_year": 2014,
+  "db_added": "2026-12-11",
+  "description": "Medineering developed a table-mounted positioning arm with interchangeable instrument holders and robotic alignment modules. [Brainlab](/company/brainlab) markets the platform as [Cirq](/robot/brainlab_cirq) and acquired Medineering in 2019.",
+  "urls": [
+    {
+      "caption": "Brainlab acquisition of Medineering",
+      "url": "https://www.brainlab.com/press-releases-landingpage/brainlab-acquires-robotics-platform-company-medineering/"
+    },
+    {
+      "caption": "Munich city coordinates",
+      "url": "https://www.geonames.org/2867714/munich.html"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/brainlabrobotics/",
+  "opencorporates_url": "",
+  "robots": [],
+  "status": {
+    "state": "acquired",
+    "year": 2019,
+    "successor": "Brainlab",
+    "source_url": "https://www.brainlab.com/press-releases-landingpage/brainlab-acquires-robotics-platform-company-medineering/"
+  }
+}

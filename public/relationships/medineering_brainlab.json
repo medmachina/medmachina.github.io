@@ -1,0 +1,12 @@
+{
+  "id": "medineering_brainlab",
+  "source": "medineering",
+  "target": "brainlab",
+  "type": "acquired",
+  "subtype": "Acquisition",
+  "year": 2019,
+  "note": "Brainlab acquired Medineering, the developer of the positioning arm Brainlab markets as Cirq.",
+  "sources": [
+    "https://www.brainlab.com/press-releases-landingpage/brainlab-acquires-robotics-platform-company-medineering/"
+  ]
+}
