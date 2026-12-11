@@ -1,0 +1,60 @@
+{
+  "id": "masmec_pyxis",
+  "name": "Pyxis",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "db_added": "2026-12-11",
+  "introduction_year": 2024,
+  "also_known_as": [
+    "Pyxis Robotic Surgical Platform"
+  ],
+  "description": "Pyxis is a [Masmec Biomed](/company/masmec_biomed) platform for spinal stabilization that combines image-based planning, optical instrument tracking, and a cart-mounted collaborative arm. The seven-axis arm automatically aligns an instrument guide to the surgeon's planned trajectory and holds that alignment during implant placement.",
+  "urls": [
+    {
+      "caption": "Masmec Biomed Pyxis",
+      "url": "https://masmecbiomed.com/en/pyxis/"
+    },
+    {
+      "caption": "Masmec Biomed Pyxis product brochure",
+      "url": "https://masmecbiomed.com/wp-content/uploads/2026/09/brochure_Pyxis_2026_EN.pdf"
+    },
+    {
+      "caption": "Pyxis presentation at AIIC 2024",
+      "url": "https://premio.aiic.it/wp-content/uploads/2024/05/calendario-premio-17-5.pdf"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://masmecbiomed.com/wp-content/uploads/2026/09/Pyxis-header.jpg",
+      "site": "https://masmecbiomed.com/en/pyxis/",
+      "caption": "Masmec Biomed Pyxis"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=P2mRce8pzTA",
+      "title": "Masmec Biomed Pyxis overview"
+    }
+  ],
+  "tags": [
+    "Collaborative control",
+    "Optical navigation",
+    "Semi-autonomous"
+  ],
+  "usages": [
+    "Spine"
+  ],
+  "regulatory": [
+    {
+      "body": "EU MDR Class I registration",
+      "year": 2026,
+      "url": "https://devicerts.com/devices/pyxis"
+    }
+  ],
+  "lifecycle": {
+    "status": "premarket",
+    "note": "Pyxis has been demonstrated at spine conferences. An EUDAMED mirror reports EU Class I registration in November 2026. Commercial availability and patient use remain unverified as of December 2026.",
+    "source_url": "https://www.demetraholding.com/news/demetra-masmec-biomed-eurospine-2026/"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "masmec_biomed",
+  "name": "Masmec Biomed",
+  "country": "Italy",
+  "location": {
+    "city": "Modugno",
+    "lat": 41.08433,
+    "lng": 16.78342
+  },
+  "founded_year": 2007,
+  "db_added": "2026-12-11",
+  "description": "Masmec Biomed is the medical technology division of Masmec S.p.A., established in 2007 to develop image-guided intervention systems and laboratory automation. It developed the [Pyxis](/robot/masmec_pyxis) spinal alignment platform, which [Demetra Holding](/company/demetra_holding) introduced to its distributor network under a 2026 commercial collaboration.",
+  "urls": [
+    {
+      "caption": "Masmec Biomed",
+      "url": "https://masmecbiomed.com/en/"
+    },
+    {
+      "caption": "Masmec Biomed partnership with Demetra",
+      "url": "https://masmecbiomed.com/en/new-partnership-with-demetra/"
+    },
+    {
+      "caption": "Demetra distributor outreach for the Masmec collaboration",
+      "url": "https://www.demetraholding.com/news/demetra-masmec-biomed-eurospine-2026/"
+    },
+    {
+      "caption": "Modugno coordinates",
+      "url": "https://www.geonames.org/3173326/modugno.html"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/masmec-biomed---masmec-spa-division/",
+  "opencorporates_url": "",
+  "robots": [
+    "masmec_pyxis"
+  ]
+}

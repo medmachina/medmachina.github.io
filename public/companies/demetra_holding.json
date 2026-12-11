@@ -1,0 +1,34 @@
+{
+  "id": "demetra_holding",
+  "name": "Demetra Holding",
+  "country": "Italy",
+  "location": {
+    "city": "Milan",
+    "lat": 45.46427,
+    "lng": 9.18951
+  },
+  "founded_year": 2016,
+  "db_added": "2026-12-11",
+  "description": "Demetra Holding is a Milan-based medical device group whose portfolio includes orthopedic biomaterials and spinal implants. Through its 2026 collaboration with [Masmec Biomed](/company/masmec_biomed), Demetra introduced Masmec's [Pyxis](/robot/masmec_pyxis) and Orion systems to its international distributor network and showcased them alongside its spinal implants.",
+  "urls": [
+    {
+      "caption": "Demetra Holding",
+      "url": "https://www.demetraholding.com/"
+    },
+    {
+      "caption": "Demetra founding history",
+      "url": "https://www.demetraholding.com/news/demetra-celebrates-its-10th-anniversary/"
+    },
+    {
+      "caption": "Demetra and Masmec Biomed at EUROSPINE 2026",
+      "url": "https://www.demetraholding.com/news/demetra-masmec-biomed-eurospine-2026/"
+    },
+    {
+      "caption": "Milan coordinates",
+      "url": "https://www.geonames.org/3173435/milan.html"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/demetra-holding/",
+  "opencorporates_url": "",
+  "robots": []
+}

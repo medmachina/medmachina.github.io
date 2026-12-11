@@ -1,0 +1,13 @@
+{
+  "id": "masmec_biomed_demetra_holding",
+  "source": "masmec_biomed",
+  "target": "demetra_holding",
+  "type": "collaboration",
+  "subtype": "Commercial collaboration",
+  "year": 2026,
+  "note": "Masmec Biomed develops Pyxis and Orion. Under the collaboration announced in July 2026, Demetra introduced both platforms to its international distributor network and presented them alongside its MaxxSpine implants at EUROSPINE 2026.",
+  "sources": [
+    "https://masmecbiomed.com/en/new-partnership-with-demetra/",
+    "https://www.demetraholding.com/news/demetra-masmec-biomed-eurospine-2026/"
+  ]
+}
