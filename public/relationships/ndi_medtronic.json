@@ -1,0 +1,13 @@
+{
+  "id": "ndi_medtronic",
+  "source": "ndi",
+  "target": "medtronic",
+  "type": "oem",
+  "subtype": "Optical tracking",
+  "year": 2026,
+  "note": "Medtronic integrates NDI's Polaris Vega VT optical tracker into the Stealth AXiS Surgical System.",
+  "sources": [
+    "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253381.pdf",
+    "https://www.ndigital.com/polaris/"
+  ]
+}

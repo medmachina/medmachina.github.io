@@ -1,0 +1,14 @@
+{
+  "id": "kuka_medtronic",
+  "source": "kuka",
+  "target": "medtronic",
+  "type": "oem",
+  "subtype": "LBR Med 7-Axis Arm OEM",
+  "year": 2026,
+  "note": "Medtronic integrates a KUKA LBR Med arm into the optional Autopilot robotic module of the Stealth AXiS Surgical System.",
+  "sources": [
+    "https://www.kukacenter.com/cms/news362.html",
+    "https://www.linkedin.com/posts/activity-7456722243969142785-zK2Z",
+    "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253381.pdf"
+  ]
+}

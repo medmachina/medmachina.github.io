@@ -12,8 +12,8 @@ Follow these steps to add a new surgical robot and maintain database integrity:
 - Set a clear `name`, unique snake_case `id`, and `"db_added": "YYYY-MM-DD"` (today's date).
 - Use `search_web` to locate official product pages, manufacturer announcements, and high-resolution product photos.
 - Assign appropriate `categories` (matching `public/robots.schema.json`), `usages`, and mechanical/clinical `tags`.
-- Draft a **short, concise** (2–3 sentences), neutral, factual `description` adhering to the guidelines in `AGENTS.md`:
-  - Focus on core system architecture, kinematics/mechanism type, tracking/registration modality, and primary clinical indications.
+- Draft a concise, neutral, factual `description` of **up to three sentences**, following `AGENTS.md`:
+  - Focus on the core mechanism, how the system is controlled or guided, and its primary clinical indications. Include technical details only when they help explain how it works.
   - **No superlatives or PR copy** (e.g., avoid *"first"*, *"pioneering"*, *"next-generation"*, *"leading"*).
   - **Do not report precision, accuracy, or repeatability claims** (e.g., omit bench-tested or clinical positional/angular error figures and pose repeatability numbers), and avoid verbose spec dumps, vendor compatibility lists, or regulatory timelines already captured in structured fields.
 - Cross-link related platforms or manufacturers using snake_case router URLs (`[Company Name](/company/company_id)`).

@@ -3,7 +3,7 @@
 ## 1. Tone & Style
 - **Neutral, technical, and factual:** Describe robotic systems, kinematics, clinical indications, and corporate history objectively.
 - **No PR copy or superlatives:** Do not use promotional language, marketing fluff, or superlatives (e.g., ban words like *"pioneering"*, *"revolutionary"*, *"next-generation"*, *"game-changing"*, *"creating the future"*, or first-person pronouns like *"our/we"*).
-- **Short, concise descriptions (2–3 sentences):** Highlight concrete mechanism types (Cartesian, parallel linkage, concentric tubes), degrees of freedom, endoscopes/optics, console layout, control schemes, and primary clinical indications. **Do not report precision, accuracy, or repeatability claims** (omit positional/angular error tolerances and pose repeatability figures), and avoid verbose spec dumps or exhaustive compatibility lists.
+- **Concise system descriptions (up to three sentences):** Focus on the system's core mechanism, how it is controlled or guided, and its primary clinical indications. Include details such as degrees of freedom, optics, or console layout only when they help explain how the system works. **Do not report precision, accuracy, or repeatability claims** (omit positional/angular error tolerances and pose repeatability figures), and avoid verbose spec dumps or exhaustive compatibility lists.
 
 ## 2. URL, Link & Source Provenance Conventions
 - **Full Source URLs Required for All Information:**

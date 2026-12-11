@@ -1,0 +1,107 @@
+{
+  "id": "medtronic_stealth_axis",
+  "name": "Stealth AXiS",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "db_added": "2026-12-11",
+  "introduction_year": 2026,
+  "also_known_as": [
+    "Stealth AXiS Surgical System"
+  ],
+  "description": "[Medtronic](/company/medtronic)'s Stealth AXiS builds on the [Mazor X Stealth Edition](/robot/medtronic_mazor) and combines surgical planning with [NDI](/company/ndi) [Polaris Vega VT](/oem/ndi_polaris) optical tracking and electromagnetic navigation. Its optional Autopilot module uses a floor-mounted, seven-axis [KUKA](/company/kuka) [LBR Med](/oem/kuka_lbr_med) arm to position an instrument guide for spinal procedures such as pedicle screw and interbody implant placement. The platform also has navigation applications for cranial and ear, nose, and throat procedures.",
+  "urls": [
+    {
+      "caption": "Medtronic Stealth AXiS Surgical System",
+      "url": "https://www.medtronic.com/en-us/healthcare-professionals/specialties/spinal-cranial-orthopedic/therapies-procedures/technology-ai-driven-surgery/discover-the-stealth-axis-surgical-system.html"
+    },
+    {
+      "caption": "FDA 510(k) summary for the system and spine application",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253381.pdf"
+    },
+    {
+      "caption": "KUKA Center on the LBR Med arm in Stealth AXiS",
+      "url": "https://www.kukacenter.com/cms/news362.html"
+    },
+    {
+      "caption": "KUKA announcement on the Stealth AXiS partnership",
+      "url": "https://www.linkedin.com/posts/activity-7456722243969142785-zK2Z"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://mma.prnewswire.com/media/2903488/Medtronic_Stealth_AXiS_surgical_system.jpg?p=original",
+      "site": "https://news.medtronic.com/2026-02-13-Medtronic-receives-FDA-clearance-for-Stealth-AXiS-TM-surgical-system%2C-first-integrated-planning%2C-navigation-and-robotics-platform-for-spine-surgery",
+      "caption": "Medtronic Stealth AXiS Surgical System"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Optical navigation",
+    "Electromagnetic navigation"
+  ],
+  "usages": [
+    "Spine",
+    "Neurological"
+  ],
+  "regulatory": [
+    {
+      "body": "CE",
+      "year": 2026,
+      "url": "https://news.medtronic.com/2026-04-28-Medtronic-announces-CE-Mark-for-Stealth-AXiS-TM-surgical-system"
+    },
+    {
+      "body": "CE",
+      "year": 2026,
+      "url": "https://news.medtronic.com/Medtronic-Announces-First-ENT-Clinical-Cases-using-Stealth-AXiS-TM-ENT-Navigation-System-in-Europe"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253381",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "OLO",
+      "panel": "OR"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253395",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "PGW",
+      "panel": "EN"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253379",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "HAW",
+      "panel": "NE"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2026,
+      "url": "https://nortonhealthcare.com/news/norton-leatherman-spine-surgeon-makes-history-with-first-use-of-new-spine-surgery-robot/"
+    },
+    {
+      "country_code": "DE",
+      "year": 2026,
+      "url": "https://news.medtronic.com/Medtronic-announces-first-procedures-in-Europe-with-Stealth-AXiS-TM-Surgical-System"
+    },
+    {
+      "country_code": "GB",
+      "year": 2026,
+      "url": "https://news.medtronic.com/Medtronic-announces-first-procedures-in-Europe-with-Stealth-AXiS-TM-Surgical-System"
+    },
+    {
+      "country_code": "IT",
+      "year": 2026,
+      "url": "https://news.medtronic.com/Medtronic-announces-first-procedures-in-Europe-with-Stealth-AXiS-TM-Surgical-System"
+    },
+    {
+      "country_code": "ES",
+      "year": 2026,
+      "url": "https://news.medtronic.com/Medtronic-announces-first-procedures-in-Europe-with-Stealth-AXiS-TM-Surgical-System"
+    }
+  ]
+}

@@ -11,19 +11,28 @@
     {
       "caption": "Medtronic",
       "url": "https://www.medtronic.com"
+    },
+    {
+      "caption": "Stealth AXiS Surgical System, FDA 510(k) summary",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253381.pdf"
+    },
+    {
+      "caption": "KUKA Center on the Stealth AXiS arm",
+      "url": "https://www.kukacenter.com/cms/news362.html"
     }
   ],
   "linkedin_url": "https://www.linkedin.com/company/medtronic/",
   "opencorporates_url": "https://opencorporates.com/companies/us_mn/dee866a5-b1d4-e011-a886-001ec94ffe7f",
   "robots": [
     "medtronic_hugo_ras",
-    "medtronic_mazor"
+    "medtronic_mazor",
+    "medtronic_stealth_axis"
   ],
   "subsidiaries": [
     "Mazor",
     "Covidien"
   ],
-  "description": "Medtronic is a medical technology company with operational headquarters in Minneapolis, Minnesota, USA and legal headquarters in Ireland. In surgical robotics, Medtronic develops the [Hugo RAS](/robot/medtronic_hugo_ras) multiport system and the [Mazor](/robot/medtronic_mazor) spine robotics line. In September 2026, Medtronic entered into a strategic partnership and investment with [Cornerstone Robotics](/company/cornerstone_robotics) to distribute the [Sentire](/robot/cornerstone_sentire) system in select markets outside the United States.",
+  "description": "Medtronic is a medical technology company with operational headquarters in Minneapolis, Minnesota, USA and legal headquarters in Ireland. Its surgical robotics portfolio includes the [Hugo RAS](/robot/medtronic_hugo_ras) multiport system, the [Mazor](/robot/medtronic_mazor) spine robotics line, and the [Stealth AXiS](/robot/medtronic_stealth_axis) platform, which combines [NDI](/company/ndi) [Polaris Vega](/oem/ndi_polaris) optical tracking with an optional Autopilot module built around a [KUKA](/company/kuka) [LBR Med](/oem/kuka_lbr_med) arm. In September 2026, Medtronic entered into a strategic partnership and investment with [Cornerstone Robotics](/company/cornerstone_robotics) to distribute the [Sentire](/robot/cornerstone_sentire) system in select markets outside the United States.",
   "employee_count": "1000+",
   "patents": {
     "assignee_names": [
