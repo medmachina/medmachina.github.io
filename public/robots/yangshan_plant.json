@@ -1,0 +1,76 @@
+{
+  "id": "yangshan_plant",
+  "name": "PlanT",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "db_added": "2026-12-15",
+  "introduction_year": 2026,
+  "urls": [
+    {
+      "caption": "Aidite News: Strategic Investment in Yangshan Medical & PlanT NMPA Approval",
+      "url": "https://www.aidite.com/news/detail/430/Aidite_Strategically_Invests_in_Yangshan_Medical%E2%80%99s_PreA_Round"
+    },
+    {
+      "caption": "China Securities Journal: PlanT NMPA Clearance",
+      "url": "https://www.cs.com.cn/ssgs/gsxw/202602/t20260227_6538753.html"
+    },
+    {
+      "caption": "OFweek: Yangshan Medical PlanT Approval Report",
+      "url": "https://www.ofweek.com/medical/2026-03/ART-12005-11158-30681872.html"
+    },
+    {
+      "caption": "JAKA Robotics × Yangshan Medical Clinical Collaboration",
+      "url": "https://www.jaka.com/en/newsDetail/628"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://images.ofweek.com/Upload/News/2026-03/02/zhongqiuying/1772419029322056439.jpg",
+      "site": "https://www.ofweek.com/medical/2026-03/ART-12005-11158-30681872.html",
+      "caption": "PlanT mobile cart with 6-axis JAKA S5 active arm and passive contact-navigation patient-tracking arm"
+    },
+    {
+      "url": "https://i.ytimg.com/vi/9KXRLvC6LUs/maxresdefault.jpg",
+      "site": "https://www.youtube.com/watch?v=9KXRLvC6LUs",
+      "caption": "PlanT JAKA S5 active arm and carbon-fiber mechanical tracking arm during dental implant demonstration"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=9KXRLvC6LUs",
+      "title": "How Robotics Is Advancing Dental Implant Surgery | JAKA × Yangshan Medical"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=fl7lw_-Bzdo",
+      "title": "[Aidite|warantec] PLANT Implant Surgical Robot"
+    }
+  ],
+  "tags": [
+    "Collaborative control",
+    "Commercial",
+    "Open surgery",
+    "Single patient cart",
+    "Mechanical tracking"
+  ],
+  "usages": [
+    "Dental implant"
+  ],
+  "description": "PlanT is a mobile single-cart dental implant surgical robot developed by [Yangshan Medical](/company/yangshan_medical) and marketed commercially with Aidite. The platform pairs a 6-axis [JAKA S5](/oem/jaka_s5) collaborative robotic arm from [JAKA Robotics](/company/jaka_robotics) with a passive mechanical contact-navigation arm that couples directly to the patient's jaw to track movement without line-of-sight optical cameras. Cleared by China's NMPA in February 2026, it integrates preoperative CBCT planning with real-time dynamic compensation for osteotomy preparation and dental implant placement.",
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2026,
+      "url": "https://www.cs.com.cn/ssgs/gsxw/202602/t20260227_6538753.html",
+      "last_verified": "2026-12-15"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2026,
+      "url": "https://www.cs.com.cn/ssgs/gsxw/202602/t20260227_6538753.html",
+      "type": "commercial"
+    }
+  ]
+}

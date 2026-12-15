@@ -1,0 +1,45 @@
+{
+  "id": "jaka_robotics",
+  "name": "JAKA Robotics",
+  "country": "China",
+  "location": {
+    "city": "Shanghai",
+    "lat": 31.0258,
+    "lng": 121.4342
+  },
+  "founded_year": 2014,
+  "company_type": "oem",
+  "urls": [
+    {
+      "caption": "JAKA Robotics Official Website",
+      "url": "https://www.jaka.com/"
+    },
+    {
+      "caption": "JAKA S5 Product Page",
+      "url": "https://www.jaka.com/en/productDetails/JAKA_S5"
+    },
+    {
+      "caption": "Shanghai Observer: JAKA S-Series IEC 60601-1 Certification & Yangshan Medical Collaboration",
+      "url": "https://www.shobserver.cn/sgh/detail?id=1724312"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/jaka-robotics/",
+  "opencorporates_url": "",
+  "robots": [],
+  "oem_subsystems": [
+    "jaka_s5"
+  ],
+  "subsidiaries": [
+    "JAKA Robotics Co., Ltd."
+  ],
+  "description": "JAKA Robotics Co., Ltd. is a Chinese collaborative robotics manufacturer founded in 2014 in Minhang District, Shanghai. Its 6-axis S-series manipulators, including the [JAKA S5](/oem/jaka_s5), integrate a multi-axis end-effector force/torque sensor and received IEC 60601-1 medical electrical safety CB certification in March 2026. JAKA supplies the S5 robotic arm to [Yangshan Medical](/company/yangshan_medical) for the [PlanT](/robot/yangshan_plant) dental implant surgical robot.",
+  "patents": {
+    "assignee_names": [
+      "JAKA Robotics Co., Ltd.",
+      "节卡机器人股份有限公司"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22JAKA+Robotics%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22JAKA%20Robotics%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}

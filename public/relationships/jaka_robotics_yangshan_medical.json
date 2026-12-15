@@ -1,0 +1,14 @@
+{
+  "id": "jaka_robotics_yangshan_medical",
+  "source": "jaka_robotics",
+  "target": "yangshan_medical",
+  "type": "oem",
+  "subtype": "JAKA S5 6-Axis Collaborative Robotic Arm OEM (PlanT)",
+  "year": 2026,
+  "note": "Yangshan Medical integrates JAKA Robotics's 6-axis JAKA S5 collaborative robotic arm as the active manipulator in its PlanT dental implant surgical robot.",
+  "sources": [
+    "https://www.youtube.com/watch?v=9KXRLvC6LUs",
+    "https://www.jaka.com/en/newsDetail/628",
+    "https://www.shobserver.cn/sgh/detail?id=1724312"
+  ]
+}

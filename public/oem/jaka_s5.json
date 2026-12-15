@@ -1,0 +1,47 @@
+{
+  "id": "jaka_s5",
+  "name": "JAKA S5",
+  "company_id": "jaka_robotics",
+  "subsystem_type": "Robotic Arm",
+  "also_known_as": [
+    "JAKA S-Series S5"
+  ],
+  "introduction_year": 2024,
+  "db_added": "2026-12-15",
+  "description": "6-axis serial collaborative robotic arm manufactured by [JAKA Robotics](/company/jaka_robotics) (5 kg payload, 954 mm reach) with an integrated end-effector force/torque sensor and IEC 60601-1 medical electrical safety CB certification obtained in March 2026. It is integrated by [Yangshan Medical](/company/yangshan_medical) as the active manipulator arm in the [PlanT](/robot/yangshan_plant) dental implant surgical robot.",
+  "urls": [
+    {
+      "caption": "JAKA S5 Product Specifications",
+      "url": "https://www.jaka.com/en/productDetails/JAKA_S5"
+    },
+    {
+      "caption": "JAKA Robotics × Yangshan Medical Case Overview",
+      "url": "https://www.jaka.com/en/newsDetail/628"
+    },
+    {
+      "caption": "Shanghai Observer: JAKA S-Series IEC 60601-1 Certification",
+      "url": "https://www.shobserver.cn/sgh/detail?id=1724312"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.jaka.com/profile/upload/2024/05/10/S5-540x604_20240510134625A082.png",
+      "site": "https://www.jaka.com/en/productDetails/JAKA_S5",
+      "caption": "JAKA S5 6-axis collaborative robotic arm"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=9KXRLvC6LUs",
+      "title": "How Robotics Is Advancing Dental Implant Surgery | JAKA × Yangshan Medical"
+    }
+  ],
+  "tags": [
+    "Robotic arm",
+    "Commercial",
+    "Collaborative control"
+  ],
+  "used_in": [
+    "yangshan_plant"
+  ]
+}

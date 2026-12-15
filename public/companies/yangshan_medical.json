@@ -1,0 +1,44 @@
+{
+  "id": "yangshan_medical",
+  "name": "Yangshan Medical",
+  "country": "China",
+  "location": {
+    "city": "Shanghai",
+    "lat": 31.1128,
+    "lng": 121.3817
+  },
+  "founded_year": 2023,
+  "company_type": "Private",
+  "urls": [
+    {
+      "caption": "Aidite Strategic Investment in Yangshan Medical (Pre-A+)",
+      "url": "https://www.aidite.com/news/detail/430/Aidite_Strategically_Invests_in_Yangshan_Medical%E2%80%99s_PreA_Round"
+    },
+    {
+      "caption": "China Securities Journal Report on Aidite Investment & PlanT NMPA Approval",
+      "url": "https://www.cs.com.cn/ssgs/gsxw/202602/t20260227_6538753.html"
+    },
+    {
+      "caption": "OFweek Profile on Yangshan Medical & PlanT",
+      "url": "https://www.ofweek.com/medical/2026-03/ART-12005-11158-30681872.html"
+    }
+  ],
+  "linkedin_url": "",
+  "opencorporates_url": "",
+  "robots": [
+    "yangshan_plant"
+  ],
+  "subsidiaries": [
+    "Shanghai Yangshan Medical Technology Co., Ltd."
+  ],
+  "description": "Shanghai Yangshan Medical Technology Co., Ltd. (Yangshan Medical) is a Chinese medical device company founded in March 2023 in Minhang District, Shanghai, focused on oral and maxillofacial surgical robotics and dental implant devices. Its clinical platform, [PlanT](/robot/yangshan_plant), is a contact-navigation dental implant robot cleared by China's NMPA in February 2026 that integrates a [JAKA S5](/oem/jaka_s5) collaborative robotic arm from [JAKA Robotics](/company/jaka_robotics). In February 2026, dental materials and CAD/CAM manufacturer Aidite strategically invested in Yangshan Medical's Pre-A+ round and partnered to market and distribute PlanT.",
+  "patents": {
+    "assignee_names": [
+      "上海央山医疗科技有限公司",
+      "Shanghai Yangshan Medical Technology Co., Ltd."
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22%E4%B8%8A%E6%B5%B7%E5%A4%AE%E5%B1%B1%E5%8C%BB%E7%96%97%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22%E4%B8%8A%E6%B5%B7%E5%A4%AE%E5%B1%B1%E5%8C%BB%E7%96%97%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}
