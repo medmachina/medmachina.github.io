@@ -1,0 +1,14 @@
+{
+  "id": "ndi_robossis",
+  "source": "ndi",
+  "target": "robossis",
+  "type": "oem",
+  "subtype": "Polaris Vega XT Optical Tracker OEM (Robossis Alpha)",
+  "year": 2026,
+  "note": "Robossis integrates an NDI Polaris Vega XT near-infrared optical tracking camera to track bone fragments and the moving ring of the Robossis Alpha femoral fracture reduction robot.",
+  "sources": [
+    "https://doi.org/10.3389/frobt.2026.1819716",
+    "https://today.rowan.edu/news/2026/03/introducing-robossis-alpha-breakthrough-orthopedic-surgery.html",
+    "https://robossis.com/"
+  ]
+}

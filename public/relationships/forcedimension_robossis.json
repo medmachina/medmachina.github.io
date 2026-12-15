@@ -1,0 +1,12 @@
+{
+  "id": "forcedimension_robossis",
+  "source": "forcedimension",
+  "target": "robossis",
+  "type": "oem",
+  "subtype": "sigma.7 7-DOF Haptic Controller OEM (Robossis Alpha)",
+  "year": 2024,
+  "note": "Robossis integrates a Force Dimension sigma.7 7-DOF haptic master device as the leader controller for teleoperated femoral fracture reduction.",
+  "sources": [
+    "https://doi.org/10.1007/s12555-024-0019-9"
+  ]
+}

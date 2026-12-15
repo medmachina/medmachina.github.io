@@ -1,0 +1,39 @@
+{
+  "id": "robossis",
+  "name": "Robossis",
+  "country": "United States",
+  "location": {
+    "city": "Camden, NJ",
+    "lat": 39.9445,
+    "lng": -75.1196
+  },
+  "founded_year": 2017,
+  "db_added": "2026-12-15",
+  "urls": [
+    {
+      "caption": "Robossis Official Website",
+      "url": "https://robossis.com/"
+    },
+    {
+      "caption": "Rowan Today — Introducing Robossis Alpha (Mar 2026)",
+      "url": "https://today.rowan.edu/news/2026/03/introducing-robossis-alpha-breakthrough-orthopedic-surgery.html"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/robossis/",
+  "opencorporates_url": "",
+  "robots": [
+    "robossis_alpha"
+  ],
+  "subsidiaries": [
+    "Robossis Inc."
+  ],
+  "description": "Robossis Inc. is an orthopedic surgical robotics spin-off from Rowan University founded in 2017 and headquartered at the Joint Health Sciences Center in Camden, New Jersey. The company develops the [Robossis Alpha](/robot/robossis_alpha) 6-DOF parallel surgical robot for minimally invasive long-bone fracture reduction, integrating [NDI (Northern Digital)](/company/ndi) [Polaris](/oem/ndi_polaris) optical tracking and [ForceDimension](/company/forcedimension) [Sigma](/oem/force_dimension_sigma) haptic teleoperation.",
+  "patents": {
+    "assignee_names": [
+      "Robossis",
+      "Robossis Inc."
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Robossis%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Robossis%22&s=_score&d=%2B&p=0&n=50"
+  }
+}

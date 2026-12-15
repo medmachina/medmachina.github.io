@@ -1,0 +1,89 @@
+{
+  "id": "robossis_alpha",
+  "name": "Robossis Alpha",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "Robossis",
+    "Robossis V2",
+    "Robossis Surgical Robot"
+  ],
+  "introduction_year": 2026,
+  "db_added": "2026-12-15",
+  "urls": [
+    {
+      "caption": "Robossis Official Website",
+      "url": "https://robossis.com/"
+    },
+    {
+      "caption": "Rowan Today — Introducing Robossis Alpha (Mar 2026)",
+      "url": "https://today.rowan.edu/news/2026/03/introducing-robossis-alpha-breakthrough-orthopedic-surgery.html"
+    },
+    {
+      "caption": "Frontiers in Robotics and AI — Robossis V2 Experimental Validation (2026)",
+      "url": "https://doi.org/10.3389/frobt.2026.1819716"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://i-p.rmcdn.net/628fe6649814f70027778816/3740399/image-b018ecfc-ccc6-442a-a70f-557c91f9be88.jpg",
+      "site": "https://robossis.com/",
+      "caption": "Robossis Alpha 3-armed 6-DOF parallel manipulator on its mobile cart alongside an NDI Polaris Vega XT optical tracking navigation stand in a simulated operating room"
+    },
+    {
+      "url": "https://i-p.rmcdn.net/628fe6649814f70027778816/3740399/image-d7215f43-3e2b-45ae-95a6-b547ccce72a1.png",
+      "site": "https://robossis.com/",
+      "caption": "Robossis Alpha 3-armed 6-DOF parallel robotic manipulator and open C-shaped Moving Ring end-effector"
+    },
+    {
+      "url": "https://i-p.rmcdn.net/628fe6649814f70027778816/3740399/image-d942c2c6-e267-46e9-9d36-9c6bb96559f5.png",
+      "site": "https://robossis.com/",
+      "caption": "Operating room layout showing Robossis Alpha positioned for femoral shaft fracture reduction with a C-arm fluoroscope"
+    }
+  ],
+  "tags": [
+    "Open surgery",
+    "Single patient cart",
+    "Optical navigation",
+    "Teleoperated",
+    "Haptic",
+    "Haptic device",
+    "Force feedback",
+    "X-Ray"
+  ],
+  "usages": [],
+  "description": "Robossis Alpha is an investigational orthopedic trauma surgical robot developed by [Robossis](/company/robossis) for minimally invasive long-bone (femoral shaft) fracture reduction. Suspended from a mobile patient-side cart, its 3-armed 6-DOF parallel manipulator drives an open C-shaped moving ring anchored to the distal bone fragment to generate high traction and alignment forces against thigh musculature. Guided by intraoperative imaging, an [NDI (Northern Digital)](/company/ndi) [Polaris](/oem/ndi_polaris) Vega XT optical tracking camera, and a [ForceDimension](/company/forcedimension) [Sigma](/oem/force_dimension_sigma) 7-DOF haptic leader interface, the platform assists surgeons in aligning fractured bone segments while reducing fluoroscopic X-ray reliance.",
+  "publications": [
+    {
+      "title": "Workspace and trajectory-based experimental validation of a 3-armed 6-DOF parallel robot for femoral fracture surgery",
+      "url": "https://doi.org/10.3389/frobt.2026.1819716",
+      "year": 2026,
+      "journal": "Frontiers in Robotics and AI",
+      "doi": "10.3389/frobt.2026.1819716",
+      "pmid": "42292046"
+    },
+    {
+      "title": "Surgical Robotic System for Precision Femoral Fracture Reduction",
+      "url": "https://doi.org/10.2106/JBJS.25.00874",
+      "year": 2026,
+      "journal": "The Journal of Bone and Joint Surgery",
+      "doi": "10.2106/JBJS.25.00874",
+      "pmid": "41671345"
+    },
+    {
+      "title": "Design and Experimental Evaluation of a Leader-follower Robot-assisted System for Femur Fracture Surgery",
+      "url": "https://doi.org/10.1007/s12555-024-0019-9",
+      "year": 2024,
+      "journal": "International Journal of Control, Automation, and Systems",
+      "doi": "10.1007/s12555-024-0019-9",
+      "pmid": "39886261"
+    }
+  ],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Premarket prototype (Robossis Alpha) unveiled in March 2026 and advancing toward clinical trials and FDA regulatory submission.",
+    "source_url": "https://today.rowan.edu/news/2026/03/introducing-robossis-alpha-breakthrough-orthopedic-surgery.html"
+  }
+}
