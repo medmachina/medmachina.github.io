@@ -1,0 +1,14 @@
+{
+  "id": "kinova_robotics_squaremind",
+  "source": "kinova_robotics",
+  "target": "squaremind",
+  "type": "oem",
+  "subtype": "Gen3 7-Axis Arm OEM",
+  "year": 2025,
+  "confirmed": false,
+  "note": "Product photography on SquareMind's website shows a white 7-axis articulated arm visually matching Kinova's Gen3 manipulator (seamless rounded joint domes, uninterrupted double seam rings, S-curve upper-arm link, and wrist button).",
+  "sources": [
+    "https://squaremind.com/",
+    "https://www.kinovarobotics.com/product/gen3-robots"
+  ]
+}

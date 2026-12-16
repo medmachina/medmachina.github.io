@@ -18,6 +18,9 @@
         <span v-if="hasEdgeCategory('collab')" class="legend-item">
           <span class="legend-line line-collab"></span> Alliance / JV / IP
         </span>
+        <span v-if="hasUnconfirmedEdge" class="legend-item">
+          <span class="legend-line line-unconfirmed"></span> Unconfirmed
+        </span>
         <span class="legend-item">
           <span class="legend-dot"></span> System launch
         </span>
@@ -173,7 +176,7 @@
             <path
               :d="edge.path"
               fill="none"
-              :class="['edge-path', `edge-${edge.category}`]"
+              :class="['edge-path', `edge-${edge.category}`, { 'edge-unconfirmed': !edge.confirmed }]"
               :marker-end="edge.category === 'ma' ? 'url(#arrow-ma)' : edge.category === 'oem' ? 'url(#arrow-oem)' : 'url(#dot-collab)'"
               :marker-start="edge.category === 'collab' ? 'url(#dot-collab)' : undefined"
             />
@@ -182,9 +185,9 @@
               :x="edge.labelX"
               :y="edge.labelY"
               text-anchor="middle"
-              :class="['edge-year-halo', `edge-year-${edge.category}`]"
+              :class="['edge-year-halo', `edge-year-${edge.category}`, { 'edge-year-unconfirmed': !edge.confirmed }]"
             >
-              {{ edge.year }}
+              {{ edge.year }}{{ edge.confirmed ? '' : '?' }}
             </text>
           </g>
         </g>
@@ -221,9 +224,9 @@
                 :x="row.isPredecessor ? 32 : 16"
                 :y="row.y + 11"
                 class="company-rel-sub"
-                :class="`rel-sub-${row.relationCategory}`"
+                :class="[`rel-sub-${row.relationCategory}`, { 'rel-sub-unconfirmed': row.relationUnconfirmed }]"
               >
-                {{ truncateText(row.relationSummary, 30) }}
+                {{ truncateText(row.relationSummary + (row.relationUnconfirmed ? ' · unconfirmed' : ''), 32) }}
               </text>
               <text
                 :x="LEFT_MARGIN - 10"
@@ -352,9 +355,13 @@
     >
       <div class="fw-bold mb-1 d-flex align-items-center justify-content-between gap-2">
         <span>{{ tooltip.title }}</span>
-        <span v-if="tooltip.badge" class="badge" :class="tooltip.badgeClass">{{ tooltip.badge }}</span>
+        <div class="d-flex align-items-center gap-1 flex-shrink-0">
+          <span v-if="tooltip.badge" class="badge" :class="tooltip.badgeClass">{{ tooltip.badge }}</span>
+          <span v-if="tooltip.unconfirmed" class="badge badge-unconfirmed">Unconfirmed</span>
+        </div>
       </div>
       <div v-if="tooltip.subtitle" class="small text-muted mb-1">{{ tooltip.subtitle }}</div>
+      <div v-if="tooltip.unconfirmed" class="small text-muted fst-italic mb-1">{{ UNCONFIRMED_REL_NOTE }}</div>
       <div v-if="tooltip.body" class="small mb-2">{{ tooltip.body }}</div>
 
       <!-- Clickable robot pills inside company popover -->
@@ -412,6 +419,7 @@
 <script setup>
 import { ref, computed, watch } from 'vue';
 import { useRouter } from 'vue-router';
+import { UNCONFIRMED_REL_NOTE, isUnconfirmed } from '../utils/verification.js';
 
 const props = defineProps({
   companies: {
@@ -463,6 +471,7 @@ const tooltip = ref({
   subtitle: '',
   badge: '',
   badgeClass: 'bg-secondary',
+  unconfirmed: false,
   body: '',
   robots: [],
   sources: [],
@@ -588,6 +597,7 @@ const layout = computed(() => {
       relId: rel.id || `${rel.source}_${rel.target}`,
       summary: `${rel.subtype || (isPred ? 'Acquired' : rel.type)} (${rel.year})`,
       category: cat,
+      isUnconfirmed: isUnconfirmed(rel),
       sources: Array.isArray(rel.sources) ? rel.sources : []
     });
   });
@@ -883,6 +893,7 @@ const layout = computed(() => {
       relId: relInfo?.relId || '',
       relationSummary: relInfo?.summary || '',
       relationCategory: relInfo?.category || 'collab',
+      relationUnconfirmed: relInfo?.isUnconfirmed || false,
       sources: Array.from(rowSourcesSet),
       startX,
       endX,
@@ -943,6 +954,7 @@ const layout = computed(() => {
       type: rel.type,
       subtype: rel.subtype || rel.type,
       category: cat,
+      confirmed: !isUnconfirmed(rel),
       note: rel.note || '',
       sources: Array.isArray(rel.sources) ? rel.sources : [],
       path,
@@ -965,6 +977,7 @@ const layout = computed(() => {
 });
 
 const hasPredecessor = computed(() => layout.value.rows.some(r => r.isPredecessor));
+const hasUnconfirmedEdge = computed(() => layout.value.edges.some(e => !e.confirmed));
 function hasEdgeCategory(cat) {
   return layout.value.edges.some(e => e.category === cat);
 }
@@ -1060,6 +1073,7 @@ function onHoverRow(row, evt) {
     subtitle: `${row.country ? row.country + ' · ' : ''}Founded ${row.foundedYear}`,
     badge: badgeInfo.label,
     badgeClass: badgeInfo.cls,
+    unconfirmed: false,
     body: row.statusNote || row.relationSummary || '',
     robots: row.robotDots || [],
     sources: row.sources || [],
@@ -1102,6 +1116,7 @@ function onHoverEdge(edge, evt) {
     subtitle: `Year: ${edge.year}`,
     badge: catBadge.label,
     badgeClass: catBadge.cls,
+    unconfirmed: !edge.confirmed,
     body: edge.note,
     robots: [],
     sources: edge.sources || [],
@@ -1129,6 +1144,7 @@ function onHoverRobot(rDot, row, evt) {
     subtitle: `${row.name} · Introduced ${rDot.year}`,
     badge: 'Robot System',
     badgeClass: 'bg-secondary',
+    unconfirmed: false,
     body: '',
     robots: [],
     sources: rDot.sources || [],
@@ -1258,6 +1274,11 @@ function truncateText(str, maxLen) {
 
 .rel-sub-collab {
   fill: #a855f7;
+}
+
+.rel-sub-unconfirmed {
+  font-style: italic;
+  opacity: 0.78;
 }
 
 .company-year-sub {
@@ -1398,6 +1419,16 @@ function truncateText(str, maxLen) {
   stroke-dasharray: 2.5, 2.5;
 }
 
+.edge-unconfirmed {
+  stroke-dasharray: 2, 4;
+  opacity: 0.72;
+}
+
+.edge-year-unconfirmed {
+  opacity: 0.8;
+  font-style: italic;
+}
+
 .edge-year-halo {
   font-size: 9.5px;
   font-weight: 700;
@@ -1475,6 +1506,11 @@ function truncateText(str, maxLen) {
 
 .line-collab {
   border-top: 2.5px dotted #a855f7;
+}
+
+.line-unconfirmed {
+  border-top: 2px dotted #f59e0b;
+  opacity: 0.75;
 }
 
 .legend-dot {

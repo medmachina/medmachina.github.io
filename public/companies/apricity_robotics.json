@@ -1,0 +1,40 @@
+{
+  "id": "apricity_robotics",
+  "name": "Apricity Robotics",
+  "country": "United States",
+  "location": {
+    "city": "Dublin, OH",
+    "lat": 40.0992,
+    "lng": -83.1141
+  },
+  "founded_year": 2022,
+  "company_type": "Private",
+  "urls": [
+    {
+      "caption": "Apricity Robotics Official Website",
+      "url": "https://www.apricityrobotics.com/"
+    },
+    {
+      "caption": "Business Wire: Apricity $16.1M Series A Announcement",
+      "url": "https://www.businesswire.com/news/home/20261123226286/en/Apricity-Announces-%2416.1-Million-Series-A-Funding-to-Bring-Robotic-Assistance-to-Diagnostic-Ultrasound"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/apricityrobotics/",
+  "opencorporates_url": "",
+  "robots": [
+    "apricity_rua"
+  ],
+  "subsidiaries": [
+    "Apricity Robotics, Inc."
+  ],
+  "description": "Apricity Robotics, Inc. is a medical robotics company founded in 2022 in Dublin, Ohio. The company develops the [Robotic Ultrasound Assistant (RUA)](/robot/apricity_rua) (also branded as SOLACE), an add-on robotic arm platform that holds and positions diagnostic ultrasound transducers for sonographers during echocardiograms. Product photography of the system shows a 7-axis arm visually matching the [Gen3](/oem/kinova_gen3) manipulator from [Kinova Robotics](/company/kinova_robotics).",
+  "patents": {
+    "assignee_names": [
+      "Apricity Robotics, Inc.",
+      "Apricity Robotics"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Apricity+Robotics%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Apricity%20Robotics%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}

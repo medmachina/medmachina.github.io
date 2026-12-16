@@ -1,0 +1,14 @@
+{
+  "id": "kinova_robotics_apricity_robotics",
+  "source": "kinova_robotics",
+  "target": "apricity_robotics",
+  "type": "oem",
+  "subtype": "Gen3 7-Axis Arm OEM",
+  "year": 2026,
+  "confirmed": false,
+  "note": "Product photography on Apricity Robotics's website shows a white 7-axis articulated arm visually matching Kinova's Gen3 manipulator.",
+  "sources": [
+    "https://www.apricityrobotics.com/",
+    "https://www.kinovarobotics.com/product/gen3-robots"
+  ]
+}

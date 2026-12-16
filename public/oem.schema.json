@@ -156,6 +156,15 @@
         "uniqueItems": true,
         "description": "List of clinical robot IDs in public/robots/ confirmed to integrate this OEM subsystem."
       },
+      "unconfirmed_used_in": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.&]+$"
+        },
+        "uniqueItems": true,
+        "description": "List of clinical robot IDs in public/robots/ with an unconfirmed (e.g. visual-match) integration of this OEM subsystem."
+      },
       "lifecycle": {
         "$ref": "#/$defs/LifecycleEntry"
       }

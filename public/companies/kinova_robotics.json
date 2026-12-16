@@ -16,7 +16,7 @@
   "linkedin_url": "https://www.linkedin.com/company/kinova/",
   "opencorporates_url": "",
   "robots": [],
-  "description": "Kinova is a Canadian robotics company founded in 2006 in Boisbriand, Quebec, and an ISO 13485-certified medical device manufacturer. Its [KIMA](/oem/kinova_kima) 7-axis robotic arm is a medical-grade manipulator engineered for OEM integration into surgical and clinical systems.",
+  "description": "Kinova is a Canadian robotics company founded in 2006 in Boisbriand, Quebec, and an ISO 13485-certified medical device manufacturer. Its [KIMA](/oem/kinova_kima) medical-grade 7-axis robotic arm and lightweight [Gen3](/oem/kinova_gen3) arm are engineered for OEM integration into surgical, diagnostic, and clinical systems.",
   "employee_count": "100-500",
   "patents": {
     "assignee_names": [
@@ -29,6 +29,7 @@
   "db_added": "2026-07-30",
   "company_type": "oem",
   "oem_subsystems": [
-    "kinova_kima"
+    "kinova_kima",
+    "kinova_gen3"
   ]
 }

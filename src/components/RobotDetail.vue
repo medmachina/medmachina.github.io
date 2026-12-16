@@ -46,11 +46,15 @@
               v-for="oem in integratedOemSubsystems"
               :key="oem.id"
               :to="`/oem/${oem.id}`"
-              class="badge bg-warning text-dark text-decoration-none"
-              :title="`${oem.subsystem_type} by ${getOemSupplierName(oem.company_id)}`"
+              class="badge text-decoration-none"
+              :class="oem.confirmed ? 'bg-warning text-dark' : 'badge-unconfirmed'"
+              :title="oem.confirmed ? `${oem.subsystem_type} by ${getOemSupplierName(oem.company_id)}` : `${oem.subsystem_type} by ${getOemSupplierName(oem.company_id)} — ${UNCONFIRMED_OEM_NOTE}`"
             >
-              {{ oem.name }} ({{ oem.subsystem_type }})
+              {{ oem.name }} ({{ oem.subsystem_type }})<template v-if="!oem.confirmed"> · Unconfirmed</template>
             </router-link>
+          </p>
+          <p v-if="hasUnconfirmedOem" class="small text-muted fst-italic mb-2">
+            {{ UNCONFIRMED_OEM_NOTE }}
           </p>
           <p v-if="filteredProject.db_added" class="mb-2 text-muted" style="font-size:0.85em;">
             Added to MedMachina: {{ filteredProject.db_added }}
@@ -369,6 +373,7 @@ import { getCategoryDescription, getTagDescription, getUsageDescription } from '
 import { getUnitsCategory } from '../utils/unitsDeployed.js';
 import { getCountryName } from '../utils/countryCodes.js';
 import { getRelatedSystems } from '../utils/relatedSystems.js';
+import { UNCONFIRMED_OEM_NOTE } from '../utils/verification.js';
 
 const route = useRoute();
 const router = useRouter();
@@ -536,10 +541,27 @@ function getReasonTooltip(reason) {
 
 const integratedOemSubsystems = computed(() => {
   if (!project.value?.id || !allOem.value.length) return [];
-  return allOem.value.filter(
-    o => Array.isArray(o.used_in) && o.used_in.includes(project.value.id)
-  );
+  const rid = project.value.id;
+  const confirmed = [];
+  const seen = new Set();
+  for (const o of allOem.value) {
+    if (Array.isArray(o.used_in) && o.used_in.includes(rid)) {
+      confirmed.push({ ...o, confirmed: true });
+      seen.add(o.id);
+    }
+  }
+  const unconfirmed = [];
+  for (const o of allOem.value) {
+    if (!seen.has(o.id) && Array.isArray(o.unconfirmed_used_in) && o.unconfirmed_used_in.includes(rid)) {
+      unconfirmed.push({ ...o, confirmed: false });
+    }
+  }
+  return [...confirmed, ...unconfirmed];
 });
+
+const hasUnconfirmedOem = computed(() =>
+  integratedOemSubsystems.value.some(o => !o.confirmed)
+);
 
 function getOemSupplierName(companyId) {
   return companies.value.find(c => c.id === companyId)?.name || companyId;

@@ -9,7 +9,7 @@
   ],
   "introduction_year": 2025,
   "db_added": "2026-12-01",
-  "description": "Swan is an automated full-body dermoscopy robot developed by [SquareMind](/company/squaremind) for dermatology skin cancer screening and longitudinal lesion tracking. The system consists of a vertical pedestal mounting a 7-degree-of-freedom collaborative robotic arm equipped with an illuminated dermoscopic camera head. Using 3D body surface mapping and autonomous trajectory planning, Swan scans a patient's skin surface at dermoscopic resolution in under three minutes and applies AI-based change detection to highlight new or evolving lesions across sequential clinical visits.",
+  "description": "Swan is an automated full-body dermoscopy robot developed by [SquareMind](/company/squaremind) for dermatology skin cancer screening and longitudinal lesion tracking. The system consists of a vertical pedestal mounting a 7-degree-of-freedom collaborative robotic arm—visually matching the [Gen3](/oem/kinova_gen3) manipulator from [Kinova Robotics](/company/kinova_robotics)—equipped with an illuminated dermoscopic camera head. Using 3D body surface mapping and autonomous trajectory planning, Swan scans a patient's skin surface at dermoscopic resolution in under three minutes and applies AI-based change detection to highlight new or evolving lesions across sequential clinical visits.",
   "urls": [
     {
       "caption": "SquareMind — Swan",
@@ -32,6 +32,21 @@
     {
       "url": "https://images.prismic.io/squaremind-website/aeeaR8BOoF08xLvv_scan.webp",
       "site": "https://squaremind.com/"
+    },
+    {
+      "url": "https://images.prismic.io/squaremind-website/aeeSi8BOoF08xLqM_thumbnail_skin_mapping_video.webp",
+      "site": "https://squaremind.com/",
+      "caption": "SquareMind Swan mobile pedestal and 7-axis robotic arm performing a full-body scan"
+    },
+    {
+      "url": "https://images.prismic.io/squaremind-website/aeebfcBOoF08xLwy_body-scan.webp",
+      "site": "https://squaremind.com/",
+      "caption": "SquareMind Swan robotic arm scanning a standing patient"
+    },
+    {
+      "url": "https://images.prismic.io/squaremind-website/aeeSiMBOoF08xLqI_thumbnail_hero_video.webp",
+      "site": "https://squaremind.com/",
+      "caption": "Close-up of the SquareMind Swan illuminated dermoscopy camera head during scanning"
     }
   ],
   "videos": [

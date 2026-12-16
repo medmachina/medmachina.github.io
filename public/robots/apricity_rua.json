@@ -1,0 +1,60 @@
+{
+  "id": "apricity_rua",
+  "name": "Robotic Ultrasound Assistant (RUA)",
+  "categories": [
+    "Percutaneous, Diagnostic & Radiosurgery"
+  ],
+  "also_known_as": [
+    "SOLACE",
+    "RUA"
+  ],
+  "db_added": "2026-12-15",
+  "introduction_year": 2026,
+  "urls": [
+    {
+      "caption": "Apricity Robotics Official Website",
+      "url": "https://www.apricityrobotics.com/"
+    },
+    {
+      "caption": "Business Wire: Apricity Series A Announcement",
+      "url": "https://www.businesswire.com/news/home/20261123226286/en/Apricity-Announces-%2416.1-Million-Series-A-Funding-to-Bring-Robotic-Assistance-to-Diagnostic-Ultrasound"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.apricityrobotics.com/hubfs/Asset%208@4x-100.jpg",
+      "site": "https://www.apricityrobotics.com/",
+      "caption": "Apricity Robotics SOLACE / Robotic Ultrasound Assistant holding an echocardiogram probe"
+    },
+    {
+      "url": "https://www.apricityrobotics.com/hubfs/CleanShot%202026-11-23%20at%2016.15.12@2x.png",
+      "site": "https://www.apricityrobotics.com/",
+      "caption": "Apricity Robotics SOLACE probe-pressure control interface alongside live echocardiogram display"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Collaborative control",
+    "Ultrasound",
+    "Add-on system",
+    "Robotic arm"
+  ],
+  "usages": [
+    "Cardiovascular"
+  ],
+  "description": "The Robotic Ultrasound Assistant (RUA), also branded as SOLACE, is a vendor-agnostic robotic transducer-positioning add-on developed by [Apricity Robotics](/company/apricity_robotics). Mounting onto existing hospital ultrasound carts, its articulated arm—visually matching the [Gen3](/oem/kinova_gen3) 7-axis arm from [Kinova Robotics](/company/kinova_robotics)—holds and applies controlled contact force to standard ultrasound probes while the sonographer directs image acquisition via a hand controller and AI view-finding software. It is undergoing clinical evaluations primarily for transthoracic echocardiography.",
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "In clinical evaluations with health system partners ahead of FDA submission following a $16.1M Series A in November 2026.",
+    "source_url": "https://www.businesswire.com/news/home/20261123226286/en/Apricity-Announces-%2416.1-Million-Series-A-Funding-to-Bring-Robotic-Assistance-to-Diagnostic-Ultrasound"
+  },
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2026,
+      "url": "https://www.businesswire.com/news/home/20261123226286/en/Apricity-Announces-%2416.1-Million-Series-A-Funding-to-Bring-Robotic-Assistance-to-Diagnostic-Ultrasound",
+      "type": "clinical_trial"
+    }
+  ]
+}

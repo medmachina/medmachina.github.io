@@ -353,6 +353,13 @@
                   class="py-1 border-bottom inspector-row"
                 >
                   <span class="badge me-1" :class="relBadgeClass(rel.type)">{{ rel.subtype || rel.type }}</span>
+                  <span
+                    v-if="isUnconfirmed(rel)"
+                    class="badge badge-unconfirmed me-1"
+                    :title="UNCONFIRMED_REL_NOTE"
+                  >
+                    Unconfirmed
+                  </span>
                   <a
                     href="#"
                     @click.prevent="focusCompanyOnMap(rel.partnerId)"
@@ -362,6 +369,9 @@
                   <span v-if="rel.year" class="text-muted"> ({{ rel.year }})</span>
                 </li>
               </ul>
+              <p v-if="hasUnconfirmedSelectedRel" class="small text-muted fst-italic mt-1 mb-0" style="font-size: 0.75rem;">
+                {{ UNCONFIRMED_REL_NOTE }}
+              </p>
               <p v-else class="small text-muted mb-0">
                 No ecosystem links recorded by {{ selectedYear }}.
               </p>
@@ -420,6 +430,9 @@
               <span class="d-inline-flex align-items-center gap-1">
                 <span class="legend-line" style="border-top: 2px dotted #a855f7;"></span> Alliance / JV
               </span>
+              <span v-if="hasUnconfirmedActiveRel" class="d-inline-flex align-items-center gap-1">
+                <span class="legend-line" style="border-top: 2px dotted #f59e0b; opacity: 0.75;"></span> Unconfirmed
+              </span>
             </template>
           </div>
           <div class="text-muted mt-1" style="font-size: 0.78rem;">
@@ -439,6 +452,7 @@ import 'leaflet/dist/leaflet.css';
 import { feature as topoFeature } from 'topojson-client';
 import worldAtlasCountries from 'world-atlas/countries-110m.json';
 import { alpha2ToNumeric, getCountryName, getMicrostateCoords } from '../utils/countryCodes';
+import { UNCONFIRMED_REL_NOTE, isUnconfirmed } from '../utils/verification.js';
 
 const MIN_YEAR = 1985;
 const MARKER_RADIUS = 7;
@@ -1043,6 +1057,7 @@ const activeRelationships = computed(() => {
 });
 
 const activeRelationshipsCount = computed(() => activeRelationships.value.length);
+const hasUnconfirmedActiveRel = computed(() => activeRelationships.value.some(isUnconfirmed));
 
 // Active company whose approved & installed market areas are highlighted.
 // In the main map (no selection), hovering previews current (as-of-now) installations & clearances;
@@ -1109,6 +1124,10 @@ const selectedCompanyRelationships = computed(() => {
     })
     .sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0));
 });
+
+const hasUnconfirmedSelectedRel = computed(() =>
+  selectedCompanyRelationships.value.some(isUnconfirmed)
+);
 
 // Search & selection helpers
 function onSearchInput() {
@@ -1501,6 +1520,8 @@ function renderCompaniesLayer(allowPulse) {
         const src = companiesById.value.get(rel.source);
         const tgt = companiesById.value.get(rel.target);
 
+        const unconfirmed = isUnconfirmed(rel);
+
         let color = '#a855f7';
         let dashArray = '3, 5';
         if (rel.type === 'acquired' || rel.type === 'merged') {
@@ -1510,18 +1531,24 @@ function renderCompaniesLayer(allowPulse) {
           color = '#f59e0b';
           dashArray = '6, 4';
         }
+        if (unconfirmed) {
+          dashArray = '2, 6';
+        }
 
         const arc = L.polyline(buildCurvedArc(p1, p2), {
           color,
           weight: selectedCompanyId.value ? 2.4 : 1.8,
-          opacity: selectedCompanyId.value ? 0.85 : 0.7,
+          opacity: unconfirmed
+            ? (selectedCompanyId.value ? 0.65 : 0.45)
+            : (selectedCompanyId.value ? 0.85 : 0.7),
           dashArray
         });
 
         const tooltipHtml = `
           <div class="mm-tooltip">
             <strong>${src?.name || rel.source} → ${tgt?.name || rel.target}</strong><br/>
-            <span>${rel.subtype || rel.type}${rel.year ? ` (${rel.year})` : ''}</span>
+            <span>${rel.subtype || rel.type}${rel.year ? ` (${rel.year})` : ''}</span>${unconfirmed ? ' <span class="badge badge-unconfirmed">Unconfirmed</span>' : ''}
+            ${unconfirmed ? `<div class="mt-1 fst-italic" style="max-width: 240px; white-space: normal; opacity: 0.85;">${UNCONFIRMED_REL_NOTE}</div>` : ''}
             ${rel.note ? `<div class="mt-1" style="max-width: 240px; white-space: normal;">${rel.note}</div>` : ''}
           </div>
         `;

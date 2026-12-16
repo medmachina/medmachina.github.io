@@ -48,7 +48,7 @@
       </div>
 
       <!-- Used in clinical systems -->
-      <div v-if="usedInRobots.length > 0 || supplierOemRelationships.length > 0" class="card mb-4">
+      <div v-if="usedInRobots.length > 0 || unconfirmedUsedInRobots.length > 0 || supplierOemRelationships.length > 0" class="card mb-4">
         <div class="card-body">
           <h2 class="card-title h5 mb-3">Documented Clinical Integrations</h2>
 
@@ -74,6 +74,33 @@
             </div>
           </div>
 
+          <div v-if="unconfirmedUsedInRobots.length > 0" class="mb-3">
+            <h3 class="h6 text-muted mb-1">Unconfirmed Integrations</h3>
+            <p class="small text-muted fst-italic mb-2">{{ UNCONFIRMED_OEM_NOTE }}</p>
+            <div class="row g-3">
+              <div v-for="robot in unconfirmedUsedInRobots" :key="robot.id" class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm card-clickable card-unconfirmed" @click="goToRobot(robot.id)">
+                  <img
+                    v-if="robot.photos && robot.photos.length"
+                    :src="robot.photos[0].url"
+                    :alt="robot.name"
+                    class="card-img-top"
+                    style="object-fit: cover; max-height: 150px;"
+                    @error="handleImageError"
+                  />
+                  <div class="card-body py-2 px-3">
+                    <div class="fw-semibold">{{ robot.name }}</div>
+                    <div class="small text-muted">
+                      <span v-if="getRobotCompany(robot.id)">{{ getRobotCompany(robot.id).name }}</span>
+                      <span v-if="robot.introduction_year"> · {{ robot.introduction_year }}</span>
+                    </div>
+                    <span class="badge badge-unconfirmed mt-1">Unconfirmed</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div v-if="supplierOemRelationships.length > 0">
             <h3 class="h6 text-muted mb-2">OEM Supply Relationships ({{ supplier?.name }})</h3>
             <ul class="list-unstyled mb-0">
@@ -84,6 +111,8 @@
                 <span v-else class="fw-semibold">{{ rel.target_name || rel.target }}</span>
                 <span v-if="rel.subtype" class="ms-1"> — {{ rel.subtype }}</span>
                 <span v-if="rel.year" class="text-muted"> ({{ rel.year }})</span>
+                <span v-if="isUnconfirmed(rel)" class="badge badge-unconfirmed ms-1" :title="UNCONFIRMED_REL_NOTE">Unconfirmed</span>
+                <span v-if="isUnconfirmed(rel)" class="d-block text-muted fst-italic">{{ UNCONFIRMED_REL_NOTE }}</span>
                 <span v-if="rel.note" class="d-block text-muted">{{ rel.note }}</span>
               </li>
             </ul>
@@ -177,6 +206,7 @@
 import { ref, computed, onMounted, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { updateSeo } from '../utils/seo';
+import { UNCONFIRMED_OEM_NOTE, UNCONFIRMED_REL_NOTE, isUnconfirmed } from '../utils/verification.js';
 
 const route = useRoute();
 const router = useRouter();
@@ -226,6 +256,16 @@ const usedInRobots = computed(() => {
   if (!item.value?.used_in?.length) return [];
   const byId = new Map(allRobots.value.map(r => [r.id, r]));
   return item.value.used_in.map(id => byId.get(id)).filter(Boolean);
+});
+
+const unconfirmedUsedInRobots = computed(() => {
+  if (!item.value?.unconfirmed_used_in?.length) return [];
+  const confirmedIds = new Set(item.value.used_in || []);
+  const byId = new Map(allRobots.value.map(r => [r.id, r]));
+  return item.value.unconfirmed_used_in
+    .filter(id => !confirmedIds.has(id))
+    .map(id => byId.get(id))
+    .filter(Boolean);
 });
 
 const supplierOemRelationships = computed(() => {

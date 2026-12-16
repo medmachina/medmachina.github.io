@@ -51,6 +51,10 @@ def build_relationships():
                 print(f"Error in {filepath.name}: 'year' must be an integer")
                 sys.exit(1)
 
+            if 'confirmed' in rel and not isinstance(rel['confirmed'], bool):
+                print(f"Error in {filepath.name}: 'confirmed' must be a boolean")
+                sys.exit(1)
+
             sources = rel.get('sources')
             if not isinstance(sources, list) or len(sources) == 0:
                 print(f"Error in {filepath.name}: 'sources' must be a non-empty list of full URLs")

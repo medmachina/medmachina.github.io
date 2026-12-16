@@ -73,7 +73,7 @@ function buildContext({ robots = [], companies = [], oem = [], relationships = [
   // OEM suppliers per target company from public/relationships.json
   const oemRelSuppliersByTarget = new Map();
   for (const rel of relationships) {
-    if (rel.type === 'oem' && rel.source && rel.target) {
+    if (rel.type === 'oem' && rel.confirmed !== false && rel.source && rel.target) {
       if (!oemRelSuppliersByTarget.has(rel.target)) {
         oemRelSuppliersByTarget.set(rel.target, new Set());
       }

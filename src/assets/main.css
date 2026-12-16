@@ -158,3 +158,37 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+/* Standardized visual indicator for unconfirmed OEM/relationship entries */
+.badge-unconfirmed {
+  background-color: rgba(245, 158, 11, 0.14);
+  color: #92400e;
+  border: 1px dashed #d97706;
+  font-weight: 600;
+}
+
+.card-unconfirmed {
+  border: 1.5px dashed #d97706 !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .badge-unconfirmed {
+    background-color: rgba(245, 158, 11, 0.16);
+    color: #fbbf24;
+    border-color: #f59e0b;
+  }
+
+  :root:not([data-theme='light']) .card-unconfirmed {
+    border-color: #f59e0b !important;
+  }
+}
+
+[data-theme='dark'] .badge-unconfirmed {
+  background-color: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+  border-color: #f59e0b;
+}
+
+[data-theme='dark'] .card-unconfirmed {
+  border-color: #f59e0b !important;
+}
+

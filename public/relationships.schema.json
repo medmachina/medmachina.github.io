@@ -87,6 +87,11 @@
         "type": "string",
         "description": "Concise factual summary of the relationship."
       },
+      "confirmed": {
+        "type": "boolean",
+        "default": true,
+        "description": "Whether the relationship is publicly confirmed by the companies or authoritative filings. Set to false for unconfirmed relationships inferred from visual or secondary evidence."
+      },
       "sources": {
         "type": "array",
         "minItems": 1,

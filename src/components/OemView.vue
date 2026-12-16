@@ -94,19 +94,32 @@
                     </span>
                   </div>
 
-                  <div v-if="item.used_in && item.used_in.length" class="mt-auto pt-2 border-top small">
+                  <div v-if="(item.used_in && item.used_in.length) || (item.unconfirmed_used_in && item.unconfirmed_used_in.length)" class="mt-auto pt-2 border-top small">
                     <span class="text-muted me-1">Used in:</span>
-                    <span
-                      v-for="rid in item.used_in.slice(0, 4)"
-                      :key="rid"
-                      class="badge bg-info text-dark me-1 mb-1 used-in-pill"
-                      @click.stop="goToRobot(rid)"
-                    >
-                      {{ getRobotName(rid) }}
-                    </span>
-                    <span v-if="item.used_in.length > 4" class="text-muted">
-                      +{{ item.used_in.length - 4 }}
-                    </span>
+                    <template v-if="item.used_in && item.used_in.length">
+                      <span
+                        v-for="rid in item.used_in.slice(0, 4)"
+                        :key="rid"
+                        class="badge bg-info text-dark me-1 mb-1 used-in-pill"
+                        @click.stop="goToRobot(rid)"
+                      >
+                        {{ getRobotName(rid) }}
+                      </span>
+                      <span v-if="item.used_in.length > 4" class="text-muted me-1">
+                        +{{ item.used_in.length - 4 }}
+                      </span>
+                    </template>
+                    <template v-if="item.unconfirmed_used_in && item.unconfirmed_used_in.length">
+                      <span
+                        v-for="rid in item.unconfirmed_used_in"
+                        :key="`unconfirmed-${rid}`"
+                        class="badge badge-unconfirmed me-1 mb-1 used-in-pill"
+                        :title="UNCONFIRMED_OEM_NOTE"
+                        @click.stop="goToRobot(rid)"
+                      >
+                        {{ getRobotName(rid) }} (unconfirmed)
+                      </span>
+                    </template>
                   </div>
                 </div>
               </div>
@@ -175,6 +188,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue';
 import { useRouter } from 'vue-router';
+import { UNCONFIRMED_OEM_NOTE } from '../utils/verification.js';
 
 const router = useRouter();
 const oemItems = ref([]);
@@ -284,7 +298,10 @@ const filteredSubsystems = computed(() => {
     }
     if (!q) return true;
     const compName = getCompany(item.company_id)?.name || '';
-    const usedNames = (item.used_in || []).map(getRobotName).join(' ');
+    const usedNames = [
+      ...(item.used_in || []),
+      ...(item.unconfirmed_used_in || [])
+    ].map(getRobotName).join(' ');
     const haystack = [
       item.name,
       ...(item.also_known_as || []),

@@ -66,9 +66,18 @@ def build_oem():
                 print(f"Error in {filepath.name}: company_id '{cid}' not found in public/companies/")
                 sys.exit(1)
 
-            for rid in item.get('used_in', []):
+            used_in_set = set(item.get('used_in', []))
+            for rid in used_in_set:
                 if robot_ids and rid not in robot_ids:
                     print(f"Error in {filepath.name}: used_in robot '{rid}' not found in public/robots/")
+                    sys.exit(1)
+
+            for rid in item.get('unconfirmed_used_in', []):
+                if robot_ids and rid not in robot_ids:
+                    print(f"Error in {filepath.name}: unconfirmed_used_in robot '{rid}' not found in public/robots/")
+                    sys.exit(1)
+                if rid in used_in_set:
+                    print(f"Error in {filepath.name}: robot '{rid}' cannot appear in both 'used_in' and 'unconfirmed_used_in'")
                     sys.exit(1)
 
             items.append(item)

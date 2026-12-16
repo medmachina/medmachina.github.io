@@ -1,0 +1,41 @@
+{
+  "id": "kinova_gen3",
+  "name": "Gen3",
+  "company_id": "kinova_robotics",
+  "subsystem_type": "Robotic Arm",
+  "also_known_as": [
+    "Kinova Gen3",
+    "Gen3 7-DoF",
+    "Gen3 6-DoF"
+  ],
+  "introduction_year": 2019,
+  "db_added": "2026-12-15",
+  "description": "Lightweight 6- or 7-axis collaborative robotic arm developed by [Kinova Robotics](/company/kinova_robotics) for research, assistive, and medical device integration. Features integrated joint torque sensors, internal cabling, an embedded base controller, and an optional wrist-mounted vision module.",
+  "urls": [
+    {
+      "caption": "Kinova Robotics — Gen3 Robotic Arm",
+      "url": "https://www.kinovarobotics.com/product/gen3-robots"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.kinovarobotics.com/uploads/_1000xAUTO_crop_center-center_none/166984/Gen3-robots-img-Cover-img-v002_2021-11-05-191511_tgah.webp",
+      "site": "https://www.kinovarobotics.com/product/gen3-robots",
+      "caption": "Kinova Gen3 7-axis robotic arm"
+    },
+    {
+      "url": "https://www.kinovarobotics.com/uploads/_1000x1000_crop_center-center_none/419439/Kinova_Gen3.webp",
+      "site": "https://www.kinovarobotics.com/product/gen3-robots",
+      "caption": "Kinova Gen3 wrist and forearm detail"
+    }
+  ],
+  "tags": [
+    "Robotic arm",
+    "Commercial",
+    "Collaborative control"
+  ],
+  "unconfirmed_used_in": [
+    "apricity_rua",
+    "squaremind_swan"
+  ]
+}
