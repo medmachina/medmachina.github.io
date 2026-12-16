@@ -1,0 +1,46 @@
+{
+  "id": "monogram_technologies",
+  "name": "Monogram Technologies",
+  "country": "United States",
+  "location": {
+    "city": "Austin, TX",
+    "lat": 30.2672,
+    "lng": -97.7431
+  },
+  "founded_year": 2015,
+  "company_type": "Subsidiary",
+  "status": {
+    "state": "acquired",
+    "year": 2025,
+    "successor": "zimmer_biomet",
+    "note": "Acquired by Zimmer Biomet in October 2025 for approximately $177 million.",
+    "source_url": "https://investor.zimmerbiomet.com/news-and-events/news/2025/10-07-2025-140729614"
+  },
+  "urls": [
+    {
+      "caption": "Monogram Technologies Official Website",
+      "url": "https://www.monogramtechnologies.com/"
+    },
+    {
+      "caption": "Zimmer Biomet Acquisition Announcement",
+      "url": "https://investor.zimmerbiomet.com/news-and-events/news/2025/10-07-2025-140729614"
+    }
+  ],
+  "linkedin_url": "",
+  "opencorporates_url": "",
+  "robots": [],
+  "subsidiaries": [
+    "Monogram Orthopaedics, Inc.",
+    "Monogram Technologies Inc."
+  ],
+  "description": "Monogram Technologies Inc. (formerly Monogram Orthopaedics, Inc.) was founded in 2015 in Austin, Texas, to develop CT-guided orthopedic surgical robotics and joint implants. Its [mBôs TKA](/robot/zimmer_monogram_mbos) knee arthroplasty platform integrates a 7-axis [LBR Med](/oem/kuka_lbr_med) robotic arm from [KUKA](/company/kuka) and received FDA 510(k) clearance in March 2025. In October 2025, Monogram Technologies was acquired by [Zimmer Biomet](/company/zimmer_biomet).",
+  "patents": {
+    "assignee_names": [
+      "Monogram Orthopaedics, Inc.",
+      "Monogram Technologies Inc."
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Monogram+Orthopaedics%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Monogram%20Orthopaedics%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}

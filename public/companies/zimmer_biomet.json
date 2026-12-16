@@ -16,14 +16,17 @@
   "linkedin_url": "https://www.linkedin.com/company/zimmerbiomet/",
   "opencorporates_url": "https://opencorporates.com/companies/us_de/776101",
   "robots": [
-    "zimmer_rosa"
+    "zimmer_rosa",
+    "zimmer_monogram_mbos"
   ],
   "subsidiaries": [
     "ROSA",
     "Medtech",
-    "OrthoSoft"
+    "OrthoSoft",
+    "Monogram Technologies",
+    "Monogram Orthopaedics"
   ],
-  "description": "Zimmer Biomet Holdings, Inc. is a musculoskeletal healthcare and orthopedic device manufacturer headquartered in Warsaw, Indiana, USA. In 2016, Zimmer Biomet acquired French surgical robotics company Medtech SA to commercialize and expand the [ROSA](/robot/zimmer_rosa) robotic platform across neurosurgery, spine surgery, and knee and hip arthroplasty.",
+  "description": "Zimmer Biomet Holdings, Inc. is a musculoskeletal healthcare and orthopedic device manufacturer headquartered in Warsaw, Indiana, USA. In 2016, Zimmer Biomet acquired French surgical robotics company Medtech SA to commercialize and expand the [ROSA](/robot/zimmer_rosa) robotic platform across neurosurgery, spine surgery, and knee and hip arthroplasty. In October 2025, Zimmer Biomet acquired [Monogram Technologies](/company/monogram_technologies) to add the CT-guided [mBôs TKA](/robot/zimmer_monogram_mbos) knee arthroplasty platform.",
   "employee_count": "1000+",
   "patents": {
     "assignee_names": [

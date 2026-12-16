@@ -1,0 +1,13 @@
+{
+  "id": "monogram_technologies_zimmer_biomet",
+  "source": "monogram_technologies",
+  "target": "zimmer_biomet",
+  "type": "acquired",
+  "subtype": "Acquisition ($177M, mBôs)",
+  "year": 2025,
+  "note": "Zimmer Biomet completed the acquisition of Monogram Technologies in October 2025 for approximately $177 million, integrating its FDA-cleared mBôs TKA knee robot into Zimmer Biomet's orthopedic robotics portfolio.",
+  "sources": [
+    "https://investor.zimmerbiomet.com/news-and-events/news/2025/10-07-2025-140729614",
+    "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242121"
+  ]
+}

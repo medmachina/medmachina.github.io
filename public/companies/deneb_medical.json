@@ -1,0 +1,40 @@
+{
+  "id": "deneb_medical",
+  "name": "Deneb Medical",
+  "country": "Spain",
+  "location": {
+    "city": "San Sebastián",
+    "lat": 43.3183,
+    "lng": -1.9812
+  },
+  "founded_year": 2014,
+  "company_type": "Private",
+  "urls": [
+    {
+      "caption": "Deneb Medical Official Website",
+      "url": "https://denebmedical.com/"
+    },
+    {
+      "caption": "Deneb Medical €14.7M Financing Announcement",
+      "url": "https://www.denebmedical.com/news-deneb?id=78"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/deneb-medical/",
+  "opencorporates_url": "",
+  "robots": [
+    "deneb_medical_izar"
+  ],
+  "subsidiaries": [
+    "Deneb Medical S.L."
+  ],
+  "description": "Deneb Medical S.L. is a Spanish medical robotics company founded in 2014 in San Sebastián (Donostia), Basque Country. The company develops the [IZAR](/robot/deneb_medical_izar) spine surgery station, combining a 7-axis [LBR Med](/oem/kuka_lbr_med) arm from [KUKA](/company/kuka), optical navigation, and robotic laser tissue ablation.",
+  "patents": {
+    "assignee_names": [
+      "Deneb Medical S.L.",
+      "Deneb Medical"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Deneb+Medical%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Deneb%20Medical%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}

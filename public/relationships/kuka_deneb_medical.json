@@ -1,0 +1,13 @@
+{
+  "id": "kuka_deneb_medical",
+  "source": "kuka",
+  "target": "deneb_medical",
+  "type": "oem",
+  "subtype": "LBR Med 7-Axis Arm OEM (IZAR)",
+  "year": 2026,
+  "note": "Deneb Medical integrates KUKA's 7-axis LBR Med robotic arm into its IZAR spine surgery station for pedicle screw guidance and robotic laser tissue ablation.",
+  "sources": [
+    "https://denebmedical.com/",
+    "https://www.denebmedical.com/news-deneb?id=78"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "zimmer_monogram_mbos",
+  "name": "mBôs TKA",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "Monogram mBôs",
+    "mBôs"
+  ],
+  "db_added": "2026-12-15",
+  "introduction_year": 2025,
+  "urls": [
+    {
+      "caption": "Monogram Technologies Official Website",
+      "url": "https://www.monogramtechnologies.com/"
+    },
+    {
+      "caption": "Zimmer Biomet Acquisition Announcement",
+      "url": "https://investor.zimmerbiomet.com/news-and-events/news/2025/10-07-2025-140729614"
+    },
+    {
+      "caption": "KUKA LBR Med Case Study: Monogram Orthopaedics",
+      "url": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/monogram-orthopaedics"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://cdn.prod.website-files.com/65031d3a409ee83435080102/67d88da8c3e2788ae4185cf9_web%20asset%202.png",
+      "site": "https://www.monogramtechnologies.com/",
+      "caption": "Monogram mBôs 7-axis robotic arm equipped with sagittal saw end-effector"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/65031d3a409ee83435080102/67d88dc7fd68030cb5e42a1e_web%20asset%203.png",
+      "site": "https://www.monogramtechnologies.com/",
+      "caption": "Close-up of the Monogram mBôs sagittal bone-cutting saw blade"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/65031d3a409ee83435080102/67d88da8c3e2788ae4185cf9_web%20asset%202.png",
+      "site": "https://www.monogramtechnologies.com/",
+      "caption": "Monogram mBôs 7-axis robotic arm equipped with sagittal saw end-effector"
+    },
+    {
+      "url": "https://www.kuka.com/-/media/kuka-corporate/images/industries/case-studies/monogram-orthopaedics/operation-room-hip-9.png",
+      "site": "https://www.kuka.com/en-us/industries/solutions-database/2021/02/monogram-orthopaedics",
+      "caption": "Monogram mobile surgical cart with KUKA LBR Med 7-axis robotic arm"
+    }
+  ],
+  "tags": [
+    "Semi-autonomous",
+    "Single patient cart",
+    "Open surgery",
+    "Optical navigation",
+    "Robotic arm"
+  ],
+  "usages": [
+    "Knee"
+  ],
+  "description": "The mBôs TKA system is a CT-guided orthopedic surgical robot developed by [Monogram Technologies](/company/monogram_technologies) and acquired by [Zimmer Biomet](/company/zimmer_biomet) in October 2025. Built on a 7-axis [LBR Med](/oem/kuka_lbr_med) robotic arm from [KUKA](/company/kuka) paired with optical tracking and preoperative 3D CT planning software, it executes semi-autonomous sagittal bone resections for total knee arthroplasty. It received FDA 510(k) clearance in March 2025 ahead of planned commercial launch under Zimmer Biomet.",
+  "regulatory": [
+    {
+      "body": "FDA 510k",
+      "year": 2025,
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242121",
+      "product_code": "OLO",
+      "panel": "OR",
+      "last_verified": "2026-12-15"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Cleared by FDA 510(k) in March 2025; acquired by Zimmer Biomet in October 2025 with commercial launch planned for 2027.",
+    "source_url": "https://investor.zimmerbiomet.com/news-and-events/news/2025/10-07-2025-140729614"
+  }
+}

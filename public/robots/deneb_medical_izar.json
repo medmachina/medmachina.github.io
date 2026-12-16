@@ -1,0 +1,51 @@
+{
+  "id": "deneb_medical_izar",
+  "name": "IZAR",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "IZAR Spine Surgery Station"
+  ],
+  "db_added": "2026-12-15",
+  "introduction_year": 2026,
+  "urls": [
+    {
+      "caption": "Deneb Medical Official Website",
+      "url": "https://denebmedical.com/"
+    },
+    {
+      "caption": "Deneb Medical €14.7M Financing Announcement",
+      "url": "https://www.denebmedical.com/news-deneb?id=78"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://denebmedical.com/img/img-pictures/izar-in-your-team.png",
+      "site": "https://denebmedical.com/",
+      "caption": "Deneb Medical IZAR spine surgery cart integrating a KUKA LBR Med arm, optical tracking bar, and laser head"
+    },
+    {
+      "url": "https://api.gsmedtech.com/uploads/image-1789122379903-212120212.png",
+      "site": "https://www.gsmedtech.com/insights/article/deneb-medical-closes-147m-round-to-advance-izar-spine-robotics-platform",
+      "caption": "Deneb Medical IZAR KUKA LBR Med robotic arm and laser osteotomy end-effector"
+    }
+  ],
+  "tags": [
+    "Single patient cart",
+    "Open surgery",
+    "Optical navigation",
+    "Semi-autonomous",
+    "Robotic arm"
+  ],
+  "usages": [
+    "Spine"
+  ],
+  "description": "IZAR is a mobile single-cart spine surgery station developed by [Deneb Medical](/company/deneb_medical). Mounting an optical navigation bar and a 7-axis [LBR Med](/oem/kuka_lbr_med) robotic arm from [KUKA](/company/kuka), it integrates preoperative planning and radiation-free registration for robot-guided pedicle screw placement and robotic laser tissue ablation. The system is designed for spinal stenosis decompression, fusion, deformity correction, and spinal tumor resection.",
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Premarket development backed by €14.7M financing announced in September 2026.",
+    "source_url": "https://www.denebmedical.com/news-deneb?id=78"
+  }
+}

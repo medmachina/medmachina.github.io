@@ -1,0 +1,13 @@
+{
+  "id": "kuka_monogram_technologies",
+  "source": "kuka",
+  "target": "monogram_technologies",
+  "type": "oem",
+  "subtype": "LBR Med 7-Axis Arm OEM (mBôs TKA)",
+  "year": 2021,
+  "note": "Monogram Technologies integrates KUKA's 7-axis LBR Med lightweight medical collaborative robotic arm as the bone-resection manipulator in its mBôs TKA system.",
+  "sources": [
+    "https://www.kuka.com/en-us/industries/solutions-database/2021/02/monogram-orthopaedics",
+    "https://www.monogramtechnologies.com/"
+  ]
+}
