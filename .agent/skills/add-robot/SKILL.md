@@ -10,7 +10,7 @@ Follow these steps to add a new surgical robot and maintain database integrity:
 ## 1. Create Individual Robot JSON File
 - Create `public/robots/<robot_id>.json` (e.g. `public/robots/company_robotname.json`).
 - Set a clear `name`, unique snake_case `id`, and `"db_added": "YYYY-MM-DD"` (today's date).
-- Use `search_web` to locate official product pages, manufacturer announcements, and high-resolution product photos.
+- Use `search_web` to locate official product pages, manufacturer announcements, and aim for **3–5 verified, high-resolution product or clinical photos** (covering a full-system overview, manipulator/end-effector close-up, and console or operating-room views when available).
 - Assign appropriate `categories` (matching `public/robots.schema.json`), `usages`, and mechanical/clinical `tags`.
 - Draft a concise, neutral, factual `description` of **up to three sentences**, following `AGENTS.md`:
   - Focus on the core mechanism, how the system is controlled or guided, and its primary clinical indications. Include technical details only when they help explain how it works.
