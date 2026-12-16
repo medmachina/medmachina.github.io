@@ -437,7 +437,7 @@ const robotSampleJson = JSON.stringify({
   categories: ["RAMIS"],
   also_known_as: ["EX-1000"],
   introduction_year: 2024,
-  description: "Multiport teleoperated surgical system developed by [Example Robotics Inc](/company/company_name) featuring a single patient-side cart, four articulated arms with mechanical RCM, and 7-DOF wristed instruments.",
+  description: "Multiport teleoperated surgical system developed by [Example Robotics Inc](/company/company_id) featuring a single patient-side cart, four articulated arms with mechanical RCM, and 7-DOF wristed instruments.",
   urls: [
     { caption: "Manufacturer Product Page", url: "https://example.com/robot" }
   ],

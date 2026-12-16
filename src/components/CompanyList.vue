@@ -116,7 +116,7 @@ function getSortedRobotIds(robotIds) {
 }
 
 function goToDetail(company) {
-  router.push(`/company/${company.name}`);
+  router.push(`/company/${company.id}`);
 }
 
 function goToRobot(robotId) {

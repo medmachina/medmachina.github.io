@@ -210,28 +210,9 @@ const allRobots = ref([]);
 const allOem = ref([]);
 const allRelationships = ref([]);
 
-function normalizeSlug(str) {
-  if (!str) return '';
-  return str.normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .trim()
-    .replace(/[^a-z0-9]+/g, '_')
-    .replace(/^_+|_+$/g, '');
-}
-
-function resolveCompany(param) {
-  if (!param || !allCompanies.value.length) return null;
-  const decoded = decodeURIComponent(param);
-  const normalizedParam = normalizeSlug(decoded);
-
-  return allCompanies.value.find(c => {
-    if (c.id && c.id === decoded) return true;
-    if (c.name && c.name === decoded) return true;
-    if (c.id && normalizeSlug(c.id) === normalizedParam) return true;
-    if (c.name && normalizeSlug(c.name) === normalizedParam) return true;
-    return false;
-  }) || null;
+function resolveCompany(id) {
+  if (!id || !allCompanies.value.length) return null;
+  return allCompanies.value.find(c => c.id === String(id)) || null;
 }
 
 function updateCompanySeo() {
@@ -251,7 +232,7 @@ function updateCompanySeo() {
     '@type': 'Organization',
     'name': company.value.name,
     'description': description,
-    'url': `https://medmachina.github.io/company/${company.value.id || encodeURIComponent(company.value.name)}`,
+    'url': `https://medmachina.github.io/company/${company.value.id}`,
     'address': company.value.country ? { '@type': 'PostalAddress', 'addressCountry': company.value.country } : undefined,
     'sameAs': sameAs.length ? sameAs : undefined
   };
@@ -259,7 +240,7 @@ function updateCompanySeo() {
   updateSeo({
     title,
     description,
-    path: `/company/${encodeURIComponent(company.value.name)}`,
+    path: `/company/${company.value.id}`,
     jsonLd
   });
 }
@@ -311,7 +292,7 @@ onMounted(async () => {
       fetch('/relationships.json')
     ]);
     allCompanies.value = await companyResponse.json();
-    company.value = resolveCompany(route.params.name);
+    company.value = resolveCompany(route.params.id);
     allRobots.value = await robotsResponse.json();
     if (oemResponse.ok) {
       allOem.value = await oemResponse.json();
@@ -326,17 +307,13 @@ onMounted(async () => {
   }
 });
 
-watch(() => route.params.name, (newName) => {
-  company.value = resolveCompany(newName);
+watch(() => route.params.id, (newId) => {
+  company.value = resolveCompany(newId);
   updateCompanySeo();
   window.scrollTo(0, 0);
 });
 
-const companyId = computed(() => {
-  if (!company.value) return '';
-  if (company.value.id) return company.value.id;
-  return company.value.name.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
-});
+const companyId = computed(() => company.value?.id || '');
 
 const hasEcosystemGraph = computed(() => {
   if (!company.value || !allCompanies.value.length) return false;

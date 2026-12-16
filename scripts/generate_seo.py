@@ -97,29 +97,20 @@ def generate_sitemap(robots_data, companies_data, oem_data):
 
     company_lastmods = []
     for company in companies_data:
-        if "name" in company:
-            c_name = company["name"]
-            encoded_name = quote(c_name)
-            # Find matching file in public/companies/
-            comp_files = glob.glob(os.path.join(companies_dir, "*.json"))
+        c_id = company.get("id")
+        if not c_id:
+            continue
+        matching_file = os.path.join(companies_dir, f"{c_id}.json")
+        if not os.path.exists(matching_file):
             matching_file = None
-            for cf in comp_files:
-                try:
-                    with open(cf, "r", encoding="utf-8") as f:
-                        cdata = json.load(f)
-                        if cdata.get("name") == c_name:
-                            matching_file = cf
-                            break
-                except Exception:
-                    pass
-            lm = get_file_lastmod(matching_file)
-            company_lastmods.append(lm)
-            urls.append({
-                "loc": f"{BASE_URL}/company/{encoded_name}",
-                "lastmod": lm,
-                "priority": "0.8",
-                "changefreq": "weekly"
-            })
+        lm = get_file_lastmod(matching_file)
+        company_lastmods.append(lm)
+        urls.append({
+            "loc": f"{BASE_URL}/company/{c_id}",
+            "lastmod": lm,
+            "priority": "0.8",
+            "changefreq": "weekly"
+        })
 
     latest_robot_mod = max(robot_lastmods) if robot_lastmods else today
     latest_company_mod = max(company_lastmods) if company_lastmods else today
@@ -294,15 +285,15 @@ def prerender_dist(robots_data, companies_data, oem_data):
 
     # Pre-render companies pages
     for company in companies_data:
-        name = company.get("name")
-        if not name:
+        c_id = company.get("id")
+        if not c_id:
             continue
-        
-        encoded_name = quote(name)
+        name = company.get("name") or c_id
+
         title = f"{name} - Medical Robotics Company | Med Machina"
-        desc_text = company.get("description", "")
+        desc_text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', company.get("description", ""))
         description = f"{desc_text}. Explore surgical robotics portfolio and regulatory approvals for {name}." if desc_text else f"Explore surgical robotics portfolio and company information for {name}."
-        canonical_url = f"{BASE_URL}/company/{encoded_name}"
+        canonical_url = f"{BASE_URL}/company/{c_id}"
         
         same_as = []
         if company.get("linkedin_url"):
@@ -337,7 +328,7 @@ def prerender_dist(robots_data, companies_data, oem_data):
 </div>
 """
         rendered = build_prerender_html(template, title, description, canonical_url, "/og/og-home.png", json_ld, body_html)
-        target_dir = os.path.join(DIST_DIR, "company", name)
+        target_dir = os.path.join(DIST_DIR, "company", c_id)
         os.makedirs(target_dir, exist_ok=True)
         with open(os.path.join(target_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(rendered)

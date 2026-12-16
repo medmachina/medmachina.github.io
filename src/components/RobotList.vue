@@ -14,7 +14,7 @@
         <div class="card-body">
           <h5 class="card-title">
             {{ item.name }}
-            <span v-if="getCompanyForItem(item)" style="font-size:0.9em; color:var(--color-text-muted);">(<router-link :to="`/company/${getCompanyForItem(item).name}`" @click.stop>{{ getCompanyForItem(item).name }}</router-link>)</span>
+            <span v-if="getCompanyForItem(item)" style="font-size:0.9em; color:var(--color-text-muted);">(<router-link :to="`/company/${getCompanyForItem(item).id}`" @click.stop>{{ getCompanyForItem(item).name }}</router-link>)</span>
           </h5>
           <div class="mb-2">
             <span

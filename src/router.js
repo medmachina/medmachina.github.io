@@ -65,7 +65,7 @@ const routes = [
     }
   },
   {
-    path: '/company/:name',
+    path: '/company/:id',
     name: 'CompanyDetail',
     component: CompanyDetail
   },

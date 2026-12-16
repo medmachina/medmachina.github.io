@@ -3,7 +3,7 @@
     <div class="mb-3 pb-2 border-bottom">
       <h1 class="project-title mb-0">
         {{ filteredProject["name"] }}
-        <span v-if="companyInfo" style="font-size:.85em;">(<router-link :to="`/company/${companyInfo.name}`">{{ companyInfo.name }}</router-link>)</span>
+        <span v-if="companyInfo" style="font-size:.85em;">(<router-link :to="`/company/${companyInfo.id}`">{{ companyInfo.name }}</router-link>)</span>
       </h1>
     </div>
 
@@ -629,8 +629,8 @@ const companyInfo = computed(() => {
   );
 });
 
-function goToCompany(companyName) {
-  router.push(`/company/${companyName}`);
+function goToCompany(companyId) {
+  router.push(`/company/${companyId}`);
 }
 
 // Computed properties to extract photos and filter the project
