@@ -1,0 +1,44 @@
+{
+  "id": "perlove_medical",
+  "name": "Perlove Medical",
+  "country": "China",
+  "location": {
+    "city": "Nanjing",
+    "lat": 31.9539,
+    "lng": 118.84
+  },
+  "founded_year": 2003,
+  "company_type": "Private",
+  "urls": [
+    {
+      "caption": "Perlove Medical Official Website",
+      "url": "https://www.perlove.net/"
+    },
+    {
+      "caption": "Perlove Medical Contact & Location",
+      "url": "https://www.perlove.net/contact-us/"
+    },
+    {
+      "caption": "Perlove Medical Spine Surgical Navigation System (PL300B)",
+      "url": "https://www.perlove.net/spine-surgical-navigation-system-pl300b/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/perlove-medical-robot/",
+  "opencorporates_url": "",
+  "robots": [
+    "perlove_pl300b"
+  ],
+  "subsidiaries": [
+    "Nanjing Perlove Medical Equipment Co., Ltd."
+  ],
+  "description": "Nanjing Perlove Medical Equipment Co., Ltd. (Perlove Medical) is a Chinese medical imaging and surgical robotics manufacturer founded in 2003 in Nanjing, Jiangsu. Alongside its mobile 3D flat-panel C-arm and radiography systems, the company develops the [PL300B](/robot/perlove_pl300b) orthopedic spine surgical navigation and positioning robot. Product imagery of the navigation cart shows an overhead infrared optical camera bar visually matching the [Polaris](/oem/ndi_polaris) Vega tracker from [NDI (Northern Digital)](/company/ndi).",
+  "patents": {
+    "assignee_names": [
+      "Nanjing Perlove Medical Equipment Co., Ltd.",
+      "南京普爱医疗设备股份有限公司"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Nanjing+Perlove+Medical+Equipment%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Nanjing%20Perlove%20Medical%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ndi_perlove_medical",
+  "source": "ndi",
+  "target": "perlove_medical",
+  "type": "oem",
+  "subtype": "Polaris Vega Optical Tracker OEM",
+  "year": 2022,
+  "confirmed": false,
+  "note": "Product imagery of the Perlove PL300B navigation workstation shows an overhead infrared stereoscopic camera bar visually matching NDI's Polaris Vega optical tracker.",
+  "sources": [
+    "https://www.perlove.net/spine-surgical-navigation-system-pl300b/",
+    "https://www.ndigital.com/polaris/"
+  ]
+}

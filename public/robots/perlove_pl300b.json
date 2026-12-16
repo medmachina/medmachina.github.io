@@ -1,0 +1,66 @@
+{
+  "id": "perlove_pl300b",
+  "name": "PL300B",
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "also_known_as": [
+    "Perlove PL300B",
+    "PL300",
+    "Tianquan"
+  ],
+  "db_added": "2026-12-15",
+  "introduction_year": 2022,
+  "urls": [
+    {
+      "caption": "Perlove Medical — PL300B Spine Surgical Navigation System",
+      "url": "https://www.perlove.net/spine-surgical-navigation-system-pl300b/"
+    },
+    {
+      "caption": "Perlove Medical — Integrated Solution for Spine Surgery",
+      "url": "https://www.perlove.net/lntegrated-solution-for-spine-surgery/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.perlove.net/wp-content/uploads/pl300b-2.jpg",
+      "site": "https://www.perlove.net/spine-surgical-navigation-system/",
+      "caption": "Perlove PL300B dual-monitor optical navigation cart and 6-axis robotic positioning arm"
+    },
+    {
+      "url": "https://www.perlove.net/wp-content/uploads/1-lntegrated-solution.jpg",
+      "site": "https://www.perlove.net/lntegrated-solution-for-spine-surgery/",
+      "caption": "Perlove PL300B spine surgical robot integrated with Perlove intraoperative 3D C-arm"
+    },
+    {
+      "url": "https://www.perlove.net/wp-content/uploads/3-Sub-millimeter-precision.jpg",
+      "site": "https://www.perlove.net/lntegrated-solution-for-spine-surgery/",
+      "caption": "Perlove PL300B robotic end-effector holding an optically tracked spinal guide cannula"
+    }
+  ],
+  "tags": [
+    "Open surgery",
+    "Commercial",
+    "Single patient cart",
+    "Optical navigation",
+    "X-Ray",
+    "Robotic arm"
+  ],
+  "usages": [
+    "Spine"
+  ],
+  "description": "PL300B is a robotic spine surgical navigation and positioning system developed by [Perlove Medical](/company/perlove_medical). It pairs a mobile 6-axis force-sensing robotic arm with an infrared optical tracking cart—whose overhead stereo camera visually matches the [Polaris](/oem/ndi_polaris) Vega tracker from [NDI (Northern Digital)](/company/ndi)—and integrates with Perlove's intraoperative 3D C-arm for automated image-to-patient registration. The system guides instrument sleeves along pre-planned trajectories for open and minimally invasive spinal procedures including pedicle screw fixation and vertebroplasty.",
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2022,
+      "url": "https://www.perlove.net/spine-surgical-navigation-system-pl300b/"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2022,
+    "note": "Received China NMPA registration (No. 20223010756) in June 2022.",
+    "source_url": "https://www.perlove.net/spine-surgical-navigation-system-pl300b/"
+  }
+}
