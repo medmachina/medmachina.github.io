@@ -16,7 +16,13 @@
       "url": "https://web.archive.org/web/20021001000000*/http://www.computermotion.com"
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c095/1356187/21fdcac7b82d/3FF2.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1356187/",
+      "caption": "ZEUS surgical system setup in an operating room showing table-mounted robotic arms and open surgeon console"
+    }
+  ],
   "tags": [
     "Multiple ports",
     "2 instruments",

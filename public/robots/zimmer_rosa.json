@@ -14,8 +14,14 @@
   ],
   "photos": [
     {
-      "url": "https://www.zimmerbiomet.com/en/products-and-solutions/specialties/knee/rosa--knee-system/_jcr_content/root/container/container_719055777/image.coreimg.png/1756825858075/robotics-hero-2.png",
-      "site": "https://www.zimmerbiomet.com"
+      "url": "https://www.zimmerbiomet.com/adobe/dynamicmedia/deliver/dm-aid--79892016-116f-4130-8378-49ac961c8b69/rosa-2025-webbanner-hero.png",
+      "site": "https://www.zimmerbiomet.com/en/products-and-solutions/specialties/knee/rosa-knee-system.html",
+      "caption": "Zimmer Biomet ROSA mobile robotic unit with Stäubli 6-DOF arm and touchscreen interface"
+    },
+    {
+      "url": "https://images.ctfassets.net/rc4arfpyhdpw/1g1wZGPxEWKV8myWpxd6TH/28701099f10ed827db72d6db0e2f5dc6/OptiVu_Still_Frame_ROSA__1_.jpg",
+      "site": "https://www.zimmerbiomet.eu/en/products-and-solutions/zb-edge/robotics/rosa-knee-system.html",
+      "caption": "Close-up of the ROSA robotic arm and orthopedic cutting-guide end-effector"
     }
   ],
   "tags": [

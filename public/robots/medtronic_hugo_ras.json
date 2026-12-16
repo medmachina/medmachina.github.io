@@ -18,16 +18,19 @@
   ],
   "photos": [
     {
-      "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/products/surgical-robotics/robotic-assisted-surgery/hugo-ras-system-hcp-or-setup-arm-use-b.jpg",
-      "site": "https://www.medtronic.com/covidien/en-au/robotic-assisted-surgery/hugo-ras-system.html"
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/51ac/11615118/c2fcbab25401/464_2024_11384_Fig13_HTML.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615118/",
+      "caption": "Medtronic Hugo RAS complete modular configuration: system tower, four independent arm carts, and open surgeon console"
     },
     {
-      "url": "https://www.medtronic.com/content/dam/medtronic-com/covidien/en-au/robotic-assisted-surgery/hugo-ras-system-module.jpg",
-      "site": "https://www.medtronic.com/covidien/en-au/robotic-assisted-surgery/hugo-ras-system.html"
+      "url": "https://mmx.prnewswire.com/media/MS2037429/Medtronic-Hugo-RAS-System-FDA-clearance-ID-5eb761c43570.jpg",
+      "site": "https://news.medtronic.com/2026-11-17-Medtronic-announces-FDA-clearance-of-general-surgery-procedures-for-the-Hugo-TM-robotic-assisted-surgery-RAS-system",
+      "caption": "Medtronic Hugo RAS system with Touch Surgery cart, open console, system tower, and modular arm cart"
     },
     {
-      "url": "https://www.medtronic.com/content/dam/medtronic-com/global/corporate/newsroom/media-kits/robotics/hugo-ras-system-overview.jpg",
-      "caption": "Hugo RAS"
+      "url": "https://mma.prnewswire.com/media/2904971/Dr_Jihad_Kaouk_Medtronic.jpg",
+      "site": "https://www.prnewswire.com/news-releases/medtronic-announces-first-surgery-with-hugo-robotic-assisted-surgery-system-in-the-us-performed-at-cleveland-clinic-302689203.html",
+      "caption": "Surgeon operating the Hugo RAS open 3D console with passive stereo glasses during clinical procedure"
     }
   ],
   "tags": [

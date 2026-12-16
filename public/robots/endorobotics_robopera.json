@@ -19,6 +19,28 @@
       "url": "https://www.olympusamerica.com"
     }
   ],
+  "photos": [
+    {
+      "url": "https://huoqpzttwmaspweoieds.supabase.co/storage/v1/render/image/public/mkt-public/common/photo/diagram-console.png",
+      "site": "https://endorobo.com",
+      "caption": "ROBOPERA compact driver unit console with touchscreen and docked dual handheld controllers"
+    },
+    {
+      "url": "https://huoqpzttwmaspweoieds.supabase.co/storage/v1/render/image/public/mkt-public/common/photo/diagram-tower.png",
+      "site": "https://endorobo.com",
+      "caption": "ROBOPERA system integrated on a standard gastrointestinal endoscopy tower"
+    },
+    {
+      "url": "https://huoqpzttwmaspweoieds.supabase.co/storage/v1/render/image/public/mkt-public/common/photo/diagram-dual-controller.png",
+      "site": "https://endorobo.com",
+      "caption": "Dual handheld multi-axis controllers for surgeon and assistant cooperative operation"
+    },
+    {
+      "url": "https://huoqpzttwmaspweoieds.supabase.co/storage/v1/render/image/public/mkt-public/common/photo/key-visual.png",
+      "site": "https://endorobo.com",
+      "caption": "Close-up of ROBOPERA cable-driven articulating micro-instruments"
+    }
+  ],
   "tags": [
     "Add-on system",
     "Natural orifice",

@@ -14,16 +14,19 @@
   ],
   "photos": [
     {
-      "url": "https://en.surgerii.com/upload/2024-12/173451128133184600.png",
-      "site": "https://en.surgerii.com/robot/"
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/11c6/10937792/be57f2965a3f/345_2024_4827_Fig1_HTML.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937792/",
+      "caption": "SHURUI SR-ENS-600 single-port robotic system: surgeon console, draped patient cart, and deformable instruments"
     },
     {
-      "url": "https://en.surgerii.com/upload/2024-12/173451108005967600.png",
-      "site": "https://en.surgerii.com/robot/"
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/62d2/10651263/7575bdeea974/js9-109-3417-g001.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10651263/",
+      "caption": "SHURUI SR-ENS-600 surgeon console and single-port patient-side cart overview"
     },
     {
-      "url": "https://en.surgerii.com/upload/2025-03/174098558572016000.png",
-      "site": "https://en.surgerii.com/robot/"
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/51ac/11615118/31c1b8c732e9/464_2024_11384_Fig22_HTML.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615118/",
+      "caption": "SHURUI single-port continuum snake-like surgical instruments and 3D endoscope"
     }
   ],
   "tags": [

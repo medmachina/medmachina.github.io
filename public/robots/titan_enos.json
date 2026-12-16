@@ -18,7 +18,18 @@
       "archive_url": "https://web.archive.org/web/20260209220427/https://www.fiercebiotech.com/medtech/titan-medical-licenses-robotic-surgery-tech-intuitive-shuffles-c-suite-amid-strategic"
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/51ac/11615118/0bb03c27c49d/464_2024_11384_Fig25_HTML.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615118/",
+      "caption": "Titan Medical Enos open ergonomic surgeon workstation"
+    },
+    {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/51ac/11615118/0a9558dcb2c7/464_2024_11384_Fig26_HTML.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615118/",
+      "caption": "Titan Medical Enos single-port multi-articulating snake-like instruments and 3D camera"
+    }
+  ],
   "tags": [
     "Retired"
   ],

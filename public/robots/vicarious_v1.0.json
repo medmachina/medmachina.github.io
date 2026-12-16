@@ -14,16 +14,9 @@
   ],
   "photos": [
     {
-      "url": "https://www.vicarioussurgical.com/wp-content/uploads/advanced-technology-01.jpg",
-      "site": "https://www.vicarioussurgical.com/"
-    },
-    {
-      "url": "https://www.vicarioussurgical.com/wp-content/uploads/08-2022-vicarious-surgical-edit-scaled.jpg",
-      "site": "https://www.vicarioussurgical.com/"
-    },
-    {
-      "url": "https://www.vicarioussurgical.com/wp-content/uploads/08-2022-vicarious-surgical-edit-4-scaled.jpg",
-      "site": "https://www.vicarioussurgical.com/"
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/51ac/11615118/83d72318754f/464_2024_11384_Fig28_HTML.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11615118/",
+      "caption": "Vicarious Surgical single-port dual multi-jointed robotic arms and stereoscopic camera"
     }
   ],
   "tags": [

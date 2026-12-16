@@ -17,12 +17,24 @@
   ],
   "photos": [
     {
-      "url": "https://ropca.com/wp-content/uploads/2022/10/ropca-framegrab-01-scaled.jpg",
-      "site": "https://ropca.com/arthur/"
+      "url": "https://www.kuka.com/-/media/kuka-corporate/images/industries/case-studies/ropca/header-ropca-arthritis-robot-arthur.jpg",
+      "site": "https://www.kuka.com/en-us/industries/solutions-database/2023/10/ropca-arthritis-roboter",
+      "caption": "ROPCA ARTHUR autonomous arthritis ultrasound robot (KUKA LBR Med) scanning a patient's hand"
     },
     {
-      "url": "https://ropca.com/wp-content/uploads/2022/09/r00001-rev10-ropca-complete55-500x543-1.png",
-      "site": "https://ropca.com/arthur/"
+      "url": "https://www.kuka.com/-/media/kuka-corporate/images/industries/case-studies/ropca/image-ropca-arthritis-robot-arthur-ultrasound-scan.jpg",
+      "site": "https://www.kuka.com/en-us/industries/solutions-database/2023/10/ropca-arthritis-roboter",
+      "caption": "ARTHUR robotic scanning workstation paired with a clinical ultrasound system"
+    },
+    {
+      "url": "https://www.kuka.com/-/media/kuka-corporate/images/industries/case-studies/ropca/text-image-ropca-arthritis-robot-ultrasound-probe.jpg",
+      "site": "https://www.kuka.com/en-us/industries/solutions-database/2023/10/ropca-arthritis-roboter",
+      "caption": "Mounting the ultrasound probe onto the KUKA LBR Med end-effector of ARTHUR"
+    },
+    {
+      "url": "https://www.kuka.com/-/media/kuka-corporate/images/industries/case-studies/ropca/text-image-ropca-arthritis-robot-hand-ultrasound.jpg",
+      "site": "https://www.kuka.com/en-us/industries/solutions-database/2023/10/ropca-arthritis-roboter",
+      "caption": "Close-up of ARTHUR's robotic ultrasound transducer scanning finger joints"
     }
   ],
   "tags": [
