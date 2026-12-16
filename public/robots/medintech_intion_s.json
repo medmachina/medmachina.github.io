@@ -1,0 +1,67 @@
+{
+  "id": "medintech_intion_s",
+  "name": "INTION S",
+  "categories": [
+    "Flexible & Endoluminal"
+  ],
+  "also_known_as": [
+    "INTION"
+  ],
+  "db_added": "2026-12-15",
+  "introduction_year": 2024,
+  "urls": [
+    {
+      "caption": "MedInTech Official Website",
+      "url": "https://medintech.co.kr/"
+    },
+    {
+      "caption": "GS MedTech Profile on MedInTech & INTION S",
+      "url": "https://www.gsmedtech.com/insights/article/medintech-raises-krw-338bn-series-c-to-move-ai-robotic-endoscopy-toward-treatment-and-surgery"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://api.gsmedtech.com/uploads/image-1795438127493-874665039.png",
+      "site": "https://www.gsmedtech.com/insights/article/medintech-raises-krw-338bn-series-c-to-move-ai-robotic-endoscopy-toward-treatment-and-surgery",
+      "caption": "MedInTech INTION S motorized flexible gastrointestinal endoscopy tower and handle"
+    },
+    {
+      "url": "https://cdn.imweb.me/thumbnail/20261113/7d6438f78cce2.png",
+      "site": "https://medintech.co.kr/",
+      "caption": "MedInTech INTION S motorized endoscope handpiece and articulating distal tip"
+    },
+    {
+      "url": "https://cdn.imweb.me/thumbnail/20261126/c6780aa0fe7b6.png",
+      "site": "http://en.medintech.co.kr/endoscopy",
+      "caption": "MedInTech INTION S robotic gastroscope and colonoscope handpieces"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Natural orifice",
+    "Mono endoscope",
+    "Handheld",
+    "Semi-autonomous"
+  ],
+  "usages": [
+    "Upper GI",
+    "Colorectal"
+  ],
+  "description": "INTION S is a motorized flexible gastrointestinal endoscopy platform developed by [MedInTech](/company/medintech). Replacing mechanical Bowden-wire control knobs with motorized distal tip actuation and electronic air, water, and suction controls, it reduces handle weight while assisting steering via integrated AI modules. Cleared by South Korea's MFDS, the system supports diagnostic and therapeutic upper and lower GI endoscopy alongside real-time lesion detection and classification software.",
+  "regulatory": [
+    {
+      "body": "MFDS",
+      "year": 2024,
+      "url": "https://www.gsmedtech.com/insights/article/medintech-raises-krw-338bn-series-c-to-move-ai-robotic-endoscopy-toward-treatment-and-surgery",
+      "last_verified": "2026-12-15"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "KR",
+      "year": 2024,
+      "url": "https://www.gsmedtech.com/insights/article/medintech-raises-krw-338bn-series-c-to-move-ai-robotic-endoscopy-toward-treatment-and-surgery",
+      "type": "clinical_trial"
+    }
+  ]
+}

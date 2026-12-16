@@ -1,0 +1,40 @@
+{
+  "id": "medintech",
+  "name": "MedInTech",
+  "country": "South Korea",
+  "location": {
+    "city": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
+  },
+  "founded_year": 2020,
+  "company_type": "Private",
+  "urls": [
+    {
+      "caption": "MedInTech Official Website",
+      "url": "https://medintech.co.kr/"
+    },
+    {
+      "caption": "GS MedTech Series C Profile",
+      "url": "https://www.gsmedtech.com/insights/article/medintech-raises-krw-338bn-series-c-to-move-ai-robotic-endoscopy-toward-treatment-and-surgery"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/medintechendoscopy/",
+  "opencorporates_url": "",
+  "robots": [
+    "medintech_intion_s"
+  ],
+  "subsidiaries": [
+    "MedInTech Inc."
+  ],
+  "description": "MedInTech Inc. is a South Korean medical robotics company founded in 2020 in Seoul by researchers from the Korea Electrotechnology Research Institute (KERI) and Seoul National University. The company develops motorized flexible gastrointestinal endoscopy systems and AI diagnostic software, led by its [INTION S](/robot/medintech_intion_s) robotic endoscope platform.",
+  "patents": {
+    "assignee_names": [
+      "MedInTech Inc.",
+      "주식회사 메디인테크"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22MedInTech%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22MedInTech%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}
