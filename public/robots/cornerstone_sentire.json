@@ -67,6 +67,12 @@
   ],
   "installations": [
     {
+      "country_code": "FR",
+      "year": 2026,
+      "url": "https://www.ircad.fr/ircad-welcomes-the-sentire-surgical-system/",
+      "type": "research"
+    },
+    {
       "country_code": "SG",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42892091/",
