@@ -16,7 +16,7 @@
             {{ item.name }}
             <span v-if="getCompanyForItem(item)" style="font-size:0.9em; color:var(--color-text-muted);">(<router-link :to="`/company/${getCompanyForItem(item).id}`" @click.stop>{{ getCompanyForItem(item).name }}</router-link>)</span>
           </h5>
-          <div class="mb-2">
+          <div class="mb-0">
             <span
               v-for="cat in (item.categories || [])"
               :key="cat"
@@ -63,8 +63,29 @@
               class="badge bg-info text-dark ms-1 status-pill"
               :title="item.lifecycle.note || 'In premarket development / clinical trials'"
             >Premarket</span>
+            <span
+              v-if="getCountryFlags(item).length"
+              class="flag-inline-spacer"
+              :style="{ width: `${getCountryFlags(item).length * 24 + 4}px` }"
+              aria-hidden="true"
+            ></span>
           </div>
 <!-- ...existing template code... -->
+        </div>
+        <div
+          v-if="getCountryFlags(item).length"
+          class="card-country-flags"
+        >
+          <img
+            v-for="flag in getCountryFlags(item)"
+            :key="flag.code"
+            :src="flag.flagUrl"
+            :alt="`${flag.name} flag`"
+            :title="flag.name"
+            class="country-flag-icon"
+            loading="lazy"
+            @error="$event.target.style.display = 'none'"
+          />
         </div>
       </div>
     </div>
@@ -76,6 +97,7 @@ import { useRouter } from 'vue-router';
 import { ref } from 'vue';
 import { getCategoryDescription, getTagDescription, getUsageDescription } from '../utils/tagDescriptions.js';
 import { getUnitsCategory, getUnitsDeployedTooltip } from '../utils/unitsDeployed.js';
+import { getCountriesFromString } from '../utils/countryCodes.js';
 
 const emit = defineEmits(['select-category']);
 
@@ -145,6 +167,11 @@ function getCompanyForItem(item) {
   return props.companies.find(c => c.robots && c.robots.includes(item.id));
 }
 
+function getCountryFlags(item) {
+  const company = getCompanyForItem(item);
+  return company?.country ? getCountriesFromString(company.country) : [];
+}
+
 
 function getUniqueRegulatory(item) {
   const regulatory = (typeof item === 'object' ? item?.regulatory : props.regulatoryData[item]) || props.regulatoryData[item?.id] || [];
@@ -168,6 +195,7 @@ function isRecentlyAdded(item) {
 
 <style scoped>
 .card-clickable {
+  position: relative;
   cursor: pointer;
   transition: box-shadow 0.2s;
   background-color: var(--color-background-soft);
@@ -208,5 +236,32 @@ function isRecentlyAdded(item) {
   border-radius: 1rem;
   font-weight: 500;
   vertical-align: middle;
+}
+.card-country-flags {
+  position: absolute;
+  right: 10px;
+  bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  pointer-events: auto;
+}
+.flag-inline-spacer {
+  display: inline-block;
+  height: 15px;
+  vertical-align: middle;
+  pointer-events: none;
+}
+.country-flag-icon {
+  width: 20px;
+  height: 15px;
+  border-radius: 2px;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.28);
+  opacity: 0.9;
+  transition: opacity 0.15s ease;
+}
+.card-clickable:hover .country-flag-icon {
+  opacity: 1;
 }
 </style>

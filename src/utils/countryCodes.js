@@ -200,3 +200,38 @@ export function getMicrostateCoords(code) {
   const entry = ISO_COUNTRIES[(code || '').toUpperCase()];
   return entry?.microCoords || null;
 }
+
+const COUNTRY_NAME_TO_ALPHA2 = (() => {
+  const map = new Map();
+  for (const [code, entry] of Object.entries(ISO_COUNTRIES)) {
+    map.set(entry.name.toLowerCase(), code);
+  }
+  map.set('usa', 'US');
+  map.set('uk', 'GB');
+  map.set('czech republic', 'CZ');
+  map.set('south korea', 'KR');
+  map.set('korea', 'KR');
+  return map;
+})();
+
+export function getCountriesFromString(countryStr) {
+  if (!countryStr || typeof countryStr !== 'string') return [];
+  const seen = new Set();
+  const result = [];
+  for (const part of countryStr.split('/')) {
+    const trimmed = part.trim();
+    if (!trimmed) continue;
+    const upper = trimmed.toUpperCase();
+    const code = ISO_COUNTRIES[upper]
+      ? upper
+      : COUNTRY_NAME_TO_ALPHA2.get(trimmed.toLowerCase());
+    if (!code || seen.has(code)) continue;
+    seen.add(code);
+    result.push({
+      code,
+      name: ISO_COUNTRIES[code].name,
+      flagUrl: `https://cdn.jsdelivr.net/npm/flag-icons@7.3.2/flags/4x3/${code.toLowerCase()}.svg`
+    });
+  }
+  return result;
+}
