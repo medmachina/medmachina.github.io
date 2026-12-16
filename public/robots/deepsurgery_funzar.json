@@ -1,0 +1,59 @@
+{
+  "id": "deepsurgery_funzar",
+  "name": "FUNZAR",
+  "categories": [
+    "Microsurgery & Ophthalmic"
+  ],
+  "db_added": "2026-12-15",
+  "introduction_year": 2025,
+  "urls": [
+    {
+      "caption": "VCBeat Report on DeepSurgery Series B & FUNZAR",
+      "url": "https://www.vcbeathealth.com/article/63780"
+    },
+    {
+      "caption": "PR Newswire Asia Feature on FUNZAR Microsurgical Robot",
+      "url": "https://www.prnasia.com/story/506612-1.shtml"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://cdn.vcbeat.top/upload/image/08/10/15/16/1792052198661373.png",
+      "site": "https://www.vcbeathealth.com/article/63780",
+      "caption": "DeepSurgery FUNZAR modular dual-arm microsurgical robot and 3D visualization display during clinical surgery"
+    },
+    {
+      "url": "https://mma.prnasia.com/media2/2792844/Image2.jpg?p=publish",
+      "site": "https://www.prnasia.com/story/506612-1.shtml",
+      "caption": "DeepSurgery FUNZAR undraped dual-arm manipulators and 3D digital visualization console"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Open surgery",
+    "2 instruments",
+    "Stereo display",
+    "Open console",
+    "Mechanical manipulation"
+  ],
+  "usages": [
+    "Microsurgery",
+    "Neurological",
+    "Eye"
+  ],
+  "description": "FUNZAR is a modular teleoperated microsurgical robotic system developed by [DeepSurgery](/company/deepsurgery). It combines dual-arm multi-axis manipulators with an integrated 3D digital microscope display and motion-scaled hand controllers for tremor-filtered open microsurgery. Undergoing clinical trials in China, the platform targets microsurgical vascular and lymphatic anastomosis, reconstructive microsurgery, neurosurgery, and ophthalmic procedures.",
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Entered NMPA innovation review channel and clinical trials across multiple microsurgical indications.",
+    "source_url": "https://www.vcbeathealth.com/article/63780"
+  },
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2025,
+      "url": "https://www.prnasia.com/story/506612-1.shtml",
+      "type": "clinical_trial"
+    }
+  ]
+}

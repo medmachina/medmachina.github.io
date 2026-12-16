@@ -1,0 +1,40 @@
+{
+  "id": "deepsurgery",
+  "name": "DeepSurgery",
+  "country": "China",
+  "location": {
+    "city": "Guangzhou",
+    "lat": 22.8017,
+    "lng": 113.525
+  },
+  "founded_year": 2023,
+  "company_type": "Private",
+  "urls": [
+    {
+      "caption": "VCBeat Series B Financing Report",
+      "url": "https://www.vcbeathealth.com/article/63780"
+    },
+    {
+      "caption": "PR Newswire Asia Feature on FUNZAR",
+      "url": "https://www.prnasia.com/story/506612-1.shtml"
+    }
+  ],
+  "linkedin_url": "",
+  "opencorporates_url": "",
+  "robots": [
+    "deepsurgery_funzar"
+  ],
+  "subsidiaries": [
+    "Guangzhou Depth Medical Device Technology Co., Ltd."
+  ],
+  "description": "Guangzhou Depth Medical Device Technology Co., Ltd. (DeepSurgery) is a Chinese medical robotics company founded in March 2023 in Nansha District, Guangzhou. The company develops the [FUNZAR](/robot/deepsurgery_funzar) modular dual-arm microsurgical robotic system for vascular anastomosis, reconstructive microsurgery, neurosurgery, and ophthalmology.",
+  "patents": {
+    "assignee_names": [
+      "广州深度医疗器械科技有限公司",
+      "Guangzhou Depth Medical Device Technology Co., Ltd."
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22%E5%B9%BF%E5%B7%9E%E6%B7%B1%E5%BA%A6%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22%E5%B9%BF%E5%B7%9E%E6%B7%B1%E5%BA%A6%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}
