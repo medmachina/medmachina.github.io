@@ -1,0 +1,40 @@
+{
+  "id": "polarity_surgical",
+  "name": "Polarity Surgical",
+  "country": "United States",
+  "location": {
+    "city": "Menlo Park, CA",
+    "lat": 37.4529,
+    "lng": -122.1817
+  },
+  "founded_year": 2021,
+  "company_type": "Private",
+  "urls": [
+    {
+      "caption": "Polarity Surgical Official Website",
+      "url": "https://www.polaritysurgical.com/"
+    },
+    {
+      "caption": "Business Wire: Polarity Surgical $10.5M Seed Round",
+      "url": "https://www.businesswire.com/news/home/20261215656727/en/Polarity-Surgical-Closes-Funding-Round-to-Transform-Early-Cancer-Intervention"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/polarity-surgical/",
+  "opencorporates_url": "",
+  "robots": [
+    "polarity_reachmr"
+  ],
+  "subsidiaries": [
+    "Polarity Surgical, Inc."
+  ],
+  "description": "Polarity Surgical, Inc. (formerly Medical Device Corner) is a medical robotics company founded in 2021 in Menlo Park, California, based on doctoral research at Stanford University. The company develops the [ReachMR](/robot/polarity_reachmr) hydraulic teleoperated robotic system for percutaneous biopsy and ablation inside live MRI scanners.",
+  "patents": {
+    "assignee_names": [
+      "Polarity Surgical, Inc.",
+      "Polarity Surgical"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Polarity+Surgical%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Polarity%20Surgical%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-15"
+}

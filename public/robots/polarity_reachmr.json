@@ -1,0 +1,63 @@
+{
+  "id": "polarity_reachmr",
+  "name": "ReachMR",
+  "categories": [
+    "Percutaneous, Diagnostic & Radiosurgery"
+  ],
+  "db_added": "2026-12-15",
+  "introduction_year": 2026,
+  "urls": [
+    {
+      "caption": "Polarity Surgical Official Website",
+      "url": "https://www.polaritysurgical.com/"
+    },
+    {
+      "caption": "Business Wire: Polarity Surgical Seed Funding",
+      "url": "https://www.businesswire.com/news/home/20261215656727/en/Polarity-Surgical-Closes-Funding-Round-to-Transform-Early-Cancer-Intervention"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://cdn.prod.website-files.com/6aee142e0348523f93d2db93/6afe1d34536235cfcb4e09b9_overall%20system%2C%20no%20BG.webp",
+      "site": "https://www.polaritysurgical.com/",
+      "caption": "Polarity Surgical ReachMR hydraulic in-bore MRI teleoperation system"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6aee142e0348523f93d2db93/6af617df23062eca38e08836_boom-hoop-structure-no-BG.webp",
+      "site": "https://www.polaritysurgical.com/",
+      "caption": "ReachMR MRI table-mounted boom and bore hoop frame positioning the in-bore manipulator"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6aee142e0348523f93d2db93/6af617dfb3fa73580753e505_output-mechanism-no-BG.webp",
+      "site": "https://www.polaritysurgical.com/",
+      "caption": "Close-up of the ReachMR non-ferromagnetic hydraulic needle-steering output mechanism"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6aee142e0348523f93d2db93/6af617dfd466f2afec3848f3_b40ba07a9348e2b93ff191d27ccf569f_storage-mode-no-BG.webp",
+      "site": "https://www.polaritysurgical.com/",
+      "caption": "ReachMR operator console cart and stowed in-bore boom, hoop, and manipulator"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/6aee142e0348523f93d2db93/6af617df84f5f3348a268c87_input-cart-no-BG.webp",
+      "site": "https://www.polaritysurgical.com/",
+      "caption": "Cutaway of the ReachMR operator console cart showing the hydrostatic transmission routing"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Table-mounted",
+    "Biopsy",
+    "Open console"
+  ],
+  "usages": [
+    "Abdominal",
+    "Prostate"
+  ],
+  "description": "ReachMR is an MRI-compatible teleoperated interventional robot developed by [Polarity Surgical](/company/polarity_surgical) for percutaneous needle guidance inside an active MRI bore. Using non-ferromagnetic hydraulic actuation mounted to the MRI table and linked to a remote operator console, it allows clinicians to steer biopsy and ablation instruments under live magnetic resonance imaging. Target indications include soft-tissue lesions in the liver, kidney, prostate, and breast.",
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Premarket development supported by a $10.5M seed round announced in December 2026.",
+    "source_url": "https://www.businesswire.com/news/home/20261215656727/en/Polarity-Surgical-Closes-Funding-Round-to-Transform-Early-Cancer-Intervention"
+  }
+}
