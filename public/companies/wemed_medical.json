@@ -1,0 +1,38 @@
+{
+  "id": "wemed_medical",
+  "name": "Beijing WeMed Medical Technology",
+  "country": "China",
+  "location": {
+    "city": "Beijing",
+    "lat": 39.7955,
+    "lng": 116.5063
+  },
+  "founded_year": 2014,
+  "db_added": "2026-12-15",
+  "description": "Beijing WeMed Medical Technology Co., Ltd. is a Chinese medical device company founded in 2014 in Beijing that develops digital subtraction angiography (DSA) systems, mobile C-arm X-ray equipment, and vascular interventional robotics. Its flagship endovascular platform, the [ETcath200](/robot/wemed_etcath200), received NMPA Class III approval in March 2025 for robot-assisted percutaneous coronary intervention.",
+  "linkedin_url": "https://www.linkedin.com/company/beijing-wemed-medical-equipment-co-ltd/",
+  "opencorporates_url": "",
+  "urls": [
+    {
+      "caption": "Official Website",
+      "url": "https://www.wemedmedical.com/"
+    },
+    {
+      "caption": "About Us",
+      "url": "https://www.wemedmedical.com/about-us"
+    },
+    {
+      "caption": "Contact & Headquarters",
+      "url": "https://www.wemedmedical.com/contact-us"
+    }
+  ],
+  "status": {
+    "state": "active"
+  },
+  "robots": [
+    "wemed_etcath200"
+  ],
+  "subsidiaries": [
+    "Beijing WeMed Medical Equipment Co., Ltd."
+  ]
+}

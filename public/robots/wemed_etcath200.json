@@ -1,0 +1,109 @@
+{
+  "id": "wemed_etcath200",
+  "name": "ETcath200",
+  "categories": [
+    "Endovascular & Catheter"
+  ],
+  "also_known_as": [
+    "ETcath",
+    "ETcath 200"
+  ],
+  "introduction_year": 2022,
+  "db_added": "2026-12-15",
+  "description": "The ETcath200 is a teleoperated endovascular robotic system developed by [Beijing WeMed Medical Technology](/company/wemed_medical) for percutaneous coronary intervention and peripheral vascular procedures. Table-mounted dual robotic arms with disposable sterile cassettes advance, retract, and rotate guidewires, guiding catheters, balloons, and stents under fluoroscopic guidance from a radiation-shielded remote workstation equipped with joysticks, rollers, and visual guidewire resistance feedback. The system integrates with WeMed's digital subtraction angiography imaging equipment and received China NMPA approval for coronary intervention in March 2025.",
+  "urls": [
+    {
+      "caption": "WeMed Medical Robotic PCI System Page",
+      "url": "https://www.wemedmedical.com/medical-robots/pci-robot/robotic-pci-system.html"
+    },
+    {
+      "caption": "NMPA Approval Announcement (2025)",
+      "url": "https://www.wemedmedical.com/news/china-approves-first-homegrown-coronary-interv-85140567.html"
+    },
+    {
+      "caption": "ETcath 200 Complex Interventions News (2026)",
+      "url": "https://www.wemedmedical.com/news/etcath-200-reliable-outcomes-in-complex-inter-85578976.html"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.wemedmedical.com/uploads/34821/news/20250630155036ac9fc.jpg",
+      "site": "https://www.wemedmedical.com/news/china-approves-first-homegrown-coronary-interv-85140567.html",
+      "caption": "Integrated ETcath200 table-mounted dual robotic arms with WeMed DSA angiography system"
+    },
+    {
+      "url": "https://www.wemedmedical.com/uploads/34821/news/202607071711443e82f.png",
+      "site": "https://www.wemedmedical.com/news/etcath-200-reliable-outcomes-in-complex-inter-85578976.html",
+      "caption": "ETcath200 bedside drive unit with sterile cassette, remote joystick console, and angiographic display"
+    },
+    {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/73b9/13043798/6b5812437716/CCD-107-1393-g001.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13043798/",
+      "caption": "ETcath200 catheterization laboratory configuration and radiation-shielded operator workstation"
+    },
+    {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/07cb/9618848/2d0bd0448de5/jgc-19-10-743-1.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9618848/",
+      "caption": "Table-mounted robotic drive arm with disposable cassette and operator control unit"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Teleoperated",
+    "Open console",
+    "Table-mounted",
+    "X-Ray"
+  ],
+  "usages": [
+    "Endovascular",
+    "Cardiovascular"
+  ],
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2025,
+      "url": "https://www.wemedmedical.com/news/china-approves-first-homegrown-coronary-interv-85140567.html",
+      "last_verified": "2026-12-15"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2022,
+      "type": "clinical_trial",
+      "url": "https://doi.org/10.11909/j.issn.1671-5411.2022.10.002"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Feasibility and Safety of the ETcath200 Robotic PCI System for Complex Coronary Lesions: A Prospective Single-Center Study",
+      "url": "https://doi.org/10.1002/ccd.70488",
+      "year": 2026,
+      "journal": "Catheterization and Cardiovascular Interventions",
+      "doi": "10.1002/ccd.70488",
+      "pmid": "41601409"
+    },
+    {
+      "title": "Robot-assisted percutaneous coronary intervention: a prospective, multicenter, randomized controlled, non-inferiority clinical trial",
+      "url": "https://doi.org/10.26599/1671-5411.2025.08.008",
+      "year": 2025,
+      "journal": "Journal of Geriatric Cardiology",
+      "doi": "10.26599/1671-5411.2025.08.008",
+      "pmid": "40919347"
+    },
+    {
+      "title": "First-in-human evaluation of an independently developed Chinese robot-assisted system for percutaneous coronary intervention",
+      "url": "https://doi.org/10.11909/j.issn.1671-5411.2022.10.002",
+      "year": 2022,
+      "journal": "Journal of Geriatric Cardiology",
+      "doi": "10.11909/j.issn.1671-5411.2022.10.002",
+      "pmid": "36338278"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Received China NMPA Class III approval for coronary intervention in March 2025.",
+    "source_url": "https://www.wemedmedical.com/news/china-approves-first-homegrown-coronary-interv-85140567.html"
+  }
+}

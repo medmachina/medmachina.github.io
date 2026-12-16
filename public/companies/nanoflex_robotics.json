@@ -1,0 +1,35 @@
+{
+  "id": "nanoflex_robotics",
+  "name": "Nanoflex Robotics",
+  "country": "Switzerland",
+  "location": {
+    "city": "Opfikon",
+    "lat": 47.4328,
+    "lng": 8.5637
+  },
+  "founded_year": 2021,
+  "db_added": "2026-12-15",
+  "description": "Nanoflex Robotics AG is a Swiss medical device company spun out of ETH Zurich in 2021 and headquartered in Opfikon (Glattbrugg), Switzerland. The company develops the [Nanoflex Remote Intervention System](/robot/nanoflex_ris), a mobile magnetic navigation platform for local and teleoperated endovascular procedures such as acute ischemic stroke mechanical thrombectomy.",
+  "linkedin_url": "https://www.linkedin.com/company/nanoflex-robotics/",
+  "opencorporates_url": "",
+  "urls": [
+    {
+      "caption": "Official Website",
+      "url": "https://nanoflexrobotics.com/"
+    },
+    {
+      "caption": "About Us",
+      "url": "https://nanoflexrobotics.com/about-us/"
+    },
+    {
+      "caption": "Contact & Headquarters",
+      "url": "https://nanoflexrobotics.com/contact/"
+    }
+  ],
+  "status": {
+    "state": "active"
+  },
+  "robots": [
+    "nanoflex_ris"
+  ]
+}

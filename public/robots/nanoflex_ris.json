@@ -1,0 +1,82 @@
+{
+  "id": "nanoflex_ris",
+  "name": "Nanoflex Remote Intervention System",
+  "categories": [
+    "Endovascular & Catheter"
+  ],
+  "also_known_as": [
+    "Nanoflex RIS",
+    "Remote Intervention System (RIS)",
+    "Nanoflex Telerobotic Endovascular System"
+  ],
+  "introduction_year": 2024,
+  "db_added": "2026-12-15",
+  "description": "The Nanoflex Remote Intervention System (RIS) is a premarket magnetic endovascular robotic platform developed by [Nanoflex Robotics](/company/nanoflex_robotics) for neurovascular and cardiovascular interventions, with an initial target indication of acute ischemic stroke mechanical thrombectomy. A compact, mobile bedside electromagnetic field generator bends and steers ultra-flexible, magnet-tipped guidewires and microcatheters under fluoroscopic and camera guidance without requiring rigid mechanical pull-wires. Physicians control the device either from a local console or remotely over a network connection, as demonstrated in preclinical hospital-to-hospital and transatlantic teleoperated thrombectomy studies.",
+  "urls": [
+    {
+      "caption": "Nanoflex Robotics Technology Page",
+      "url": "https://nanoflexrobotics.com/our-technology/"
+    },
+    {
+      "caption": "Jacobs Institute Installation Press Release (2024)",
+      "url": "https://nanoflexrobotics.com/wp-content/uploads/2024/03/2024-03-06-Nanoflex-Robotics-Installs-First-RIS_FINAL.pdf"
+    },
+    {
+      "caption": "Transatlantic Remote Preclinical Thrombectomy Study (2025)",
+      "url": "https://nanoflexrobotics.com/nanoflex-robotics-conducts-first-transatlantic-remote-animal-thrombectomy-study/"
+    },
+    {
+      "caption": "EIC Accelerator Funding Announcement (2026)",
+      "url": "https://nanoflexrobotics.com/nanoflex-robotics-awarded-e12-5-million-from-the-eic-accelerator/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://nanoflexrobotics.com/wp-content/uploads/2024/04/Technology_Nanofelx.jpg",
+      "site": "https://nanoflexrobotics.com/our-technology/",
+      "caption": "Magnetically steered flexible endovascular device navigating a cerebral vascular phantom"
+    },
+    {
+      "url": "https://nanoflexrobotics.com/wp-content/uploads/2024/03/Menu_tech.jpg",
+      "site": "https://nanoflexrobotics.com/our-technology/",
+      "caption": "Compact three-coil electromagnetic field generator positioned adjacent to a fluoroscopy C-arm"
+    },
+    {
+      "url": "https://nanoflexrobotics.com/wp-content/uploads/2024/04/About_Nanofelx.png",
+      "site": "https://nanoflexrobotics.com/about-us/",
+      "caption": "Illustration of magnetic field lines steering a segmented magnetic microcatheter in cerebral vessels"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Open console",
+    "Electromagnetic navigation",
+    "X-Ray"
+  ],
+  "usages": [
+    "Endovascular",
+    "Neurovascular",
+    "Cardiovascular"
+  ],
+  "regulatory": [],
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2024,
+      "type": "research",
+      "url": "https://nanoflexrobotics.com/wp-content/uploads/2024/03/2024-03-06-Nanoflex-Robotics-Installs-First-RIS_FINAL.pdf"
+    },
+    {
+      "country_code": "CH",
+      "year": 2025,
+      "type": "research",
+      "url": "https://nanoflexrobotics.com/nanoflex-robotics-conducts-first-transatlantic-remote-animal-thrombectomy-study/"
+    }
+  ],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2025,
+    "note": "Investigational system undergoing preclinical testing at The Jacobs Institute and Swiss university hospitals; not yet FDA-cleared or CE-marked.",
+    "source_url": "https://nanoflexrobotics.com/nanoflex-robotics-conducts-first-transatlantic-remote-animal-thrombectomy-study/"
+  }
+}
