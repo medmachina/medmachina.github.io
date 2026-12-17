@@ -92,5 +92,11 @@
   "units_deployed": {
     "count": 150,
     "source_url": "https://www.neocis.com/products-and-services/yomi-robot/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2016,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2016).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K161399"
   }
 }

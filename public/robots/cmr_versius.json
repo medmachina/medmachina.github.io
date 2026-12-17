@@ -73,6 +73,13 @@
       "year": 2026,
       "product_code": "",
       "panel": ""
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261252",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "SCV",
+      "panel": "SU"
     }
   ],
   "installations": [
@@ -229,5 +236,11 @@
   "units_deployed": {
     "count": 250,
     "source_url": "https://cmrsurgical.com/versius"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include UKCA (2026), FDA 510k (2026), FDA denovo (2024).",
+    "source_url": "https://www.medtechdive.com/news/cmr-surgical-versius-pediatric-ce-ukca-mark/"
   }
 }

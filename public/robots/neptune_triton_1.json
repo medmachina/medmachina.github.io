@@ -53,5 +53,11 @@
       "doi": "10.1016/S0016-5107(26)06679-4"
     }
   ],
-  "db_added": "2026-09-18"
+  "db_added": "2026-09-18",
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260503"
+  }
 }

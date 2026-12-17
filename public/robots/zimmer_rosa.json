@@ -232,6 +232,13 @@
       "year": 2014,
       "product_code": "",
       "panel": ""
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260582",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "OLO",
+      "panel": "OR"
     }
   ],
   "installations": [
@@ -400,5 +407,11 @@
   "units_deployed": {
     "count": 1400,
     "source_url": "https://www.zimmerbiomet.com/en/products-and-solutions/rosa-robotics.html"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), CE (2014).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260582"
   }
 }

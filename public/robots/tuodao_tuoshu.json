@@ -54,5 +54,11 @@
       "year": 2023,
       "url": "https://www.tuodaomedical.com/product-4"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2023,
+    "note": "Actively commercialized; regulatory clearances include NMPA (2023).",
+    "source_url": "https://www.tuodaomedical.com/product-4"
+  }
 }

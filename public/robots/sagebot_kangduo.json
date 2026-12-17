@@ -139,5 +139,11 @@
   "units_deployed": {
     "count": 80,
     "source_url": "http://sagebot-medical.com/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include CE (2026), NMPA (2024).",
+    "source_url": "https://kangduo.eu/aktualnosci/kangduo-w-lodzi"
   }
 }

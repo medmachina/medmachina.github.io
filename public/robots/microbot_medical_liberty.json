@@ -75,5 +75,13 @@
     "year": 2026,
     "note": "Cleared by the US FDA in September 2025 (K243789); Full Market Release initiated in April 2026.",
     "source_url": "https://www.therobotreport.com/microbot-medical-secures-fda-clearance-for-endovascular-surgical-robot/"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2025,
+      "url": "https://ir.microbotmedical.com/news-releases/news-release-details/microbot-medical-continues-its-2025-momentum-announces-key-2026",
+      "type": "commercial"
+    }
+  ]
 }

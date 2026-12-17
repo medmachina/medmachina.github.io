@@ -165,5 +165,11 @@
   "units_deployed": {
     "count": 750,
     "source_url": "https://www.intuitive.com/en-us/products-and-services/ion"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2025).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252045"
   }
 }

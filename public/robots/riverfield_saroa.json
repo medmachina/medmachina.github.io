@@ -92,5 +92,11 @@
       "doi": "10.1111/ases.70129"
     }
   ],
-  "db_added": "2026-09-18"
+  "db_added": "2026-09-18",
+  "lifecycle": {
+    "status": "active",
+    "year": 2023,
+    "note": "Actively commercialized; regulatory clearances include Japan PMDA (2023).",
+    "source_url": "https://www.info.pmda.go.jp/ysearch/html/menu_tenpu_base.html"
+  }
 }

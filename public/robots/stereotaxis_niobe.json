@@ -169,5 +169,11 @@
       "pmid": "18307222"
     }
   ],
-  "db_added": "2026-11-15"
+  "db_added": "2026-11-15",
+  "lifecycle": {
+    "status": "discontinued",
+    "year": 2020,
+    "note": "Prior-generation Robotic Magnetic Navigation system superseded by the Genesis RMN (2020) and GenesisX RMN (2025) platforms; existing hospital installations remain in service.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1289340/000149315225010352/form10-k.htm"
+  }
 }

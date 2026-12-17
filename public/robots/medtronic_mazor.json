@@ -239,5 +239,11 @@
     "count": 450,
     "source_url": "https://news.medtronic.com/"
   },
-  "introduction_year": 2016
+  "introduction_year": 2016,
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2025), CE (2017).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251316"
+  }
 }

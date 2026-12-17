@@ -59,6 +59,20 @@
       "year": 2024,
       "product_code": "",
       "panel": ""
+    },
+    {
+      "url": "https://www.medbotsurgical.com/en/news/295.html",
+      "body": "CE MDR",
+      "year": 2026,
+      "product_code": "",
+      "panel": ""
+    },
+    {
+      "url": "https://microport.com/news/toumai-surgical-robotic-system-receives-eu-ce-mdr-certification-for-robot-assisted-telesurgery",
+      "body": "CE MDR",
+      "year": 2026,
+      "product_code": "",
+      "panel": ""
     }
   ],
   "installations": [
@@ -140,5 +154,11 @@
   "units_deployed": {
     "count": 120,
     "source_url": "http://www.medbotsurgical.com/en/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include CE MDR (2026), CE (2024).",
+    "source_url": "https://www.medbotsurgical.com/en/news/295.html"
   }
 }

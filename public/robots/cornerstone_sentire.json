@@ -93,5 +93,11 @@
   "units_deployed": {
     "count": 15,
     "source_url": "https://www.cs-robotics.com/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include CE (2026).",
+    "source_url": "https://en.csrbtx.com/news/"
   }
 }

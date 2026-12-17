@@ -168,5 +168,11 @@
   "units_deployed": {
     "count": 75,
     "source_url": "https://www.medicaroid.com"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include CE MDR (2026).",
+    "source_url": "https://www.medicaroid.com/en/release/2026/0709.html"
   }
 }

@@ -436,5 +436,11 @@
       "pmid": "21300474",
       "citations": 301
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2017,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2017).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K170788"
+  }
 }

@@ -73,5 +73,14 @@
     "year": 2026,
     "note": "Unveiled and launched in India in December 2026.",
     "source_url": "https://www.biospectrumindia.com/news/93/28936/india-takes-its-next-step-towards-democratising-robotic-surgery-with-merils-mizzo-orion-launch.html"
-  }
+  },
+  "regulatory": [
+    {
+      "url": "https://themedtechpulse.in/meril-mizzo-orion-launch-india-surgical-robotics/",
+      "body": "CDSCO",
+      "year": 2026,
+      "product_code": "",
+      "panel": ""
+    }
+  ]
 }

@@ -70,10 +70,16 @@
       "panel": "RA"
     },
     {
+      "url": "https://www.fiercebiotech.com/medtech/fda-clears-quantum-surgicals-liver-cancer-focused-ablation-robot",
+      "body": "CE",
+      "year": 2021
+    },
+    {
       "url": "https://www.quantumsurgical.com/news/quantum-surgical-obtains-ce-mark-approval-to-treat-patients-with-bone-tumors-and-lesions-using-its-epione-r-robot-7lvrr",
       "body": "CE",
-      "year": 2021,
-      "last_verified": "2026-12-06"
+      "year": 2025,
+      "product_code": "",
+      "panel": ""
     }
   ],
   "publications": [
@@ -101,5 +107,13 @@
     "year": 2021,
     "note": "CE marked in September 2021 and FDA 510(k) cleared in February 2022 for CT-guided percutaneous tumor ablation.",
     "source_url": "https://www.fiercebiotech.com/medtech/fda-clears-quantum-surgicals-liver-cancer-focused-ablation-robot"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "FR",
+      "year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36127519/",
+      "type": "commercial"
+    }
+  ]
 }

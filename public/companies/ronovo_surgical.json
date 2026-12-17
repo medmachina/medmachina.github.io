@@ -11,6 +11,10 @@
     {
       "caption": "Ronovo Surgical",
       "url": "https://www.ronovosurgical.com"
+    },
+    {
+      "caption": "Series D & J&J China Collaboration (Business Wire, Sep 2025)",
+      "url": "https://www.businesswire.com/news/home/20250905166572/en/Ronovo-Surgical-Closes-Series-D-Financing"
     }
   ],
   "linkedin_url": "https://www.linkedin.com/company/ronovo-surgical/",
@@ -18,7 +22,7 @@
   "robots": [
     "ronovo_carina"
   ],
-  "description": "Ronovo Surgical is a surgical robotics company founded in 2019 in Shanghai and Hangzhou, China. The company develops the [Carina](/robot/ronovo_carina) modular multiport teleoperated laparoscopic surgical platform featuring independent mobile robotic arm carts.",
+  "description": "Ronovo Surgical is a surgical robotics company founded in 2019 in Shanghai and Hangzhou, China. The company develops the [Carina](/robot/ronovo_carina) modular multiport teleoperated laparoscopic surgical platform featuring independent mobile robotic arm carts. In September 2025, Ronovo Surgical closed a $67 million Series D financing led by JJDC alongside a targeted China commercialization collaboration with [Johnson & Johnson MedTech](/company/johnson_johnson_medtech).",
   "employee_count": "100-500",
   "patents": {
     "assignee_names": [

@@ -119,5 +119,11 @@
   "units_deployed": {
     "count": 350,
     "source_url": "http://www.livsmed.com/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2024,
+    "note": "Actively commercialized; regulatory clearances include FDA (2024), CE (2019), MFDS (2018).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240657"
   }
 }

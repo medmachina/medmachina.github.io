@@ -66,5 +66,13 @@
     "year": 2026,
     "note": "Granted FDA De Novo marketing authorization (DEN250054) on October 30, 2026 for endoscopic bladder lesion resection.",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/denovo.cfm?ID=DEN250054"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "HK",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41276423/",
+      "type": "clinical_trial"
+    }
+  ]
 }

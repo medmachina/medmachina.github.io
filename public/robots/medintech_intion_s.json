@@ -63,5 +63,11 @@
       "url": "https://www.gsmedtech.com/insights/article/medintech-raises-krw-338bn-series-c-to-move-ai-robotic-endoscopy-toward-treatment-and-surgery",
       "type": "clinical_trial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2024,
+    "note": "Actively commercialized; regulatory clearances include MFDS (2024).",
+    "source_url": "https://www.gsmedtech.com/insights/article/medintech-raises-krw-338bn-series-c-to-move-ai-robotic-endoscopy-toward-treatment-and-surgery"
+  }
 }

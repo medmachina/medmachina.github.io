@@ -121,6 +121,41 @@
       "year": 2025,
       "product_code": "",
       "panel": ""
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251739",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "NAY",
+      "panel": "SU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261824",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "NAY",
+      "panel": "SU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261823",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "NAY",
+      "panel": "SU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262455",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "GCJ",
+      "panel": "SU"
+    },
+    {
+      "url": "https://www.intuitive.com/en-gb/about-us/newsroom/da-vinci-5-receives-ce-mark-for-cardiac-procedures",
+      "body": "CE",
+      "year": 2026,
+      "product_code": "",
+      "panel": ""
     }
   ],
   "installations": [
@@ -208,5 +243,11 @@
   "units_deployed": {
     "count": 350,
     "source_url": "https://www.intuitive.com/en-us/products-and-services/da-vinci"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), CE (2026).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251739"
   }
 }

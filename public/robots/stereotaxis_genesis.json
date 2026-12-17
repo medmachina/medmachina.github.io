@@ -102,5 +102,11 @@
       "pmid": "40555971"
     }
   ],
-  "db_added": "2026-11-15"
+  "db_added": "2026-11-15",
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), FDA (2025), CE (2024).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262744"
+  }
 }

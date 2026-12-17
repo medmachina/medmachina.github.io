@@ -85,5 +85,11 @@
       "pmid": "36602883"
     }
   ],
-  "db_added": "2026-09-18"
+  "db_added": "2026-09-18",
+  "lifecycle": {
+    "status": "active",
+    "year": 2019,
+    "note": "Actively commercialized; regulatory clearances include CE (2019).",
+    "source_url": "https://www.robocath.com"
+  }
 }

@@ -70,6 +70,20 @@
       "year": 2021,
       "product_code": "",
       "panel": ""
+    },
+    {
+      "url": "https://www.curexo.com/eng/newsroom/01/v/691/",
+      "body": "PMDA",
+      "year": 2025,
+      "product_code": "",
+      "panel": ""
+    },
+    {
+      "url": "https://www.curexo.com/eng/newsroom/01/v/691/",
+      "body": "CE MDR",
+      "year": 2026,
+      "product_code": "",
+      "panel": ""
     }
   ],
   "installations": [
@@ -163,5 +177,11 @@
   "units_deployed": {
     "count": 110,
     "source_url": "https://www.curexo.com/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), CE MDR (2026), PMDA (2025).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252037"
   }
 }

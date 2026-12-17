@@ -70,5 +70,11 @@
   "units_deployed": {
     "count": 60,
     "source_url": "https://www.noahmed.com/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2023,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2023).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223144"
   }
 }

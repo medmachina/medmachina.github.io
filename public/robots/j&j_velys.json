@@ -77,6 +77,13 @@
       "year": 2023,
       "product_code": "",
       "panel": ""
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260480",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "OLO",
+      "panel": "OR"
     }
   ],
   "installations": [
@@ -133,6 +140,12 @@
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42665848/",
       "type": "commercial"
+    },
+    {
+      "country_code": "GB",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149813/",
+      "type": "commercial"
     }
   ],
   "publications": [
@@ -181,5 +194,11 @@
       "pmid": "38866046",
       "citations": 10
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), CE (2023).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260480"
+  }
 }

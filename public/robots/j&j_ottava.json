@@ -97,5 +97,13 @@
     "year": 2026,
     "note": "Granted FDA De Novo marketing authorization (DEN250068) in July 2026 for robotic-assisted general surgical procedures in the upper abdomen.",
     "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-receives-fda-market-authorization-in-the-u-s-for-its-ottava-robotic-surgical-system"
-  }
+  },
+  "installations": [
+    {
+      "country_code": "US",
+      "year": 2026,
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-first-commercial-installation-of-the-ottava-robotic-surgical-system-at-memorial-hermann-health-system",
+      "type": "commercial"
+    }
+  ]
 }

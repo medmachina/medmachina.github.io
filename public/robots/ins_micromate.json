@@ -84,5 +84,11 @@
       "pmid": "42120532",
       "citations": 0
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2023,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2023), CE mark.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K230130"
+  }
 }

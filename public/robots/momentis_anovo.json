@@ -90,6 +90,13 @@
       "year": 2025,
       "product_code": "QNM",
       "panel": "SU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260804",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "SCV",
+      "panel": "SU"
     }
   ],
   "installations": [
@@ -103,5 +110,11 @@
   "units_deployed": {
     "count": 20,
     "source_url": "https://www.momentissurgical.com"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260804"
   }
 }

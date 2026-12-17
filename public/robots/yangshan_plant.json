@@ -72,5 +72,11 @@
       "url": "https://www.cs.com.cn/ssgs/gsxw/202602/t20260227_6538753.html",
       "type": "commercial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include NMPA (2026).",
+    "source_url": "https://www.cs.com.cn/ssgs/gsxw/202602/t20260227_6538753.html"
+  }
 }

@@ -62,5 +62,11 @@
   "units_deployed": {
     "count": 12,
     "source_url": "https://microsure.nl/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include CE (2026).",
+    "source_url": "https://microsure.nl/news/musa-3-ce-mark-approved-microsure-announces-new-ceo/"
   }
 }

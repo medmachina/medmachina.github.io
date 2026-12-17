@@ -85,6 +85,13 @@
       "year": 2018,
       "product_code": "EOQ",
       "panel": "GU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260382",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "EOQ",
+      "panel": "EN"
     }
   ],
   "installations": [
@@ -100,5 +107,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/41050354/",
       "type": "commercial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262328"
+  }
 }

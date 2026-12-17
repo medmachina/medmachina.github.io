@@ -76,5 +76,11 @@
       "pmid": "42133277",
       "citations": 0
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Actively commercialized; regulatory clearances include CE (2025).",
+    "source_url": "https://www.vcbeathealth.com/news/edge-medical-receives-ce-certification-for-single-port-robot-and-multi-port-robotic-surgical-system/"
+  }
 }

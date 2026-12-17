@@ -132,6 +132,13 @@
       "year": 2016,
       "product_code": "NAY",
       "panel": "GU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263592",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "NAY",
+      "panel": "SU"
     }
   ],
   "installations": [
@@ -223,5 +230,11 @@
   "units_deployed": {
     "count": 1500,
     "source_url": "https://www.intuitive.com/en-us/products-and-services/da-vinci"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263592"
   }
 }

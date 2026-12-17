@@ -238,5 +238,11 @@
   "units_deployed": {
     "count": 45,
     "source_url": "https://www.mmimicro.com/our-technology/symani-surgical-system/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2025), FDA denovo (2024), CE (2019).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251510"
   }
 }

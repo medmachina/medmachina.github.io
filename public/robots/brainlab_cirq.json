@@ -113,6 +113,24 @@
       "country_code": "US",
       "year": 2020,
       "url": "https://wtop.com/health-fitness/2020/11/d-c-surgeons-are-first-in-the-western-hemisphere-to-use-new-robotic-arm-technology/"
+    },
+    {
+      "country_code": "BG",
+      "year": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38153498/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "NL",
+      "year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37436473/",
+      "type": "commercial"
+    },
+    {
+      "country_code": "JP",
+      "year": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40299137/",
+      "type": "commercial"
     }
   ],
   "publications": [

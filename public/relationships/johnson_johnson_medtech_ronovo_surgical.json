@@ -1,0 +1,13 @@
+{
+  "id": "johnson_johnson_medtech_ronovo_surgical",
+  "source": "johnson_johnson_medtech",
+  "target": "ronovo_surgical",
+  "type": "collaboration",
+  "subtype": "Series D Investment & China Commercialization Collaboration (Carina)",
+  "year": 2025,
+  "note": "In September 2025, Johnson & Johnson's corporate venture arm (JJDC) led Ronovo Surgical's $67 million Series D financing, alongside a targeted commercialization collaboration with Johnson & Johnson Medical (Shanghai) Ltd. pairing the Carina modular robotic platform with Johnson & Johnson MedTech surgical technologies in China.",
+  "sources": [
+    "https://www.businesswire.com/news/home/20250905166572/en/Ronovo-Surgical-Closes-Series-D-Financing",
+    "https://www.therobotreport.com/ronovo-surgical-carina-robot-gains-67m-boost-jj-deal/"
+  ]
+}

@@ -54,6 +54,13 @@
       "year": 2025,
       "product_code": "PLV",
       "panel": "DE"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261321",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "QRY",
+      "panel": "DE"
     }
   ],
   "publications": [
@@ -75,6 +82,11 @@
       "pmid": "38280513",
       "citations": 28
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261321"
+  }
 }
-

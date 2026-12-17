@@ -11,6 +11,10 @@
     {
       "caption": "Think Surgical",
       "url": "https://thinksurgical.com/"
+    },
+    {
+      "caption": "TMINI Distribution Extension with Zimmer Biomet (PR Newswire, Oct 2026)",
+      "url": "https://www.prnewswire.com/news-releases/zimmer-biomet-and-think-surgical-extend-exclusive-distribution-agreement-302906162.html"
     }
   ],
   "linkedin_url": "https://www.linkedin.com/company/think-surgical-inc/",
@@ -18,7 +22,7 @@
   "robots": [
     "think_surgical_t_mini"
   ],
-  "description": "THINK Surgical, Inc. is an orthopedic surgical robotics company headquartered in Fremont, California, USA. Originating from [Integrated Surgical Systems](/company/integrated_surgical_systems) ([ROBODOC](/robot/iss_robodoc)) and backed by [Curexo](/company/curexo), the company develops open-implant orthopedic systems including the TSolution One and the wireless handheld [TMINI](/robot/think_surgical_t_mini) miniature robotic system for total knee arthroplasty.",
+  "description": "THINK Surgical, Inc. is an orthopedic surgical robotics company headquartered in Fremont, California, USA. Originating from [Integrated Surgical Systems](/company/integrated_surgical_systems) ([ROBODOC](/robot/iss_robodoc)) and backed by [Curexo](/company/curexo), the company develops open-implant orthopedic systems including the TSolution One and the wireless handheld [TMINI](/robot/think_surgical_t_mini) miniature robotic system for total knee arthroplasty. Under a June 2024 limited exclusive distribution agreement extended for multiple years in October 2026, [Zimmer Biomet](/company/zimmer_biomet) distributes a customized version of the [TMINI](/robot/think_surgical_t_mini) system paired with the Persona Knee System.",
   "employee_count": "100-500",
   "patents": {
     "assignee_names": [

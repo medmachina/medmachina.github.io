@@ -103,5 +103,11 @@
       "year": 2026,
       "url": "https://news.medtronic.com/Medtronic-announces-first-procedures-in-Europe-with-Stealth-AXiS-TM-Surgical-System"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include CE (2026), FDA 510k (2026).",
+    "source_url": "https://news.medtronic.com/2026-04-28-Medtronic-announces-CE-Mark-for-Stealth-AXiS-TM-surgical-system"
+  }
 }

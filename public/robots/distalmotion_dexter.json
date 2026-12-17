@@ -73,6 +73,20 @@
       "year": 2020,
       "product_code": "",
       "panel": ""
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260653",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "SDD",
+      "panel": "SU"
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261398",
+      "body": "FDA 510k",
+      "year": 2026,
+      "product_code": "SDD",
+      "panel": "SU"
     }
   ],
   "installations": [
@@ -104,5 +118,11 @@
   "units_deployed": {
     "count": 40,
     "source_url": "https://www.distalmotion.com/dexter/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), FDA denovo (2024), CE (2020).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260653"
   }
 }

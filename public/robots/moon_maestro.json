@@ -61,6 +61,13 @@
       "year": 2023,
       "product_code": "",
       "panel": ""
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250984",
+      "body": "FDA 510k",
+      "year": 2025,
+      "product_code": "QZB",
+      "panel": "SU"
     }
   ],
   "installations": [
@@ -86,5 +93,11 @@
   "units_deployed": {
     "count": 25,
     "source_url": "https://moonsurgical.com/maestro-system"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Actively commercialized; regulatory clearances include FDA 510k (2025), CE (2023), CE MDR (2023).",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250984"
   }
 }

@@ -51,5 +51,11 @@
   "units_deployed": {
     "count": 10,
     "source_url": "https://robsurgical.com/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "Actively commercialized; regulatory clearances include CE (2026).",
+    "source_url": "https://www.surgicalroboticstechnology.com/news/rob-surgical-receives-ce-mark-for-rob-surgical-robot/"
   }
 }

@@ -49,5 +49,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/39640189/",
       "type": "commercial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Actively commercialized; regulatory clearances include CE (2025).",
+    "source_url": "https://www.prnewswire.com/news-releases/edge-medical-obtains-ce-mark-for-its-super-system-msp2000-multi-port-robotic-surgical-system-302300000.html"
+  }
 }
