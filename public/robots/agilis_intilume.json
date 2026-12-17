@@ -1,0 +1,110 @@
+{
+  "id": "agilis_intilume",
+  "name": "Intilume",
+  "categories": [
+    "Flexible & Endoluminal"
+  ],
+  "also_known_as": [
+    "Intilume System",
+    "Intilume Robotic System"
+  ],
+  "introduction_year": 2024,
+  "db_added": "2026-12-17",
+  "description": "The Intilume is a premarket flexible endoluminal robotic system developed by [Agilis Robotics](/company/agilis_robotics) for incisionless natural-orifice procedures in the urinary and gastrointestinal tracts, including transurethral en bloc resection of bladder tumors (ERBT) and endoscopic submucosal dissection (ESD). An external positioning cart and endoscope holder integrate with standard clinical cystoscopes and flexible GI endoscopes to drive two 2.8–3.5 mm articulating flexible instruments (such as a tissue grasper and electrosurgical knife) for bimanual traction and dissection. The surgeon operates from a compact open control chair using handheld control pens and a foot pedal while viewing standard endoscopic video.",
+  "urls": [
+    {
+      "caption": "Agilis Robotics Official Website",
+      "url": "https://www.agilisrobotics.com/"
+    },
+    {
+      "caption": "First-in-Human Bladder Tumor Resection Announcement (2024)",
+      "url": "https://www.agilisrobotics.com/2024/12/26/agilis-robotics-completes-worlds-first-robot-assisted-bladder-tumour-resection-in-clinical-trial/"
+    },
+    {
+      "caption": "European Urology Publication Announcement (2026)",
+      "url": "https://www.agilisrobotics.com/2026/08/30/first-in-human-results-with-the-intilume-system-published-in-european-urology/"
+    },
+    {
+      "caption": "First-in-Human Lower GI ESD Announcement (2026)",
+      "url": "https://www.agilisrobotics.com/2026/12/17/agilis-robotics-completes-first-in-human-robot-assisted-esd-procedure-in-lower-gi-tract-with-intilume-system/"
+    },
+    {
+      "caption": "Colorectal ESD Clinical Trial (NCT07486180)",
+      "url": "https://clinicaltrials.gov/study/NCT07486180"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.agilisrobotics.com/wp-content/uploads/2026/11/TKC_0612-NEF_1_.jpg",
+      "site": "https://www.agilisrobotics.com/",
+      "caption": "Agilis Robotics Intilume positioning cart, endoscope holder, and open surgeon control chair with handheld control pens"
+    },
+    {
+      "url": "https://www.agilisrobotics.com/wp-content/uploads/2026/08/0830-Picture4.png",
+      "site": "https://www.agilisrobotics.com/2026/08/30/first-in-human-results-with-the-intilume-system-published-in-european-urology/",
+      "caption": "Labeled Intilume clinical setup with positioning cart, surgeon control chair, endoscope holder, and compatible endoscopy tower"
+    },
+    {
+      "url": "https://www.agilisrobotics.com/wp-content/uploads/2026/12/1217Picture1.png",
+      "site": "https://www.agilisrobotics.com/2026/12/17/agilis-robotics-completes-first-in-human-robot-assisted-esd-procedure-in-lower-gi-tract-with-intilume-system/",
+      "caption": "Intilume lower-GI ESD system layout and distal endoscope view showing tissue grasper and electrosurgical knife"
+    },
+    {
+      "url": "https://www.agilisrobotics.com/wp-content/uploads/2026/11/TKC_0683-NEF.jpg",
+      "site": "https://www.agilisrobotics.com/",
+      "caption": "Scale comparison of Intilume dual flexible articulating instruments alongside a conventional transurethral resectoscope"
+    },
+    {
+      "url": "https://www.agilisrobotics.com/wp-content/uploads/2026/08/0830-Picture3.png",
+      "site": "https://www.agilisrobotics.com/2026/08/30/first-in-human-results-with-the-intilume-system-published-in-european-urology/",
+      "caption": "Close-up of Intilume articulating micro-grasper and electrosurgical hook knife next to a conventional resectoscope loop"
+    }
+  ],
+  "tags": [
+    "Teleoperated",
+    "Open console",
+    "Natural orifice",
+    "Add-on system",
+    "2 instruments",
+    "Snake-like instruments",
+    "Single patient cart"
+  ],
+  "usages": [
+    "Urological",
+    "Upper GI",
+    "Colorectal"
+  ],
+  "regulatory": [],
+  "installations": [
+    {
+      "country_code": "HK",
+      "year": 2024,
+      "type": "clinical_trial",
+      "url": "https://www.agilisrobotics.com/2024/12/26/agilis-robotics-completes-worlds-first-robot-assisted-bladder-tumour-resection-in-clinical-trial/"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Robotic-assisted Transurethral En Bloc Resection of Bladder Tumours Using the Intilume Robotic System: First-in-human Experience",
+      "url": "https://doi.org/10.1016/j.eururo.2026.04.006",
+      "year": 2026,
+      "journal": "European Urology",
+      "doi": "10.1016/j.eururo.2026.04.006",
+      "pmid": "42509104"
+    },
+    {
+      "title": "A novel bimanual endoluminal robotic platform compatible with standard gastroscopes for endoscopic submucosal dissection: preclinical feasibility and ergonomic evaluation",
+      "url": "https://doi.org/10.1007/s00464-026-12972-6",
+      "year": 2026,
+      "journal": "Surgical Endoscopy",
+      "doi": "10.1007/s00464-026-12972-6",
+      "pmid": "42387010"
+    }
+  ],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Investigational system undergoing first-in-human clinical trials in Hong Kong for transurethral bladder tumor resection (ERBT) and colorectal ESD; not yet cleared for commercial sale.",
+    "source_url": "https://www.agilisrobotics.com/2026/12/17/agilis-robotics-completes-first-in-human-robot-assisted-esd-procedure-in-lower-gi-tract-with-intilume-system/"
+  }
+}

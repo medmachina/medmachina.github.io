@@ -1,0 +1,35 @@
+{
+  "id": "agilis_robotics",
+  "name": "Agilis Robotics",
+  "country": "China",
+  "location": {
+    "city": "Hong Kong",
+    "lat": 22.3132,
+    "lng": 114.2194
+  },
+  "founded_year": 2021,
+  "db_added": "2026-12-17",
+  "description": "Agilis Robotics Limited is a Hong Kong medical robotics company founded in 2021, with clinical collaborations at the Chinese University of Hong Kong and the University of Hong Kong, and offices in Hong Kong, Guangzhou, and Boston. The company develops the [Intilume](/robot/agilis_intilume), an endoluminal robotic surgery system designed to deliver flexible bimanual instruments through standard clinical endoscopes for natural-orifice urological and gastrointestinal procedures.",
+  "linkedin_url": "https://www.linkedin.com/company/agilisrobotics/",
+  "opencorporates_url": "",
+  "urls": [
+    {
+      "caption": "Official Website",
+      "url": "https://www.agilisrobotics.com/"
+    },
+    {
+      "caption": "About Us",
+      "url": "https://www.agilisrobotics.com/about-us/"
+    },
+    {
+      "caption": "Contact & Headquarters",
+      "url": "https://www.agilisrobotics.com/contact-us/"
+    }
+  ],
+  "status": {
+    "state": "active"
+  },
+  "robots": [
+    "agilis_intilume"
+  ]
+}
