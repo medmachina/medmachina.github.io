@@ -38,6 +38,7 @@ import urllib.request
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 ROBOTS_DIR = REPO_ROOT / 'public' / 'robots'
+COMPANIES_DIR = REPO_ROOT / 'public' / 'companies'
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_robots import ISO_ALPHA2_CODES, validate_installations
@@ -832,6 +833,57 @@ def discover_for_robot(filepath, cfg, max_pages=6, verbose=False, reset_pubmed=F
     return robot, final_list, added_or_earlier
 
 
+def load_companies_by_robot():
+    by_robot = {}
+    if not COMPANIES_DIR.exists():
+        return by_robot
+    for p in sorted(COMPANIES_DIR.glob('*.json')):
+        c = json.loads(p.read_text(encoding='utf-8'))
+        for rid in c.get('robots') or []:
+            by_robot[rid] = c
+    return by_robot
+
+
+def build_fallback_query(robot, company=None):
+    """Build a conservative Europe PMC query for robots absent from ROBOT_QUERIES."""
+    categories = robot.get('categories') or []
+    if 'Simulation & Training' in categories:
+        return None
+    raw_name = (robot.get('name') or '').strip()
+    clean_name = re.sub(r'\s*\([^)]*\)\s*', ' ', raw_name).strip()
+    comp_name = ((company or {}).get('name') or '').strip()
+    comp_short = re.sub(
+        r'\b(?:Inc\.?|Ltd\.?|LLC|Corp\.?|Corporation|Co\.?|GmbH|AG|SA|S\.A\.|Medical|Surgical|Robotics|Technology|Technologies)\b',
+        '',
+        comp_name,
+        flags=re.I,
+    ).strip(' ,.')
+    comp_token = comp_short if len(comp_short) >= 4 else (comp_name if len(comp_name) >= 4 else '')
+
+    if len(clean_name) < 6 and not comp_token:
+        return None
+
+    name_esc = clean_name.replace('"', '')
+    if comp_token:
+        comp_esc = comp_token.replace('"', '')
+        query = (
+            f'(TITLE:"{name_esc}" OR ABSTRACT:"{name_esc}") '
+            f'AND (TITLE:"{comp_esc}" OR ABSTRACT:"{comp_esc}") '
+            f'AND (TITLE:"robot" OR TITLE:"robotic" OR ABSTRACT:"robotic")'
+        )
+    else:
+        query = (
+            f'(TITLE:"{name_esc}" OR ABSTRACT:"{name_esc}") '
+            f'AND (TITLE:"surgical robot" OR ABSTRACT:"surgical robot" OR ABSTRACT:"robotic system")'
+        )
+    lc_status = (robot.get('lifecycle') or {}).get('status')
+    return {
+        'query': query,
+        'regex': r'\b' + re.escape(name_esc) + r'\b',
+        'default_type': 'clinical_trial' if lc_status == 'premarket' else 'commercial',
+    }
+
+
 def write_robot_installations(filepath, robot, installations):
     if not installations:
         return
@@ -858,38 +910,61 @@ def main():
     parser = argparse.ArgumentParser(description='Discover verified first-in-country robot installations via Europe PMC (PubMed).')
     parser.add_argument('--robot', type=str, help='Single robot ID to process (e.g. intuitive_da_vinci_Xi)')
     parser.add_argument('--all', action='store_true', help='Process all configured clinical & research robots')
+    parser.add_argument('--include-unconfigured', action='store_true', help='Include robots without curated ROBOT_QUERIES entries using conservative fallback queries')
+    parser.add_argument('--list-missing', action='store_true', help='List robot IDs not covered by curated ROBOT_QUERIES and exit')
     parser.add_argument('--write', action='store_true', help='Write merged installations back to public/robots/*.json')
     parser.add_argument('--verbose', action='store_true', help='Print each discovered country and paper title')
     parser.add_argument('--reset-pubmed', action='store_true', help='Replace previous PubMed/DOI entries while preserving curated press releases')
     parser.add_argument('--workers', type=int, default=4, help='Concurrent robots to query (default: 4)')
     args = parser.parse_args()
 
-    if not args.robot and not args.all:
-        parser.error('Specify --robot <id> or --all')
-
     files_by_id = {}
+    robots_by_id = {}
     for p in sorted(ROBOTS_DIR.glob('*.json')):
         d = json.loads(p.read_text(encoding='utf-8'))
         files_by_id[d['id']] = p
+        robots_by_id[d['id']] = d
 
-    target_ids = [args.robot] if args.robot else list(ROBOT_QUERIES.keys())
+    if args.list_missing:
+        missing = [rid for rid in sorted(files_by_id) if rid not in ROBOT_QUERIES]
+        print(f"Unconfigured robots ({len(missing)}/{len(files_by_id)}):")
+        for rid in missing:
+            print(f"  {rid} ({robots_by_id[rid].get('name', rid)})")
+        return
+
+    if not args.robot and not args.all:
+        parser.error('Specify --robot <id>, --all, or --list-missing')
+
+    companies_by_robot = load_companies_by_robot()
+    if args.robot:
+        target_ids = [args.robot]
+    elif args.include_unconfigured:
+        target_ids = list(dict.fromkeys(list(ROBOT_QUERIES.keys()) + sorted(files_by_id.keys())))
+    else:
+        target_ids = list(ROBOT_QUERIES.keys())
+
     valid_targets = []
     for rid in target_ids:
-        if rid not in ROBOT_QUERIES:
-            print(f"No query configured for '{rid}'.", flush=True)
-            continue
         if rid not in files_by_id:
             print(f"Robot file not found for '{rid}'.", flush=True)
             continue
-        valid_targets.append((rid, files_by_id[rid]))
+        cfg = ROBOT_QUERIES.get(rid)
+        if cfg is None:
+            if not args.include_unconfigured:
+                print(f"No query configured for '{rid}' (pass --include-unconfigured to use fallback query).", flush=True)
+                continue
+            cfg = build_fallback_query(robots_by_id[rid], companies_by_robot.get(rid))
+            if cfg is None:
+                continue
+        valid_targets.append((rid, files_by_id[rid], cfg))
 
     total_countries = 0
     total_new = 0
 
     def process_one(item):
-        rid, filepath = item
+        rid, filepath, cfg = item
         robot, final_list, delta = discover_for_robot(
-            filepath, ROBOT_QUERIES[rid], verbose=args.verbose, reset_pubmed=args.reset_pubmed
+            filepath, cfg, verbose=args.verbose, reset_pubmed=args.reset_pubmed
         )
         prev_count = len(robot.get('installations') or [])
         if args.write and final_list:
