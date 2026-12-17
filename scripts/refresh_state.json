@@ -1,4 +1,222 @@
 {
-  "robots": {},
-  "companies": {}
+  "companies": {
+    "agilis_robotics": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "andromeda_surgical": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "apricity_robotics": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "avatera_medical": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "capstan_medical": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "deepsurgery": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "deneb_medical": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "endoquest_robotics": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "endorobotics": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "imperative_care": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "masmec_biomed": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "nanoflex_robotics": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "navigantis": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "perlove_medical": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "polarity_surgical": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "remedy_robotics": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "robogenix_medical": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "robossis": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "ropca": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "squaremind": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "think_surgical": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "xcath": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    }
+  },
+  "robots": {
+    "acusurgical_luca": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "agilis_intilume": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "andromeda_beacon": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "apricity_rua": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "capstan_medical_compass": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "deepsurgery_funzar": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "deneb_medical_izar": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "dvrk_dvrk": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "endoquest_els": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "endorobotics_robopera": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "horizon_polaris": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "imperative_care_telos": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "ln_robotics_aviar": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "masmec_pyxis": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "medbot_skywalker": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "nanoflex_ris": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "navigantis_vasco": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "polarity_reachmr": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "remedy_n1": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "revo_revo_i": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "revolve_R1": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "robogenix_valvtrix": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "robossis_alpha": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "ronovo_carina": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "ropca_arthur": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "squaremind_swan": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "ssii_mantra": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "surgerii_shurui": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "surgical_science_lap_mentor": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "surgical_science_robotix_mentor": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "xcath_iris": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    },
+    "xstrahl_sarrp": {
+      "last_checked": "2026-12-17",
+      "note": "Tier 1 Q4 2026 refresh"
+    }
+  }
 }

@@ -54,8 +54,22 @@
       "citations": 1
     }
   ],
+  "regulatory": [
+    {
+      "body": "MFDS",
+      "year": 2023,
+      "url": "https://www.koreabiomed.com/news/articleView.html?idxno=20472",
+      "last_verified": "2026-12-17"
+    }
+  ],
   "units_deployed": {
     "count": 12,
     "source_url": "https://lnrobotics.com/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2023,
+    "note": "Approved by South Korea MFDS for robot-assisted percutaneous coronary intervention.",
+    "source_url": "https://www.koreabiomed.com/news/articleView.html?idxno=20472"
   }
 }

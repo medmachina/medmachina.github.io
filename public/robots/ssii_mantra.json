@@ -54,6 +54,14 @@
     "count": 65,
     "source_url": "https://ssinnovations.com/ssi-mantra/"
   },
+  "regulatory": [
+    {
+      "body": "CDSCO",
+      "year": 2022,
+      "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=174011&sid=2",
+      "last_verified": "2026-12-17"
+    }
+  ],
   "installations": [
     {
       "country_code": "IN",
@@ -73,5 +81,11 @@
       "url": "https://www.medtechdive.com/news/SS-Innovations-Mantra-3-robot-cardiac-surgery-Ecuador/750867/",
       "type": "commercial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2022,
+    "note": "Approved for commercial use in India by CDSCO, including telesurgery and teleproctoring clearances; pursuing FDA 510(k) and CE Mark.",
+    "source_url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=174011&sid=2"
+  }
 }

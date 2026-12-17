@@ -55,6 +55,14 @@
     "Neurovascular",
     "Endovascular"
   ],
+  "installations": [
+    {
+      "country_code": "PA",
+      "year": 2026,
+      "type": "clinical_trial",
+      "url": "https://neuronewsinternational.com/xcath-receives-us-fda-breakthrough-device-designation-of-robotic-iris-system-for-remote-stroke-thrombectomy/"
+    }
+  ],
   "lifecycle": {
     "status": "premarket",
     "year": 2026,

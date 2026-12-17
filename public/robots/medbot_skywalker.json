@@ -54,6 +54,28 @@
     "count": 35,
     "source_url": "http://www.medbotsurgical.com/en/"
   },
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2022,
+      "url": "https://www.prnewswire.com/news-releases/microport-navibot-receives-510k-clearance-for-its-skywalker-robot-assisted-platform-for-orthopedic-applications-301601526.html",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "body": "FDA 510k",
+      "year": 2022,
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K213873",
+      "product_code": "OLO",
+      "panel": "NE",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "body": "CE",
+      "year": 2022,
+      "url": "https://microport.com/news/microport-medbot-skywalker-orthopedic-surgical-robot-obtains-ce-marking-in-eu",
+      "last_verified": "2026-12-17"
+    }
+  ],
   "installations": [
     {
       "country_code": "CN",
@@ -61,5 +83,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/34249612/",
       "type": "commercial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2022,
+    "note": "Commercially cleared in China (NMPA), the United States (FDA 510(k) K213873), and Europe (CE Mark) in 2022.",
+    "source_url": "https://microport.com/news/microport-medbot-skywalker-orthopedic-surgical-robot-obtains-ce-marking-in-eu"
+  }
 }

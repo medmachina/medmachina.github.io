@@ -92,6 +92,14 @@
       "citations": 18
     }
   ],
+  "regulatory": [
+    {
+      "body": "MFDS",
+      "year": 2017,
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20170804/korea-develops-first-surgery-robots",
+      "last_verified": "2026-12-17"
+    }
+  ],
   "installations": [
     {
       "country_code": "KR",
@@ -99,5 +107,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/27873012/",
       "type": "commercial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2017,
+    "note": "Approved by South Korea MFDS in August 2017 for commercial laparoscopic surgical use.",
+    "source_url": "https://www.koreatimes.co.kr/business/tech-science/20170804/korea-develops-first-surgery-robots"
+  }
 }

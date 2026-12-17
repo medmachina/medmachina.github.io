@@ -53,6 +53,14 @@
       "year": 2022,
       "url": "https://ropca.com/arthur/",
       "last_verified": "2026-08-26"
+    },
+    {
+      "body": "FDA 510k",
+      "year": 2026,
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260190",
+      "product_code": "IYO",
+      "panel": "RA",
+      "last_verified": "2026-12-17"
     }
   ],
   "installations": [
@@ -63,5 +71,11 @@
       "type": "commercial"
     }
   ],
-  "db_added": "2026-08-26"
+  "db_added": "2026-08-26",
+  "lifecycle": {
+    "status": "active",
+    "year": 2026,
+    "note": "CE-marked in 2022 and cleared by US FDA 510(k) (K260190) in June 2026 for autonomous hand and wrist joint ultrasound scanning.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260190"
+  }
 }

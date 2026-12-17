@@ -173,5 +173,10 @@
       "url": "https://dvrk-community-publications.github.io/map.html",
       "type": "research"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "note": "Open-source academic research platform maintained by the dVRK community and supported by the Intuitive Foundation.",
+    "source_url": "https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki"
+  }
 }

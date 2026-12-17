@@ -32,8 +32,22 @@
   ],
   "description": "Luca is a bimanual teleoperated robotic microsurgery platform developed by AcuSurgical (Montpellier, France) for vitreoretinal ophthalmic surgery. The system comprises two independent patient-side robotic manipulators positioned on either side of the patient's head that hold standard intraocular micro-instruments, controlled from an ergonomic surgeon piloting console. The platform provides physiological tremor filtering, motion scaling, and active gravity compensation while operating alongside a surgical microscope or 3D heads-up visualization display. A first-in-human clinical study evaluating safety and feasibility in vitreoretinal procedures was completed in 2024.",
   "also_known_as": [],
+  "installations": [
+    {
+      "country_code": "BE",
+      "year": 2026,
+      "type": "clinical_trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42566755/"
+    }
+  ],
   "units_deployed": {
     "count": 8,
     "source_url": "https://acusurgical.com/"
+  },
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Investigational vitreoretinal surgical robot undergoing clinical trials in Belgium (NCT06294613); not yet CE-marked or FDA-cleared.",
+    "source_url": "https://clinicaltrials.gov/study/NCT06294613"
   }
 }

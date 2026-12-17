@@ -52,6 +52,14 @@
     "count": 8,
     "source_url": "https://www.ronovosurgical.com"
   },
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2025,
+      "url": "https://www.therobotreport.com/ronovo-surgical-carina-robot-gains-67m-boost-jj-deal/",
+      "last_verified": "2026-12-17"
+    }
+  ],
   "installations": [
     {
       "country_code": "CN",
@@ -59,5 +67,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/39966128/",
       "type": "commercial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Approved by China NMPA in March 2025 across urology, gynecology, thoracic, and general surgery.",
+    "source_url": "https://www.therobotreport.com/ronovo-surgical-carina-robot-gains-67m-boost-jj-deal/"
+  }
 }

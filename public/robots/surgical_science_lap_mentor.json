@@ -151,5 +151,10 @@
       "pmid": "18643722",
       "citations": 34
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "note": "Commercial virtual-reality laparoscopic surgical training simulator marketed by Surgical Science.",
+    "source_url": "https://surgicalscience.com/simulators/lap-mentor/"
+  }
 }

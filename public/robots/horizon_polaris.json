@@ -34,5 +34,11 @@
   "usages": [
     "Eye"
   ],
-  "regulatory": []
+  "regulatory": [],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2025,
+    "note": "Investigational ophthalmic robotic cataract platform; completed first-in-human clinical trials and engaging FDA on regulatory pathway.",
+    "source_url": "https://samueli.ucla.edu/ucla-research-leads-to-worlds-first-robotic-assisted-cataract-surgery/"
+  }
 }

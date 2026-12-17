@@ -199,5 +199,10 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/39740400/",
       "type": "research"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "note": "Commercial preclinical image-guided radiation research platform for academic and oncology laboratories.",
+    "source_url": "https://xstrahl.com/sarrp/"
+  }
 }

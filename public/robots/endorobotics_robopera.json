@@ -16,7 +16,7 @@
     },
     {
       "caption": "Olympus Partnership Announcement",
-      "url": "https://www.olympusamerica.com"
+      "url": "https://medical.olympusamerica.com/articles/olympus-signs-global-distribution-agreement-endorobotics-adds-robot-assisted-technologies"
     }
   ],
   "photos": [
@@ -47,7 +47,8 @@
     "Teleoperated",
     "Open console",
     "2 instruments",
-    "Wristed instruments"
+    "Wristed instruments",
+    "Commercial"
   ],
   "usages": [
     "Upper GI",
@@ -69,11 +70,21 @@
       "doi": "10.1002/rcs.70179"
     }
   ],
+  "regulatory": [
+    {
+      "body": "FDA 510k",
+      "year": 2025,
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K244029",
+      "product_code": "FDF",
+      "panel": "GU",
+      "last_verified": "2026-12-17"
+    }
+  ],
   "db_added": "2026-09-18",
   "lifecycle": {
-    "status": "premarket",
-    "year": 2026,
-    "note": "In premarket clinical development and first-in-human trials; partnered with Olympus for global commercial distribution.",
-    "source_url": "https://doi.org/10.1016/j.gie.2025.09.012"
+    "status": "active",
+    "year": 2025,
+    "note": "Cleared by US FDA 510(k) (K244029) in September 2025; partnered with Olympus in May 2026 for global commercial distribution.",
+    "source_url": "https://medical.olympusamerica.com/articles/olympus-signs-global-distribution-agreement-endorobotics-adds-robot-assisted-technologies"
   }
 }

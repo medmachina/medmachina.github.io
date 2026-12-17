@@ -26,8 +26,24 @@
   "usages": [],
   "description": "The R1 is a compact, table-mounted collaborative laparoscopic platform developed by Revolve Surgical (Toronto, Canada) for multiport minimally invasive soft-tissue surgery. Rather than using a remote teleoperation console and floor-standing cart, the system mounts mechanical remote center of motion (RCM) linkages to the operating table to stabilize and assist articulating wristed laparoscopic instruments. The surgeon stands at the bedside and manipulates the instruments directly via ergonomic wristed handles, combining motorized/electromechanical assistance with direct bedside control. The platform received US FDA 510(k) clearance for minimally invasive abdominal and general laparoscopic surgery.",
   "also_known_as": [],
+  "regulatory": [
+    {
+      "body": "FDA 510k",
+      "year": 2025,
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243968",
+      "product_code": "GCJ",
+      "panel": "GU",
+      "last_verified": "2026-12-17"
+    }
+  ],
   "units_deployed": {
     "count": 4,
     "source_url": "https://revolvesurgical.com/"
+  },
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Cleared by US FDA 510(k) (K243968) in October 2025 for general laparoscopic surgery.",
+    "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243968"
   }
 }

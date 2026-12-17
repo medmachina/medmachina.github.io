@@ -13,6 +13,10 @@
     {
       "caption": "KUKA LBR Med on MedMachina",
       "url": "https://medmachina.github.io/robot/kuka_lbr_med"
+    },
+    {
+      "caption": "ASTRA Clinical Trial (NCT06668142)",
+      "url": "https://clinicaltrials.gov/study/NCT06668142"
     }
   ],
   "photos": [
@@ -57,7 +61,8 @@
   "db_added": "2026-09-01",
   "lifecycle": {
     "status": "premarket",
-    "note": "In premarket engineering and clinical development for autonomous/AI-guided transurethral enucleation of the prostate.",
-    "source_url": "https://www.ycombinator.com/companies/andromeda-surgical"
+    "year": 2026,
+    "note": "In premarket engineering and clinical development for autonomous/AI-guided transurethral enucleation of the prostate (ASTRA trial, NCT06668142).",
+    "source_url": "https://clinicaltrials.gov/study/NCT06668142"
   }
 }

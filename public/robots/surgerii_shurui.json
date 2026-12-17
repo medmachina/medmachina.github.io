@@ -103,6 +103,20 @@
     "count": 25,
     "source_url": "http://www.surgerii.com/"
   },
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2023,
+      "url": "https://www.prnewswire.com/news-releases/breaking-the-shurui-single-port-surgical-robot-receives-its-ce-certification-302547531.html",
+      "last_verified": "2026-12-17"
+    },
+    {
+      "body": "CE",
+      "year": 2025,
+      "url": "https://www.prnewswire.com/news-releases/breaking-the-shurui-single-port-surgical-robot-receives-its-ce-certification-302547531.html",
+      "last_verified": "2026-12-17"
+    }
+  ],
   "installations": [
     {
       "country_code": "CN",
@@ -110,5 +124,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/36799073/",
       "type": "commercial"
     }
-  ]
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Approved by China NMPA in 2023 and received European CE MDR certification in August 2025 across adult and pediatric specialties.",
+    "source_url": "https://www.prnewswire.com/news-releases/breaking-the-shurui-single-port-surgical-robot-receives-its-ce-certification-302547531.html"
+  }
 }
