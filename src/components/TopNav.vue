@@ -17,13 +17,6 @@
           Companies
         </router-link>
         <router-link
-          to="/updates"
-          class="btn"
-          :class="isUpdatesActive ? 'btn-primary' : 'btn-outline-primary'"
-        >
-          Updates
-        </router-link>
-        <router-link
           to="/map"
           class="btn"
           :class="isMapActive ? 'btn-primary' : 'btn-outline-primary'"
@@ -83,6 +76,13 @@
         Links
       </router-link>
       <router-link
+        to="/updates"
+        class="btn btn-sm"
+        :class="route.path === '/updates' ? 'btn-primary' : 'btn-outline-secondary'"
+      >
+        Updates
+      </router-link>
+      <router-link
         to="/contribute"
         class="btn btn-sm"
         :class="route.path === '/contribute' ? 'btn-primary' : 'btn-outline-secondary'"
@@ -106,7 +106,7 @@ import { useRoute } from 'vue-router';
 
 const route = useRoute();
 
-const RESOURCE_PATHS = ['/resources', '/oem', '/publications', '/links', '/contribute'];
+const RESOURCE_PATHS = ['/resources', '/oem', '/publications', '/links', '/updates', '/contribute'];
 
 const isOemActive = computed(
   () => route.path === '/oem' || route.path.startsWith('/oem/')
@@ -117,7 +117,6 @@ const isRobotsActive = computed(
 const isCompaniesActive = computed(
   () => route.path === '/companies' || route.path.startsWith('/company/')
 );
-const isUpdatesActive = computed(() => route.path === '/updates');
 const isMapActive = computed(() => route.path === '/map');
 const isResourcesActive = computed(
   () => isOemActive.value || RESOURCE_PATHS.includes(route.path)

@@ -58,6 +58,22 @@
         </div>
 
         <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm card-clickable" @click="router.push('/updates')">
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <h2 class="h5 card-title mb-0">Updates</h2>
+                <span v-if="updatesCount !== null" class="badge bg-info text-dark">
+                  {{ updatesCount }} updates
+                </span>
+              </div>
+              <p class="card-text small text-muted mb-3">
+                Chronological log of newly added surgical robotic systems, companies, OEM subsystems, dataset updates, and site changes.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
           <div class="card h-100 shadow-sm card-clickable" @click="router.push('/contribute')">
             <div class="card-body d-flex flex-column">
               <div class="d-flex align-items-center justify-content-between mb-2">
@@ -95,13 +111,15 @@ const router = useRouter();
 const oemCount = ref(null);
 const oemSupplierCount = ref(null);
 const pubCount = ref(null);
+const updatesCount = ref(null);
 
 onMounted(async () => {
   try {
-    const [oemRes, compRes, pubRes] = await Promise.all([
+    const [oemRes, compRes, pubRes, updRes] = await Promise.all([
       fetch('/oem.json'),
       fetch('/companies.json'),
       fetch('/publications.json'),
+      fetch('/updates.json'),
     ]);
     if (oemRes.ok) {
       const oem = await oemRes.json();
@@ -116,6 +134,10 @@ onMounted(async () => {
     if (pubRes.ok) {
       const pubs = await pubRes.json();
       if (Array.isArray(pubs)) pubCount.value = pubs.length;
+    }
+    if (updRes.ok) {
+      const upds = await updRes.json();
+      if (Array.isArray(upds)) updatesCount.value = upds.length;
     }
   } catch (err) {
     console.error('Error loading resources counts:', err);
