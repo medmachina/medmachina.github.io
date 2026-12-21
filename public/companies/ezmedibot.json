@@ -1,0 +1,44 @@
+{
+  "id": "ezmedibot",
+  "name": "EZMEDIBOT",
+  "country": "South Korea",
+  "location": {
+    "city": "Seongnam",
+    "lat": 37.4347,
+    "lng": 127.1726
+  },
+  "founded_year": 2021,
+  "company_type": "Subsidiary",
+  "urls": [
+    {
+      "caption": "EZMEDIBOT Official Website",
+      "url": "https://ezmedibot.com/en/"
+    },
+    {
+      "caption": "Hankyung: EZMEDIBOT U-BOT Prototype & European Patent Coverage",
+      "url": "https://www.hankyung.com/article/202609229718i"
+    },
+    {
+      "caption": "Edaily: EZMEDIBOT Surgical Robot Development Overview",
+      "url": "https://pharm.edaily.co.kr/news/read?newsId=02430486645319688"
+    }
+  ],
+  "opencorporates_url": "",
+  "robots": [
+    "ezmedibot_u_bot"
+  ],
+  "subsidiaries": [
+    "EZMEDIBOT Co., Ltd.",
+    "이지메디봇"
+  ],
+  "description": "EZMEDIBOT Co., Ltd. (이지메디봇) is a South Korean medical robotics company established in September 2021 in Seongnam, Gyeonggi-do, as a subsidiary of medical device and pharmaceutical distributor WSI Co., Ltd. (KOSDAQ: 299170). Building on technology transferred from Seoul National University Hospital and Korea Aerospace University in 2024, the company develops the EZ-BOT surgical assistance cart and CoreLink modular end-effector platform, led by the [EZ-BOT / U-BOT](/robot/ezmedibot_u_bot) robotic uterine positioner for gynecologic laparoscopic surgery.",
+  "patents": {
+    "assignee_names": [
+      "EZMEDIBOT Co., Ltd.",
+      "주식회사 이지메디봇"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22EZMEDIBOT%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22EZMEDIBOT%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-20"
+}

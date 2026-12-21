@@ -1,0 +1,65 @@
+{
+  "id": "ezmedibot_u_bot",
+  "name": "EZ-BOT / U-BOT",
+  "also_known_as": [
+    "U-BOT",
+    "EZ-BOT",
+    "CoreLink System",
+    "유봇",
+    "이지봇"
+  ],
+  "categories": [
+    "RAMIS"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-20",
+  "description": "EZ-BOT / U-BOT is a cart-mounted robotic surgical assistance platform developed by [EZMEDIBOT](/company/ezmedibot) for automated uterine positioning during gynecologic laparoscopic and robot-assisted procedures. The mobile EZ-BOT cart carries an articulated robotic arm fitted with the modular CoreLink end-effector interface, whose U-BOT module couples to a single-use cervical-cup uterine manipulator (Utru GyneX) providing motorized pitch, yaw, and roll positioning as well as integrated indocyanine green (ICG) dye injection for lymph-node mapping. Controlled directly by the primary surgeon via joystick, foot pedal, or voice commands, the system is designed to operate either standalone in conventional laparoscopy or alongside multiport soft-tissue surgical robots.",
+  "urls": [
+    {
+      "caption": "EZMEDIBOT: EZ-BOT & U-BOT Product Page",
+      "url": "https://ezmedibot.com/en/page?file=product_en"
+    },
+    {
+      "caption": "EZMEDIBOT: R&D and CoreLink System Overview",
+      "url": "https://ezmedibot.com/en/page?file=rnd_en"
+    },
+    {
+      "caption": "Hankyung: U-BOT MFDS Regulatory Prototype & Patent Milestones",
+      "url": "https://www.hankyung.com/article/202609229718i"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://ezmedibot.com/data/skin/respon_default_en/images/sub/img_prd01.png",
+      "site": "https://ezmedibot.com/en/page?file=product_en",
+      "caption": "EZ-BOT mobile cart with touchscreen monitor, articulated robotic arm, and U-BOT CoreLink end-effector"
+    },
+    {
+      "url": "https://img.hankyung.com/photo/202609/01.45780321.1.jpg",
+      "site": "https://www.hankyung.com/article/202609229718i",
+      "caption": "U-BOT motorized CoreLink wrist module fitted with single-use Utru GyneX cervical-cup uterine manipulator and injection tubing"
+    },
+    {
+      "url": "https://digitalchosun.dizzo.com/site/data/img_dir/2025/01/06/2025010680096_0.jpg",
+      "site": "https://ezmedibot.com/board/board_view?code=notice&no=50",
+      "caption": "Early U-BOT robotic arm and uterine manipulator engineering prototype demonstration"
+    }
+  ],
+  "tags": [
+    "Single patient cart",
+    "Robotic arm",
+    "Collaborative control",
+    "Natural orifice"
+  ],
+  "usages": [
+    "Gynecological"
+  ],
+  "regulatory": [],
+  "installations": [],
+  "lifecycle": {
+    "status": "premarket",
+    "year": 2026,
+    "note": "Completed prototype build and safety/usability testing in South Korea in 2026 ahead of Korean MFDS medical device approval submission.",
+    "source_url": "https://www.hankyung.com/article/202609229718i"
+  }
+}
