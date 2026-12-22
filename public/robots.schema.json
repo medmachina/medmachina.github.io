@@ -228,6 +228,37 @@
       },
       "additionalProperties": false
     },
+    "LineageEntry": {
+      "type": "object",
+      "description": "Directional historical or architectural link from a newer robot to an older robot (target introduction_year <= source introduction_year).",
+      "required": [
+        "robot_id",
+        "relation",
+        "note"
+      ],
+      "properties": {
+        "robot_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.&]+$",
+          "description": "Identifier of the older predecessor or architectural-precedent robot in public/robots/."
+        },
+        "relation": {
+          "type": "string",
+          "enum": [
+            "successor",
+            "derived_from",
+            "architectural_precedent"
+          ],
+          "description": "Link type: successor (next-generation system from same manufacturer or acquired line), derived_from (built on physical hardware, licensed IP, or acquired engineering assets), or architectural_precedent (cross-company system adopting a specific physical/kinematic mechanism established by an earlier platform)."
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Concise, neutral 1-sentence technical explanation of the generational, hardware/IP, or mechanical link."
+        }
+      },
+      "additionalProperties": false
+    },
     "LifecycleEntry": {
       "type": "object",
       "description": "Commercial and development lifecycle status of the robot.",
@@ -708,6 +739,13 @@
       },
       "lifecycle": {
         "$ref": "#/$defs/LifecycleEntry"
+      },
+      "lineage": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/LineageEntry"
+        },
+        "description": "Directional historical or architectural links pointing strictly from this newer device to older devices (target introduction_year <= this robot's introduction_year)."
       }
     }
   }

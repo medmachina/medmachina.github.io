@@ -178,5 +178,17 @@
     "status": "active",
     "note": "Open-source academic research platform maintained by the dVRK community and supported by the Intuitive Foundation.",
     "source_url": "https://github.com/jhu-dvrk/sawIntuitiveResearchKit/wiki"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci",
+      "relation": "derived_from",
+      "note": "Repurposes retired first-generation da Vinci master tool manipulators, patient-side manipulators, and camera arms with open-source controllers and ROS/C++/Python software."
+    },
+    {
+      "robot_id": "intuitive_da_vinci_S",
+      "relation": "derived_from",
+      "note": "Supports retired second-generation da Vinci S clinical manipulators alongside first-generation hardware via the open dVRK controller stack."
+    }
+  ]
 }

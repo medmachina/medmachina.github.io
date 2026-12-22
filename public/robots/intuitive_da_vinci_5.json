@@ -249,5 +249,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), CE (2026).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251739"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Xi",
+      "relation": "successor",
+      "note": "Fifth-generation multiport platform evolving the da Vinci Xi overhead-boom architecture with distal force-sensing instruments, a posture-adjustable viewer hood, and an integrated tower."
+    }
+  ]
 }

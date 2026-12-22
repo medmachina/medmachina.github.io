@@ -1,5 +1,6 @@
 from datetime import date
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -7,10 +8,16 @@ from urllib.parse import urlparse
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 ROBOTS_DIR = REPO_ROOT / 'public' / 'robots'
+ROBOTS_SCHEMA_FILE = REPO_ROOT / 'public' / 'robots.schema.json'
 COMPANIES_DIR = REPO_ROOT / 'public' / 'companies'
 OUTPUT_FILE = REPO_ROOT / 'public' / 'robots.json'
 
 VALID_INSTALLATION_TYPES = {'commercial', 'clinical_trial', 'research'}
+VALID_LINEAGE_RELATIONS = {'successor', 'derived_from', 'architectural_precedent'}
+BANNED_LINEAGE_WORDS_RE = re.compile(
+    r'\b(copy|copied|copies|clone|cloned|clones|knockoff|knock-off|imitates|imitation|ripoff|rip-off)\b',
+    re.IGNORECASE,
+)
 
 # Official ISO 3166-1 alpha-2 codes (+ XK for Kosovo if ever needed)
 ISO_ALPHA2_CODES = {
@@ -164,11 +171,141 @@ def validate_installations(robot, filepath, company_founded_by_robot=None):
     return errors
 
 
+def validate_lineage(robots):
+    """Validate directional `lineage` links across all robots and check prose forward-links.
+
+    Enforces:
+    - Each `lineage` entry has required `robot_id`, `relation`, and `note` (no extra fields).
+    - `relation` is one of successor, derived_from, architectural_precedent.
+    - `robot_id` exists in public/robots/, is not self, and is not duplicated on the same robot.
+    - Chronological directionality: target.introduction_year <= source.introduction_year.
+    - Neutral tone: `note` must not use accusatory words (copy, clone, knockoff, etc.).
+    - Acyclicity (DAG): no cycles across `lineage` edges (e.g. same-year A <-> B).
+    """
+    errors = []
+    robots_by_id = {r.get('id'): r for r in robots if r.get('id')}
+    allowed_keys = {'robot_id', 'relation', 'note'}
+    adj = {rid: [] for rid in robots_by_id}
+
+    for robot in robots:
+        rid = robot.get('id', '<unknown>')
+        src_year = robot.get('introduction_year')
+        src_year_int = src_year if isinstance(src_year, int) and not isinstance(src_year, bool) else None
+
+        # Warn if prose description links forward in time to a newer robot
+        desc = robot.get('description') or ''
+        for m in re.finditer(r'\[([^\]]+)\]\(/robot/([A-Za-z0-9_.&]+)\)', desc):
+            tid = m.group(2)
+            if tid == rid:
+                continue
+            target_robot = robots_by_id.get(tid)
+            if not target_robot:
+                errors.append(f"{rid}.json description: broken internal link '/robot/{tid}'")
+                continue
+            tgt_year = target_robot.get('introduction_year')
+            tgt_year_int = tgt_year if isinstance(tgt_year, int) and not isinstance(tgt_year, bool) else None
+            if src_year_int is not None and tgt_year_int is not None and tgt_year_int > src_year_int:
+                print(
+                    f"  [Lineage Consistency Warning] {rid}.json ({src_year_int}) links forward in prose "
+                    f"to newer robot /robot/{tid} ({tgt_year_int}); place links on the newer device instead."
+                )
+
+        lineage = robot.get('lineage')
+        if lineage is None:
+            continue
+        if not isinstance(lineage, list):
+            errors.append(f"{rid}.json: 'lineage' must be an array")
+            continue
+
+        seen_targets = set()
+        for idx, entry in enumerate(lineage):
+            prefix = f"{rid}.json lineage[{idx}]"
+            if not isinstance(entry, dict):
+                errors.append(f"{prefix}: entry must be an object")
+                continue
+
+            unknown = set(entry.keys()) - allowed_keys
+            if unknown:
+                errors.append(f"{prefix}: unexpected field(s): {', '.join(sorted(unknown))}")
+
+            tid = entry.get('robot_id')
+            if not isinstance(tid, str) or not tid.strip():
+                errors.append(f"{prefix}: 'robot_id' must be a non-empty string")
+                continue
+            if tid == rid:
+                errors.append(f"{prefix}: robot cannot reference itself ('{rid}')")
+                continue
+            if tid in seen_targets:
+                errors.append(f"{prefix}: duplicate lineage target '{tid}'")
+                continue
+            seen_targets.add(tid)
+
+            target_robot = robots_by_id.get(tid)
+            if not target_robot:
+                errors.append(f"{prefix}: unknown robot_id '{tid}' (not found in public/robots/)")
+                continue
+
+            adj[rid].append(tid)
+
+            tgt_year = target_robot.get('introduction_year')
+            tgt_year_int = tgt_year if isinstance(tgt_year, int) and not isinstance(tgt_year, bool) else None
+            if src_year_int is not None and tgt_year_int is not None and tgt_year_int > src_year_int:
+                errors.append(
+                    f"{prefix}: chronological violation — '{rid}' ({src_year_int}) cannot reference "
+                    f"newer robot '{tid}' ({tgt_year_int}); always place lineage links on the newer device"
+                )
+
+            rel = entry.get('relation')
+            if rel not in VALID_LINEAGE_RELATIONS:
+                errors.append(
+                    f"{prefix}: invalid relation {rel!r} (allowed: {', '.join(sorted(VALID_LINEAGE_RELATIONS))})"
+                )
+
+            note = entry.get('note')
+            if not isinstance(note, str) or not note.strip():
+                errors.append(f"{prefix}: 'note' must be a non-empty string")
+            else:
+                bad_match = BANNED_LINEAGE_WORDS_RE.search(note)
+                if bad_match:
+                    errors.append(
+                        f"{prefix}: non-neutral term {bad_match.group(0)!r} in note; describe shared physical mechanisms objectively"
+                    )
+
+    # Cycle check (DFS 3-color)
+    state = {rid: 0 for rid in robots_by_id}
+    for start in robots_by_id:
+        if state[start] != 0:
+            continue
+        stack = [(start, 0)]
+        state[start] = 1
+        path = [start]
+        while stack:
+            node, idx = stack[-1]
+            neighbors = adj.get(node, [])
+            if idx < len(neighbors):
+                stack[-1] = (node, idx + 1)
+                nxt = neighbors[idx]
+                if state.get(nxt) == 1:
+                    cycle_start = path.index(nxt) if nxt in path else 0
+                    cycle_str = ' -> '.join(path[cycle_start:] + [nxt])
+                    errors.append(f"lineage cycle detected: {cycle_str}")
+                elif state.get(nxt) == 0:
+                    state[nxt] = 1
+                    path.append(nxt)
+                    stack.append((nxt, 0))
+            else:
+                state[node] = 2
+                stack.pop()
+                path.pop()
+
+    return errors
+
+
 def build_robots():
     """Aggregates all JSON files in public/robots/ into public/robots.json.
 
     Auto-injects `db_added` (YYYY-MM-DD) for any robot missing the field,
-    sourced from the file's first Git commit date, and validates `installations`.
+    sourced from the file's first Git commit date, and validates `installations` and `lineage`.
     """
     if not ROBOTS_DIR.exists():
         print(f"Error: Directory {ROBOTS_DIR} does not exist.")
@@ -200,11 +337,29 @@ def build_robots():
             print(f"Error reading {filepath}: {e}")
             sys.exit(1)
 
+    validation_errors.extend(validate_lineage(robots))
+
     if validation_errors:
-        print(f"\n✗ Robot installation validation failed ({len(validation_errors)} error(s)):")
+        print(f"\n✗ Robot validation failed ({len(validation_errors)} error(s)):")
         for err in validation_errors:
             print(f"  - {err}")
         sys.exit(1)
+
+    if ROBOTS_SCHEMA_FILE.exists():
+        try:
+            import jsonschema
+            with open(ROBOTS_SCHEMA_FILE, 'r', encoding='utf-8') as sf:
+                schema = json.load(sf)
+            validator = jsonschema.Draft202012Validator(schema)
+            errors = sorted(validator.iter_errors(robots), key=lambda e: list(e.path))
+            if errors:
+                print(f"Error: Robots failed schema validation against {ROBOTS_SCHEMA_FILE}:")
+                for err in errors[:20]:
+                    path = '.'.join(str(p) for p in err.path) or '<root>'
+                    print(f"  - {path}: {err.message}")
+                sys.exit(1)
+        except ImportError:
+            pass
 
     with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
         json.dump(robots, f, indent=2, ensure_ascii=False)

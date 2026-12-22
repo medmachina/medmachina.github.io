@@ -99,5 +99,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include CE (2026).",
     "source_url": "https://en.csrbtx.com/news/"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_X",
+      "relation": "architectural_precedent",
+      "note": "Adopts a single column-mounted four-arm patient cart with mechanical remote-center-of-motion linkages and an enclosed stereoscopic 3D surgeon console."
+    }
+  ]
 }

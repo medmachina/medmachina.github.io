@@ -73,5 +73,17 @@
     "year": 2025,
     "note": "Approved by China NMPA in March 2025 across urology, gynecology, thoracic, and general surgery.",
     "source_url": "https://www.therobotreport.com/ronovo-surgical-carina-robot-gains-67m-boost-jj-deal/"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "medtronic_hugo_ras",
+      "relation": "architectural_precedent",
+      "note": "Separates patient-side manipulators across independent mobile bedside arm carts positioned flexibly around the operating table."
+    },
+    {
+      "robot_id": "intuitive_da_vinci_Xi",
+      "relation": "architectural_precedent",
+      "note": "Pairs an enclosed stereoscopic 3D surgeon console with active universal-serial-manipulator arms featuring compact insertion-link instrument motor packs."
+    }
+  ]
 }

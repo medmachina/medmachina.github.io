@@ -54,5 +54,12 @@
     "year": 2026,
     "note": "Approved by China's NMPA in July 2026 (Registration No. 国械注准20263011630) for multi-specialty thoracoabdominal laparoscopic surgery.",
     "source_url": "https://www.vcbeathealth.com/article/63024"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Xi",
+      "relation": "architectural_precedent",
+      "note": "Uses an overhead four-arm multiport patient cart paired with an enclosed stereoscopic 3D surgeon console and separate 3D/ICG imaging tower."
+    }
+  ]
 }

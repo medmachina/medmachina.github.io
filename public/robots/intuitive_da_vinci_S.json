@@ -245,5 +245,12 @@
     "status": "discontinued",
     "year": 2015,
     "note": "Second-generation da Vinci S system discontinued and succeeded by newer platforms."
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci",
+      "relation": "successor",
+      "note": "Second-generation multiport platform introducing redesigned active arms, compact gravity-compensated setup joints, and HD video output over the original da Vinci."
+    }
+  ]
 }

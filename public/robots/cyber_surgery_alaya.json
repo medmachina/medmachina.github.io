@@ -83,5 +83,12 @@
     "year": 2025,
     "note": "CE certified under EU MDR and commercially launched in Europe in September 2025.",
     "source_url": "https://cyber-surgery.com/news/cyber-surgery-launches-alaya/"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "neocis_yomi",
+      "relation": "architectural_precedent",
+      "note": "Replaces overhead optical line-of-sight cameras with a bone-referenced passive kinematic tracking link arm paired on the cart with an active 6-axis surgical guidance arm."
+    }
+  ]
 }

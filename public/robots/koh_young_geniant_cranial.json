@@ -79,5 +79,12 @@
     "year": 2025,
     "note": "Cleared by the US FDA via 510(k) in January 2025 (K241333) and September 2026 (K253856), and approved by Japan's PMDA in January 2026.",
     "source_url": "https://geniant.kohyoung.com/koh-young-wins-japan-pmda-approval-for-neurosurgery-robot-geniant-cranial/"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "koh_young_kymero",
+      "relation": "successor",
+      "note": "Global second-generation stereotactic cranial navigation and arc-positioning platform evolving Koh Young's earlier KYMERO neurosurgical robot."
+    }
+  ]
 }

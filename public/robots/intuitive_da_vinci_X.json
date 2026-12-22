@@ -236,5 +236,17 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263592"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Xi",
+      "relation": "derived_from",
+      "note": "Combines the active universal serial manipulator arms, digital 3D HD endoscopes, and surgeon console of the da Vinci Xi with a non-boom column patient cart."
+    },
+    {
+      "robot_id": "intuitive_da_vinci_Si",
+      "relation": "successor",
+      "note": "Retains the passive column-mounted setup-joint chassis layout of the third-generation da Vinci Si at a lower capital footprint."
+    }
+  ]
 }

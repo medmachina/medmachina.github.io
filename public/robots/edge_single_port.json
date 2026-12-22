@@ -82,5 +82,17 @@
     "year": 2025,
     "note": "Actively commercialized; regulatory clearances include CE (2025).",
     "source_url": "https://www.vcbeathealth.com/news/edge-medical-receives-ce-certification-for-single-port-robot-and-multi-port-robotic-surgical-system/"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_SP",
+      "relation": "architectural_precedent",
+      "note": "Uses a single mechanical-RCM instrument drive arm deploying three multi-jointed elbowed/wristed instruments and an articulating 3D endoscope through one multi-channel cannula."
+    },
+    {
+      "robot_id": "edge_multi_port",
+      "relation": "derived_from",
+      "note": "Shares Edge Medical's unified enclosed stereoscopic 3D surgeon console and imaging tower ecosystem (MSP2000) with the Edge Multi-Port MP1000."
+    }
+  ]
 }

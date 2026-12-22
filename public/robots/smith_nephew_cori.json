@@ -252,5 +252,12 @@
     "year": 2020,
     "note": "Launched in 2020 as the successor to NAVIO, expanded with CORI XT in 2025–2026.",
     "source_url": "https://www.smith-nephew.com/en/news/2026/06/08/first-clinical-cases-with-the-next-generation-cori-xt"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "smith_nephew_navio",
+      "relation": "successor",
+      "note": "Second-generation imageless handheld orthopedic burr platform succeeding NAVIO with a compact mobile cart, higher-rate optical tracking, and expanded arthroplasty workflows."
+    }
+  ]
 }

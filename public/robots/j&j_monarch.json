@@ -113,5 +113,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262328"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "hansen_medical_sensei_x2",
+      "relation": "derived_from",
+      "note": "Developed by Auris Health following its 2016 acquisition of Hansen Medical, adapting coaxial tendon-driven robotic sheath/catheter actuation to endoluminal bronchoscopy and urology."
+    }
+  ]
 }

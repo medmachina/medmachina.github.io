@@ -82,5 +82,17 @@
       "product_code": "",
       "panel": ""
     }
+  ],
+  "lineage": [
+    {
+      "robot_id": "meril_mizzo_endo_4000",
+      "relation": "derived_from",
+      "note": "Expands Meril's open-console soft-tissue robotics line from the single-boom Mizzo Endo 4000 into independent modular bedside robotic arm carts."
+    },
+    {
+      "robot_id": "medtronic_hugo_ras",
+      "relation": "architectural_precedent",
+      "note": "Uses independent mobile bedside robotic arm carts paired with an open stereoscopic 3D surgeon console and separate vision tower."
+    }
   ]
 }

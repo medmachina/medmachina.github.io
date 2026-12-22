@@ -86,5 +86,12 @@
     "year": 2025,
     "note": "Received China NMPA Class III marketing approval (国械注准20253010298) in January 2025 and entered clinical use in Chinese hospitals.",
     "source_url": "http://www.robotsci.com.cn/detail/1891330708547440640"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "j&j_monarch",
+      "relation": "architectural_precedent",
+      "note": "Uses a single mobile patient cart carrying two articulated robotic arms that telescopically advance an outer guiding sheath and an inner flexible video bronchoscope under handheld controller input."
+    }
+  ]
 }

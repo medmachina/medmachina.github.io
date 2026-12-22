@@ -63,5 +63,12 @@
     "year": 2023,
     "note": "Development paused in 2023; Titan Medical licensed its surgical robotics IP to Intuitive Surgical and subsequently completed a reverse takeover merger with Conavi Medical Corp in 2024.",
     "source_url": "https://www.globenewswire.com/news-release/2024/10/11/2962201/0/en/conavi-medical-corp-formerly-titan-medical-inc-completes-business-combination.html"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_SP",
+      "relation": "architectural_precedent",
+      "note": "Single-access patient cart delivering dual articulating instruments and a 3D camera through a single 25 mm multi-channel incision."
+    }
+  ]
 }

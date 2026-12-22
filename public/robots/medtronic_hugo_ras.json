@@ -49,7 +49,7 @@
     "Gynecological",
     "Urological"
   ],
-  "description": "The Hugo Robotic-Assisted Surgery (RAS) system is a modular multiport teleoperated platform developed by [Medtronic](/company/medtronic) for minimally invasive surgery. It features up to four independent mobile arm carts that can be positioned flexibly around the operating table, an open surgeon console with an HD 3D stereoscopic display viewed with passive glasses, and pistol-grip controllers. Utilizing mechanical remote centers of motion and wristed articulating instruments, the system is integrated with [Karl Storz](/company/karl_storz) 3D endoscopic visualization and Medtronic's digital surgery ecosystem. Hugo RAS holds CE mark certification and US FDA 510(k) clearances for urologic (2025) and general surgical procedures (November 2026, covering upper abdominal procedures, inguinal hernia repair, and appendectomy). In select international markets, Medtronic also distributes Cornerstone's single-cart [Sentire](/robot/cornerstone_sentire) system alongside Hugo RAS.",
+  "description": "The Hugo Robotic-Assisted Surgery (RAS) system is a modular multiport teleoperated platform developed by [Medtronic](/company/medtronic) for minimally invasive surgery. It features up to four independent mobile arm carts that can be positioned flexibly around the operating table, an open surgeon console with an HD 3D stereoscopic display viewed with passive glasses, and pistol-grip controllers. Utilizing mechanical remote centers of motion and wristed articulating instruments, the system is integrated with [Karl Storz](/company/karl_storz) 3D endoscopic visualization and Medtronic's digital surgery ecosystem. Hugo RAS holds CE mark certification and US FDA 510(k) clearances for urologic (2025) and general surgical procedures (November 2026, covering upper abdominal procedures, inguinal hernia repair, and appendectomy).",
   "also_known_as": [],
   "videos": [
     {
@@ -264,5 +264,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), CE (2022).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261444"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "asensus_senhance",
+      "relation": "architectural_precedent",
+      "note": "Deploys up to four independent mobile bedside arm carts around the operating table controlled from an open 3D stereoscopic console with passive glasses."
+    }
+  ]
 }

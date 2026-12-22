@@ -105,5 +105,12 @@
       "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-first-commercial-installation-of-the-ottava-robotic-surgical-system-at-memorial-hermann-health-system",
       "type": "commercial"
     }
+  ],
+  "lineage": [
+    {
+      "robot_id": "computer_motion_zeus",
+      "relation": "architectural_precedent",
+      "note": "Integrates soft-tissue surgical robotic arms directly onto the operating table rather than floor-standing patient carts."
+    }
   ]
 }

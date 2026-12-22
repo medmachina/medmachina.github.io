@@ -72,7 +72,7 @@
     "Gynecological",
     "Thoracic"
   ],
-  "description": "Mizzo Endo 4000 is a multiport teleoperated soft-tissue surgical robot launched in India in September 2025 by [Meril Life Sciences](/company/meril) (registered clinically under subsidiary Merai Newage Pvt. Ltd.), preceding the modular [Mizzo Orion](/robot/meril_mizzo_orion). It combines a single boom-mounted mobile patient cart with wristed robotic arms, laser-assisted docking, and collision monitoring; an open surgeon console with a 3D-HD display, motion scaling, tremor filtering, and foot pedals; and a vision cart supporting 3D-4K endoscopy, ICG fluorescence imaging, and video recording. Cleared by India's CDSCO, the system was evaluated in a 2026 single-center clinical study of 72 patients in New Delhi across general, gynecologic, urologic, and oncologic procedures.",
+  "description": "Mizzo Endo 4000 is a multiport teleoperated soft-tissue surgical robot launched in India in September 2025 by [Meril Life Sciences](/company/meril) (registered clinically under subsidiary Merai Newage Pvt. Ltd.). It combines a single boom-mounted mobile patient cart with wristed robotic arms, laser-assisted docking, and collision monitoring; an open surgeon console with a 3D-HD display, motion scaling, tremor filtering, and foot pedals; and a vision cart supporting 3D-4K endoscopy, ICG fluorescence imaging, and video recording. Cleared by India's CDSCO, the system was evaluated in a 2026 single-center clinical study of 72 patients in New Delhi across general, gynecologic, urologic, and oncologic procedures.",
   "regulatory": [
     {
       "body": "CDSCO",
@@ -105,5 +105,12 @@
     "year": 2025,
     "note": "Unveiled and launched in India in September 2025 with CDSCO clearance.",
     "source_url": "https://health.economictimes.indiatimes.com/news/medical-devices/meril-launches-mizzo-endo-4000-indias-advanced-soft-tissue-surgical-robot-with-ai-and-5g-telesurgery/124048887"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Xi",
+      "relation": "architectural_precedent",
+      "note": "Pairs a single overhead boom-mounted multi-arm patient cart and wristed laparoscopic instruments with an open stereoscopic 3D console."
+    }
+  ]
 }

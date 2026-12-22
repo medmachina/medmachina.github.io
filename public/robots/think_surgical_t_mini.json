@@ -156,5 +156,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260010"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "iss_robodoc",
+      "relation": "derived_from",
+      "note": "Retains THINK Surgical's open-implant CT-based 3D arthroplasty planning heritage rooted in ROBODOC while transitioning execution from a floor-standing milling arm to a wireless handheld pin-guide."
+    }
+  ]
 }

@@ -109,5 +109,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include CE (2026), FDA 510k (2026).",
     "source_url": "https://news.medtronic.com/2026-04-28-Medtronic-announces-CE-Mark-for-Stealth-AXiS-TM-surgical-system"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "medtronic_mazor",
+      "relation": "successor",
+      "note": "Expands Medtronic's spine robotics line from the bed-mounted Mazor platform to a floor-mounted 7-axis robotic guidance module paired with optical and electromagnetic cranial/spine navigation."
+    }
+  ]
 }

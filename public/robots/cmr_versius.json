@@ -242,5 +242,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include UKCA (2026), FDA 510k (2026), FDA denovo (2024).",
     "source_url": "https://www.medtechdive.com/news/cmr-surgical-versius-pediatric-ce-ukca-mark/"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "asensus_senhance",
+      "relation": "architectural_precedent",
+      "note": "Separates patient-side manipulators onto independent mobile bedside carts controlled from an open stereoscopic 3D console viewed with passive glasses."
+    }
+  ]
 }

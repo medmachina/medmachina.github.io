@@ -76,6 +76,35 @@
         </div>
       </div>
 
+      <!-- Lineage card (outgoing stored on newer robot; incoming computed) -->
+      <div v-if="outgoingLineage.length > 0 || incomingLineage.length > 0" class="card mb-4">
+        <div class="card-body">
+          <h2 class="card-title h5">Lineage &amp; Architectural History</h2>
+          <div v-if="outgoingLineage.length > 0" class="mb-2">
+            <div class="small text-muted text-uppercase fw-semibold mb-1">Builds on earlier systems</div>
+            <ul class="list-unstyled mb-0">
+              <li v-for="item in outgoingLineage" :key="'out-' + item.robot.id" class="lineage-item">
+                <span class="badge me-2" :class="item.badgeClass">{{ item.label }}</span>
+                <router-link :to="`/robot/${item.robot.id}`">{{ item.robot.name }}</router-link>
+                <span class="text-muted small ms-1">({{ [item.company?.name, item.robot.introduction_year].filter(Boolean).join(', ') }})</span>
+                <div class="small lineage-note">{{ item.note }}</div>
+              </li>
+            </ul>
+          </div>
+          <div v-if="incomingLineage.length > 0">
+            <div class="small text-muted text-uppercase fw-semibold mb-1">Referenced by later systems</div>
+            <ul class="list-unstyled mb-0">
+              <li v-for="item in incomingLineage" :key="'in-' + item.robot.id" class="lineage-item">
+                <span class="badge me-2" :class="item.badgeClass">{{ item.label }}</span>
+                <router-link :to="`/robot/${item.robot.id}`">{{ item.robot.name }}</router-link>
+                <span class="text-muted small ms-1">({{ [item.company?.name, item.robot.introduction_year].filter(Boolean).join(', ') }})</span>
+                <div class="small lineage-note">{{ item.note }}</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
       <!-- Images card -->
       <div v-if="validPhotoUrls.length > 0" class="card mb-4">
         <div class="card-body">
@@ -513,7 +542,39 @@ function handleRelatedThumbError(event) {
   event.target.src = '/text-logo.svg';
 }
 
+const LINEAGE_OUT_LABELS = { successor: 'Successor to', derived_from: 'Hardware / IP lineage', architectural_precedent: 'Architectural precedent' };
+const LINEAGE_IN_LABELS = { successor: 'Succeeded by', derived_from: 'Hardware / IP used in', architectural_precedent: 'Precedent for' };
+const LINEAGE_BADGE = { successor: 'bg-primary', derived_from: 'bg-dark', architectural_precedent: 'bg-info text-dark' };
+
+function companyForRobot(rid) {
+  return companies.value.find(c => Array.isArray(c.robots) && c.robots.includes(rid)) || null;
+}
+
+const outgoingLineage = computed(() => {
+  if (!Array.isArray(project.value?.lineage)) return [];
+  return project.value.lineage
+    .map(e => {
+      const robot = allRobots.value.find(r => r.id === e.robot_id);
+      if (!robot) return null;
+      return { robot, company: companyForRobot(robot.id), note: e.note, label: LINEAGE_OUT_LABELS[e.relation] || e.relation, badgeClass: LINEAGE_BADGE[e.relation] || 'bg-secondary' };
+    })
+    .filter(Boolean);
+});
+
+const incomingLineage = computed(() => {
+  const pid = project.value?.id;
+  if (!pid) return [];
+  const items = [];
+  for (const r of allRobots.value) {
+    if (r.id === pid || !Array.isArray(r.lineage)) continue;
+    const e = r.lineage.find(x => x.robot_id === pid);
+    if (e) items.push({ robot: r, company: companyForRobot(r.id), note: e.note, label: LINEAGE_IN_LABELS[e.relation] || e.relation, badgeClass: LINEAGE_BADGE[e.relation] || 'bg-secondary' });
+  }
+  return items.sort((a, b) => (a.robot.introduction_year || 9999) - (b.robot.introduction_year || 9999) || a.robot.name.localeCompare(b.robot.name));
+});
+
 function getReasonRoute(reason) {
+  if (reason.kind === 'lineage') return `/robot/${reason.id}`;
   if (reason.kind === 'oem') return `/oem/${reason.id}`;
   if (reason.kind === 'oem_supplier' || reason.kind === 'company') return `/company/${reason.id}`;
   if (reason.queryKey && reason.queryVal) {
@@ -527,6 +588,7 @@ function getReasonBadgeClass(reason) {
   if (reason.kind === 'usage') return 'bg-success';
   if (reason.kind === 'category') return 'category-cloud-badge';
   if (reason.kind === 'company') return 'bg-primary';
+  if (reason.kind === 'lineage') return LINEAGE_BADGE[reason.relation] || 'bg-info text-dark';
   return 'bg-secondary';
 }
 
@@ -536,6 +598,7 @@ function getReasonTooltip(reason) {
   if (reason.kind === 'category') return getCategoryDescription(reason.queryVal) || `Shared category: ${reason.label}`;
   if (reason.kind === 'oem') return `Shared OEM subsystem: ${reason.label}`;
   if (reason.kind === 'oem_supplier') return `Shared OEM supplier: ${reason.label}`;
+  if (reason.kind === 'lineage') return reason.note || reason.label;
   return reason.label;
 }
 
@@ -1101,6 +1164,19 @@ h3 {
 
 .related-card-title {
   color: var(--color-heading);
+}
+
+.lineage-item {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.lineage-item:last-child {
+  border-bottom: none;
+}
+.lineage-note {
+  color: var(--color-text);
+  opacity: 0.85;
+  margin-top: 0.15rem;
 }
 
 .related-reason-badge {

@@ -113,5 +113,12 @@
     "year": 2017,
     "note": "Approved by South Korea MFDS in August 2017 for commercial laparoscopic surgical use.",
     "source_url": "https://www.koreatimes.co.kr/business/tech-science/20170804/korea-develops-first-surgery-robots"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Si",
+      "relation": "architectural_precedent",
+      "note": "Uses a four-arm column-mounted patient cart with mechanical remote-center-of-motion linkages paired with an enclosed binocular 3D surgeon console."
+    }
+  ]
 }

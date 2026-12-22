@@ -78,5 +78,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include NMPA (2026).",
     "source_url": "https://www.cs.com.cn/ssgs/gsxw/202602/t20260227_6538753.html"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "neocis_yomi",
+      "relation": "architectural_precedent",
+      "note": "Pairs an active 6-axis dental implant guidance arm on a mobile cart with a jaw-coupled passive mechanical contact-tracking arm instead of optical camera tracking."
+    }
+  ]
 }

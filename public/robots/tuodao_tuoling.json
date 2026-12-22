@@ -71,5 +71,12 @@
     "year": 2025,
     "note": "Actively commercialized; regulatory clearances include NMPA (2025).",
     "source_url": "https://www.tuodaomedical.com/product-3"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Xi",
+      "relation": "architectural_precedent",
+      "note": "Uses a single multi-arm overhead patient cart with wristed laparoscopic instruments controlled from an enclosed stereoscopic 3D master console."
+    }
+  ]
 }

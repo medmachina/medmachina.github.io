@@ -133,8 +133,19 @@ function buildContext({ robots = [], companies = [], oem = [], relationships = [
     }
   }
 
+  // Directional lineage edges indexed both ways: key `${a}|${b}` -> {dir, relation, note}
+  const lineageEdges = new Map();
+  for (const r of robots) {
+    for (const e of normalizeList(r.lineage)) {
+      if (!e || !e.robot_id) continue;
+      lineageEdges.set(`${r.id}|${e.robot_id}`, { dir: 'out', relation: e.relation, note: e.note });
+      lineageEdges.set(`${e.robot_id}|${r.id}`, { dir: 'in', relation: e.relation, note: e.note });
+    }
+  }
+
   return {
     n,
+    lineageEdges,
     companiesById,
     companyByRobotId,
     oemById,
@@ -174,6 +185,7 @@ export function getRelatedSystems(
   const ctx = buildContext({ robots, companies, oem, relationships });
   const {
     n,
+    lineageEdges,
     companiesById,
     companyByRobotId,
     oemById,
@@ -254,20 +266,26 @@ export function getRelatedSystems(
       (ua.size > 0 && ub.size > 0 && sharedUsages.length === 0) ||
       (ua.size === 0 && sharedCats.length === 0);
 
+    const lineage = lineageEdges.get(`${target.id}|${rb.id}`) || null;
+
     let total = 0;
     if (mode === 'clinical') {
       if (sharedUsages.length === 0 && sharedCats.length === 0) continue;
-      total = clinicalScore + tagSim * 1.0 + oemScore * 0.25;
+      total = clinicalScore + tagSim * 1.0 + oemScore * 0.25 + (lineage ? 0.8 : 0);
     } else if (mode === 'architecture') {
-      if (sharedTags.length === 0 && !hasSharedOem) continue;
+      if (lineage) {
+        total = archScore + 2.2;
+      } else {
+        if (sharedTags.length === 0 && !hasSharedOem) continue;
       // Avoid noisy matches that only share a single ubiquitous tag like "Single patient cart"
-      if (!hasRareSharedTag && !hasSharedOem && tagSim < 0.35) continue;
-      total = archScore;
+        if (!hasRareSharedTag && !hasSharedOem && tagSim < 0.35) continue;
+        total = archScore;
+      }
     } else {
-      total = tagSim * 3.2 + oemScore * 1.35 + usageSim * 2.4 + catSim * 0.75;
+      total = tagSim * 3.2 + oemScore * 1.35 + usageSim * 2.4 + catSim * 0.75 + (lineage ? 2.0 : 0);
     }
 
-    if (sameCompany) {
+    if (sameCompany && !lineage) {
       total *= 0.85;
     }
 
@@ -275,6 +293,20 @@ export function getRelatedSystems(
 
     // Build explainable reason chips tailored to the active mode
     const rawReasons = [];
+
+    if (lineage) {
+      const OUT = { successor: 'Successor to', derived_from: 'Derived from', architectural_precedent: 'Precedent:' };
+      const IN = { successor: 'Successor:', derived_from: 'Derived:', architectural_precedent: 'Precedent for' };
+      const prefix = (lineage.dir === 'out' ? OUT : IN)[lineage.relation] || 'Lineage:';
+      rawReasons.push({
+        priority: 6.0,
+        kind: 'lineage',
+        label: `${prefix} ${rb.name}`,
+        id: rb.id,
+        relation: lineage.relation,
+        note: lineage.note,
+      });
+    }
 
     for (const oid of sharedOems) {
       const o = oemById.get(oid);
@@ -352,6 +384,7 @@ export function getRelatedSystems(
       score: total,
       archScore,
       sameCompany,
+      isLineage: Boolean(lineage),
       reasons,
       isCrossSpecialty: hasDifferentSpecialty && (hasRareSharedTag || hasSharedOem),
       strongCross: hasDifferentSpecialty && (hasSharedOem || (hasRareSharedTag && sharedTags.length >= 2 && archScore >= 1.85)),
@@ -371,14 +404,14 @@ export function getRelatedSystems(
 
   const canAdd = item => {
     if (selectedIds.has(item.robot.id)) return false;
-    if (item.sameCompany && sameCompCount >= 1) return false;
+    if (item.sameCompany && !item.isLineage && sameCompCount >= 1) return false;
     return true;
   };
 
   const addItem = item => {
     selected.push(item);
     selectedIds.add(item.robot.id);
-    if (item.sameCompany) sameCompCount += 1;
+    if (item.sameCompany && !item.isLineage) sameCompCount += 1;
   };
 
   if (mode === 'all') {

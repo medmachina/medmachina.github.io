@@ -387,5 +387,12 @@
     "status": "discontinued",
     "year": 2021,
     "note": "Third-generation da Vinci Si reached end-of-support in 2024."
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_S",
+      "relation": "successor",
+      "note": "Third-generation multiport platform retaining the da Vinci S column cart while introducing an updated LCD stereoscopic console, dual-console support, and fluorescence imaging."
+    }
+  ]
 }

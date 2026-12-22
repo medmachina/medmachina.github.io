@@ -93,5 +93,12 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/28914409/",
       "type": "research"
     }
+  ],
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci",
+      "relation": "derived_from",
+      "note": "Cable-driven academic surgical research manipulator incorporating a spherical mechanical remote center of motion and an adapter interface for wristed da Vinci instruments."
+    }
   ]
 }

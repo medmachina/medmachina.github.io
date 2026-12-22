@@ -30,5 +30,12 @@
     "year": 2024,
     "note": "Hardware development discontinued by Karl Storz following the acquisition of Asensus Surgical in August 2024.",
     "source_url": "https://www.medtechdive.com/news/karl-storz-laying-off-employees-in-north-carolina-amid-robotics-strategy-sh/823428/"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "asensus_senhance",
+      "relation": "successor",
+      "note": "Follow-on multiport laparoscopic platform from Asensus Surgical adding wristed 5 mm instruments to the open-console digital architecture introduced on Senhance."
+    }
+  ]
 }

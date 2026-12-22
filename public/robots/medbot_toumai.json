@@ -160,5 +160,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include CE MDR (2026), CE (2024).",
     "source_url": "https://www.medbotsurgical.com/en/news/295.html"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Xi",
+      "relation": "architectural_precedent",
+      "note": "Adopts an overhead boom-mounted four-arm patient cart, wristed laparoscopic instruments, and an enclosed stereoscopic 3D surgeon console."
+    }
+  ]
 }

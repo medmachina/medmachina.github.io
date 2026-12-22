@@ -87,5 +87,12 @@
     "year": 2022,
     "note": "Approved for commercial use in India by CDSCO, including telesurgery and teleproctoring clearances; pursuing FDA 510(k) and CE Mark.",
     "source_url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=174011&sid=2"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "medtronic_hugo_ras",
+      "relation": "architectural_precedent",
+      "note": "Combines three to five independent mobile bedside robotic arm carts with an open flat-panel 3D stereoscopic surgeon console."
+    }
+  ]
 }

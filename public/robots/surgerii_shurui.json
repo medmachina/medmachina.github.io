@@ -130,5 +130,12 @@
     "year": 2025,
     "note": "Approved by China NMPA in 2023 and received European CE MDR certification in August 2025 across adult and pediatric specialties.",
     "source_url": "https://www.prnewswire.com/news-releases/breaking-the-shurui-single-port-surgical-robot-receives-its-ce-certification-302547531.html"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_SP",
+      "relation": "architectural_precedent",
+      "note": "Deploys articulating instruments and a 3D stereoscopic endoscope from a single patient cart through one multi-channel single-port cannula under enclosed-console control, substituting continuum snake-like actuators for cable-driven elbows."
+    }
+  ]
 }

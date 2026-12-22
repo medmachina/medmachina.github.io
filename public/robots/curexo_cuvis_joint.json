@@ -183,5 +183,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), CE MDR (2026), PMDA (2025).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252037"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "iss_robodoc",
+      "relation": "derived_from",
+      "note": "Continues the CT-planned autonomous bone-milling arthroplasty architecture originating from Integrated Surgical Systems' ROBODOC assets acquired by Curexo in 2007."
+    }
+  ]
 }

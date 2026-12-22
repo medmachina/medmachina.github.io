@@ -49,37 +49,28 @@
   ],
   "regulatory": [
     {
-      "body": "FDA",
-      "type": "510(k)",
-      "number": "K193147",
+      "body": "FDA 510k",
       "year": 2020,
-      "date": "2020-03-05",
-      "device_name": "Genesis RMN System with Navigant Workstation and Cardiodrive System",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K193147",
       "product_code": "DRF",
-      "Specialty": "Cardiovascular",
-      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K193147"
+      "panel": "CV"
     },
     {
       "body": "CE",
       "year": 2024,
-      "notes": "CE Mark approval for the GenesisX Robotic Magnetic Navigation system",
       "url": "https://www.stereotaxis.com/products/genesisx/"
     },
     {
-      "body": "FDA",
-      "type": "510(k)",
-      "number": "K251792",
+      "body": "FDA 510k",
       "year": 2025,
-      "date": "2025-11-06",
-      "device_name": "Stereotaxis GenesisX RMN with Navigant Workstation",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251792",
       "product_code": "DRF",
-      "Specialty": "Cardiovascular",
-      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251792"
+      "panel": "CV"
     },
     {
-      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262744",
       "body": "FDA 510k",
       "year": 2026,
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262744",
       "product_code": "DXX",
       "panel": "CV"
     }
@@ -108,5 +99,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), FDA (2025), CE (2024).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262744"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "stereotaxis_niobe",
+      "relation": "successor",
+      "note": "Replaces the fixed enclosed magnet housings of the prior-generation Niobe with smaller permanent magnets articulated about their center of mass on flexible robotic arms."
+    }
+  ]
 }

@@ -44,7 +44,7 @@
   "usages": [
     "Knee"
   ],
-  "description": "NAVIO (originally cleared as NavioPFS in 2012) is a handheld robotic-assisted orthopedic surgery system developed by Blue Belt Technologies and acquired by [Smith+Nephew](/company/smith_nephew) in January 2016. The imageless platform combines a mobile cart, an overhead infrared optical tracking camera, and a surgeon-held motorized burr that retracts or modulates speed when reaching planned resection boundaries during unicompartmental and total knee arthroplasty. NAVIO received eight US FDA 510(k) clearances between 2012 and 2019 before being succeeded and phased out in favor of Smith+Nephew's compact [CORI](/robot/smith_nephew_cori) platform.",
+  "description": "NAVIO (originally cleared as NavioPFS in 2012) is a handheld robotic-assisted orthopedic surgery system developed by Blue Belt Technologies and acquired by [Smith+Nephew](/company/smith_nephew) in January 2016. The imageless platform combines a mobile cart, an overhead infrared optical tracking camera, and a surgeon-held motorized burr that retracts or modulates speed when reaching planned resection boundaries during unicompartmental and total knee arthroplasty. NAVIO received eight US FDA 510(k) clearances between 2012 and 2019 before being phased out in favor of a second-generation handheld platform introduced in 2020.",
   "regulatory": [
     {
       "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K121936",

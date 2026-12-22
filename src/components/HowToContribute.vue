@@ -382,6 +382,7 @@ git push origin add-new-robot</code></pre>
           <li><strong>Neutral, Technical Style:</strong> Write concise, objective descriptions highlighting kinematics, degrees of freedom, optics, console layout, and regulatory milestones without marketing superlatives.</li>
           <li><strong>Full Source URLs Required:</strong> Every factual entry must include full <code>https://...</code> URLs in <code>urls</code>, <code>regulatory[].url</code>, <code>lifecycle.source_url</code>, <code>units_deployed.source_url</code>, <code>status.source_url</code>, and <code>sources</code> (for relationships).</li>
           <li><strong>Bi-directional &amp; Prose Cross-Links:</strong> List each robot ID in its manufacturer's <code>robots</code> array, link first mentions of companies (<code>[Name](/company/company_id)</code>) and robots (<code>[Name](/robot/robot_id)</code>) in <code>description</code> text, and keep prose mentions of M&amp;A, OEM hardware, or partnerships synchronized with <code>public/relationships/</code>.</li>
+          <li><strong>Device Lineage:</strong> Optional <code>lineage</code> links (<code>successor</code>, <code>derived_from</code>, <code>architectural_precedent</code>) are stored only on the newer robot pointing to older ones; reverse links are shown automatically. Describe shared mechanisms neutrally.</li>
           <li><strong>Direct Image URLs:</strong> Provide direct high-resolution image URLs in <code>photos</code>, referencing the source webpage in <code>site</code>.</li>
           <li><strong>Standardized Countries:</strong> Always use full English country names (e.g. <code>"United States"</code>, <code>"South Korea"</code>).</li>
         </ul>
@@ -484,7 +485,14 @@ const robotSampleJson = JSON.stringify({
     year: 2024,
     note: "Commercial release in cleared markets.",
     source_url: "https://example.com/press-release"
-  }
+  },
+  lineage: [
+    {
+      robot_id: "company_previous_robot",
+      relation: "successor",
+      note: "Second-generation platform replacing the single boom with independent arm carts."
+    }
+  ]
 }, null, 2)
 
 const companySampleJson = JSON.stringify({

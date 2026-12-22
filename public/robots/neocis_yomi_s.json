@@ -32,10 +32,7 @@
     "Mechanical tracking"
   ],
   "usages": [
-    "Dental implant",
-    "Alveoloplasty",
-    "Bone reduction",
-    "Pterygoid implant"
+    "Dental implant"
   ],
   "description": "Yomi S is the second-generation robotic guidance system developed by Neocis for dental and maxillofacial surgery. It features a smaller cart footprint and redesigned robotic arm kinematics intended to preserve line-of-sight to the oral cavity. Integrated foot pedals and a touchscreen allow single-operator control during surgery. The platform incorporates YomiPlan AI software for automated segmentation of CBCT scans (such as the inferior alveolar nerve canal, maxillary sinus boundaries, and tooth roots). The articulated robotic arm provides haptic guidance and physical boundary constraints during osteotomy preparation, implant insertion, guided bone reduction (alveoloplasty), and pterygoid implant placement.",
   "also_known_as": [
@@ -88,5 +85,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261321"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "neocis_yomi",
+      "relation": "successor",
+      "note": "Second-generation dental robotic guidance platform introducing a smaller cart footprint, revised arm kinematics for oral line-of-sight, and single-operator foot-pedal controls over Yomi."
+    }
+  ]
 }

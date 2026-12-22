@@ -454,5 +454,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include FDA 510k (2026), CE (2026).",
     "source_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253556"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Si",
+      "relation": "derived_from",
+      "note": "Adapts the da Vinci Si/Xi stereoscopic surgeon console architecture to control three multi-jointed elbowed instruments and an articulating 3D camera deployed through a single 25 mm cannula."
+    }
+  ]
 }

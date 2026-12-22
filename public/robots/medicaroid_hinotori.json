@@ -174,5 +174,12 @@
     "year": 2026,
     "note": "Actively commercialized; regulatory clearances include CE MDR (2026).",
     "source_url": "https://www.medicaroid.com/en/release/2026/0709.html"
-  }
+  },
+  "lineage": [
+    {
+      "robot_id": "intuitive_da_vinci_Xi",
+      "relation": "architectural_precedent",
+      "note": "Pairs an overhead four-arm single-cart operation unit and enclosed stereoscopic 3D surgeon cockpit with a synchronized motorized operating table."
+    }
+  ]
 }
