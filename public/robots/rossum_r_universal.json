@@ -1,0 +1,114 @@
+{
+  "id": "rossum_r_universal",
+  "name": "R-Universal",
+  "also_known_as": [
+    "罗森万相",
+    "RR01",
+    "Robot-Assisted Fracture Reduction System for Pelvic Fracture"
+  ],
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "introduction_year": 2023,
+  "db_added": "2026-12-21",
+  "description": "R-Universal (罗森万相) is an image-guided orthopedic trauma surgical robotic platform developed by [Rossum Robot](/company/rossum_robot) for closed reduction and minimally invasive percutaneous internal fixation of unstable pelvic and femoral fractures. Using preoperative CT mirror-symmetry planning registered to intraoperative cone-beam CT and real-time [NDI (Northern Digital)](/company/ndi) [Polaris](/oem/ndi_polaris) Vega optical tracking, a mobile robotic cart carrying a 6-axis [Universal Robots](/company/universal_robots) [UR16e](/oem/universal_robots_ur16e) arm manipulates bone fragments under dual force-position control while an auxiliary 9-DOF motorized locking arm (R-Ronny) and elastic traction unit (R-Prime) stabilize the contralateral anatomy. Once closed reduction is completed, the system guides cannulated screw and bone-pin trajectories for percutaneous fixation.",
+  "urls": [
+    {
+      "caption": "Rossum Robot: Products & Solutions",
+      "url": "https://www.rossumrobot.cn/pages/products.html"
+    },
+    {
+      "caption": "China NMPA: Pelvic Fracture Reduction System Marketing Approval",
+      "url": "https://english.nmpa.gov.cn/2023-12/11/c_964062.htm"
+    },
+    {
+      "caption": "MedChina: R-Universal Clinical Installation at Beijing Aerospace Central Hospital",
+      "url": "https://www.medchina.tech/news-article/rossum-robot-installs-world%E2%80%99s-first-r-universal%C2%AE-orthopedic-robotic-system-in-beijing"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://static.wixstatic.com/media/1e01bc_254b133d481d4583af0e1aaca9b8c8c9~mv2.png/v1/fill/w_1701,h_1701,al_c/R-Universal%C2%AE%EF%B8%8F%20%20Orthopedic%20Robotic%20System.png",
+      "site": "https://www.medchina.tech/news-article/rossum-robot-installs-world%E2%80%99s-first-r-universal%C2%AE-orthopedic-robotic-system-in-beijing",
+      "caption": "R-Universal optical navigation workstation (with NDI Polaris Vega camera) and mobile robotic reduction cart (with Universal Robots UR16e arm)"
+    },
+    {
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/58c0/12405029/b5108fbb2f35/264_2025_6623_Fig1_HTML.jpg",
+      "site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405029/",
+      "caption": "System component diagram (passive holding arm, elastic traction unit, NDI Polaris Vega navigation cart, and UR16e robotic cart) alongside intraoperative closed fracture reduction"
+    },
+    {
+      "url": "https://www.rossumrobot.cn/images/products/wanxiang.png",
+      "site": "https://www.rossumrobot.cn/pages/products.html",
+      "caption": "R-Universal dual-cart navigation and fracture reduction platform"
+    },
+    {
+      "url": "https://www.rossumrobot.cn/images/products/features/wanxiang-realtime-nav.png",
+      "site": "https://www.rossumrobot.cn/pages/products.html",
+      "caption": "Intraoperative 3D pelvic fracture reduction and percutaneous screw trajectory navigation interface"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=FD1NKly6BGA",
+      "title": "Rossum Robot: Pelvic Fracture Closed Reduction Surgical System"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Single patient cart",
+    "Robotic arm",
+    "Optical navigation",
+    "Collaborative control",
+    "Force feedback",
+    "X-Ray"
+  ],
+  "usages": [],
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2023,
+      "url": "https://english.nmpa.gov.cn/2023-12/11/c_964062.htm"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405029/",
+      "type": "commercial"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Robot-assisted closed reduction of femoral shaft fractures: a prospective controlled study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405029/",
+      "year": 2025,
+      "journal": "International Orthopaedics",
+      "doi": "10.1007/s00264-025-06623-z",
+      "pmid": "40748453"
+    },
+    {
+      "title": "Retrospective analysis of the use of orthopedic reduction robots in treating low-energy osteoporotic unstable pelvic fractures in the elderly",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12465602/",
+      "year": 2025,
+      "journal": "Journal of Orthopaedic Surgery and Research",
+      "doi": "10.1186/s13018-025-06258-1",
+      "pmid": "41013720"
+    },
+    {
+      "title": "Intelligent robot-assisted fracture reduction for pelvic fractures: a clinical study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12958122/",
+      "year": 2026,
+      "journal": "Frontiers in Medicine",
+      "doi": "10.3389/fmed.2026.1744048",
+      "pmid": "41788710"
+    }
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2023,
+    "note": "Approved by China's NMPA as an innovative Class III medical device in December 2023 and deployed clinically across Chinese orthopedic trauma centers.",
+    "source_url": "https://english.nmpa.gov.cn/2023-12/11/c_964062.htm"
+  }
+}

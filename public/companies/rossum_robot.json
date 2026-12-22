@@ -1,0 +1,47 @@
+{
+  "id": "rossum_robot",
+  "name": "Rossum Robot",
+  "country": "China",
+  "location": {
+    "city": "Beijing",
+    "lat": 39.9882,
+    "lng": 116.3688
+  },
+  "founded_year": 2017,
+  "company_type": "Private",
+  "urls": [
+    {
+      "caption": "Rossum Robot Official Website",
+      "url": "https://www.rossumrobot.cn/"
+    },
+    {
+      "caption": "China NMPA: Pelvic Fracture Reduction System Marketing Approval",
+      "url": "https://english.nmpa.gov.cn/2023-12/11/c_964062.htm"
+    },
+    {
+      "caption": "G-MedTech: Rossum Robot Series C Financing Announcement",
+      "url": "https://g-medtech.com/news/rossum-robot-secures-series-c-funding-to-accelerate-commercialization-of-innovative-orthopedic-surgical-robots/"
+    }
+  ],
+  "linkedin_url": "https://www.linkedin.com/company/rossumrobot-medical/",
+  "opencorporates_url": "",
+  "robots": [
+    "rossum_r_universal",
+    "rossum_r_pharos"
+  ],
+  "subsidiaries": [
+    "Beijing Rossum Robot Technology Co., Ltd.",
+    "Rossum Robot Co., Ltd.",
+    "北京罗森博特科技有限公司"
+  ],
+  "description": "Beijing Rossum Robot Technology Co., Ltd. (北京罗森博特科技有限公司, Rossum Robot) is a medical robotics company founded in September 2017 in Beijing, China, originating from orthopedic trauma robotics research conducted jointly by Beihang University and Beijing Jishuitan Hospital. The company develops orthopedic fracture reduction and navigation platforms including the [R-Universal](/robot/rossum_r_universal) pelvic and long-bone fracture reduction system—which integrates a [Universal Robots](/company/universal_robots) [UR16e](/oem/universal_robots_ur16e) 6-axis collaborative arm and [NDI (Northern Digital)](/company/ndi) [Polaris](/oem/ndi_polaris) Vega optical tracking—and the compact bedside [R-Pharos](/robot/rossum_r_pharos) trauma and spine navigation robot. In January 2025, Rossum Robot closed a Series C financing round co-led by the Beijing Robotics Industry Investment Fund and [Medtronic](/company/medtronic)'s Medtronic China Fund.",
+  "patents": {
+    "assignee_names": [
+      "Beijing Rossum Robot Technology Co., Ltd.",
+      "北京罗森博特科技有限公司"
+    ],
+    "google_patents_url": "https://patents.google.com/?assignee=%22Beijing+Rossum+Robot%22",
+    "lens_url": "https://www.lens.org/lens/search/patent/list?q=applicant%3A%22Rossum%20Robot%22&s=_score&d=%2B&p=0&n=50"
+  },
+  "db_added": "2026-12-21"
+}

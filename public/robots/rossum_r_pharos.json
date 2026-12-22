@@ -1,0 +1,69 @@
+{
+  "id": "rossum_r_pharos",
+  "name": "R-Pharos",
+  "also_known_as": [
+    "罗森灯塔"
+  ],
+  "categories": [
+    "Orthopedic, Spine & Cranial"
+  ],
+  "introduction_year": 2024,
+  "db_added": "2026-12-21",
+  "description": "R-Pharos (罗森灯塔) is a compact bedside orthopedic navigation and trajectory-positioning robot developed by [Rossum Robot](/company/rossum_robot) for minimally invasive trauma and spine procedures. The system pairs a mobile optical navigation workstation—depicted in product imagery with an optical tracking camera visually matching the [NDI (Northern Digital)](/company/ndi) [Polaris](/oem/ndi_polaris) Vega—with a lightweight articulated robotic arm that mounts alongside the operating table and carries an integrated wrist alignment display. Registered to intraoperative imaging and a bone-mounted reference frame, the arm aligns cannulated guide sleeves along planned screw and K-wire trajectories.",
+  "urls": [
+    {
+      "caption": "Rossum Robot: Products & Solutions",
+      "url": "https://www.rossumrobot.cn/pages/products.html"
+    },
+    {
+      "caption": "Sina Finance: Rossum Robot R-Pharos NMPA Approval & Series C Overview",
+      "url": "https://finance.sina.com.cn/roll/2025-01-20/doc-inefrakc9036441.shtml"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://www.rossumrobot.cn/images/products/dengta.png",
+      "site": "https://www.rossumrobot.cn/pages/products.html",
+      "caption": "R-Pharos optical navigation workstation and compact table-mounted bedside robotic positioning arm"
+    },
+    {
+      "url": "https://www.rossumrobot.cn/images/products/features/dengta-convenient.png",
+      "site": "https://www.rossumrobot.cn/pages/products.html",
+      "caption": "R-Pharos wrist alignment display and cannulated guide sleeve positioned relative to a bone-mounted optical reference frame"
+    },
+    {
+      "url": "https://www.rossumrobot.cn/images/products/features/dengta-compact.png",
+      "site": "https://www.rossumrobot.cn/pages/products.html",
+      "caption": "R-Pharos bedside articulated arm guiding spinal pedicle trajectory alignment"
+    },
+    {
+      "url": "https://www.rossumrobot.cn/images/products/features/dengta-precise.png",
+      "site": "https://www.rossumrobot.cn/pages/products.html",
+      "caption": "Close-up of R-Pharos end-effector guide and wrist target indicator over vertebral anatomy"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Table-mounted",
+    "Robotic arm",
+    "Optical navigation",
+    "X-Ray"
+  ],
+  "usages": [
+    "Spine"
+  ],
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2024,
+      "url": "https://finance.sina.com.cn/roll/2025-01-20/doc-inefrakc9036441.shtml"
+    }
+  ],
+  "installations": [],
+  "lifecycle": {
+    "status": "active",
+    "year": 2024,
+    "note": "Received China NMPA Class III medical device approval in February 2024 for trauma and spine surgical navigation and positioning.",
+    "source_url": "https://finance.sina.com.cn/roll/2025-01-20/doc-inefrakc9036441.shtml"
+  }
+}

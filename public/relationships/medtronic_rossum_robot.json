@@ -1,0 +1,13 @@
+{
+  "id": "medtronic_rossum_robot",
+  "source": "medtronic",
+  "target": "rossum_robot",
+  "type": "collaboration",
+  "subtype": "Series C Investment (Medtronic China Fund)",
+  "year": 2025,
+  "note": "In January 2025, Medtronic's Medtronic China Fund co-led Rossum Robot's Series C financing round alongside the Beijing Robotics Industry Investment Fund to support commercialization of Rossum Robot's orthopedic fracture reduction and navigation systems.",
+  "sources": [
+    "https://g-medtech.com/news/rossum-robot-secures-series-c-funding-to-accelerate-commercialization-of-innovative-orthopedic-surgical-robots/",
+    "https://finance.sina.com.cn/roll/2025-01-20/doc-inefrakc9036441.shtml"
+  ]
+}

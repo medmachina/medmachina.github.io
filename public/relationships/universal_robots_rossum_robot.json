@@ -1,0 +1,12 @@
+{
+  "id": "universal_robots_rossum_robot",
+  "source": "universal_robots",
+  "target": "rossum_robot",
+  "type": "oem",
+  "subtype": "UR16e 6-Axis Collaborative Robotic Arm OEM (R-Universal)",
+  "year": 2023,
+  "note": "Rossum Robot integrates a 16 kg payload Universal Robots UR16e 6-axis collaborative robotic arm with force/torque sensing on the mobile reduction cart of its NMPA-approved R-Universal pelvic and femoral fracture reduction system.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405029/"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "universal_robots_ur16e",
+  "name": "UR16e",
+  "company_id": "universal_robots",
+  "subsystem_type": "Robotic Arm",
+  "also_known_as": [
+    "UR16"
+  ],
+  "introduction_year": 2019,
+  "db_added": "2026-12-21",
+  "description": "Heavy-payload 6-axis serial collaborative robotic arm manufactured by [Universal Robots](/company/universal_robots) (16 kg payload, 900 mm reach, built-in tool-flange 6-axis force/torque sensor). Supplied as general-purpose industrial partly completed machinery without standalone medical device certification, it is integrated into [Rossum Robot](/company/rossum_robot)'s NMPA-approved [R-Universal](/robot/rossum_r_universal) orthopedic trauma platform to execute high-load closed reduction of pelvic and femoral fractures.",
+  "urls": [
+    {
+      "caption": "Universal Robots Collaborative Robot Lineup",
+      "url": "https://www.universal-robots.com/products/"
+    },
+    {
+      "caption": "International Orthopaedics (2025): UR16e Integration in Rossum Robot Fracture Reduction System",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405029/"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://a.storyblok.com/f/169662/1000x750/d842367e53/e-series-cobot-family-universal-robots.png",
+      "site": "https://www.universal-robots.com/products/",
+      "caption": "Universal Robots e-Series 6-axis collaborative robot family (UR3e, UR5e, UR10e, UR16e)"
+    }
+  ],
+  "tags": [
+    "Robotic arm",
+    "Commercial",
+    "Collaborative control",
+    "Force feedback"
+  ],
+  "used_in": [
+    "rossum_r_universal"
+  ]
+}

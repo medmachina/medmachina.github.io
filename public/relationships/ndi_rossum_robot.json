@@ -1,0 +1,12 @@
+{
+  "id": "ndi_rossum_robot",
+  "source": "ndi",
+  "target": "rossum_robot",
+  "type": "oem",
+  "subtype": "Polaris Vega Optical Tracker OEM (R-Universal)",
+  "year": 2023,
+  "note": "Rossum Robot integrates the NDI Polaris Vega stereoscopic optical tracking camera on the navigation workstation of its R-Universal orthopedic fracture reduction system (with product imagery of the bedside R-Pharos robot also showing an optical camera matching the Polaris Vega).",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12405029/"
+  ]
+}
