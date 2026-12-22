@@ -17,9 +17,10 @@
   "opencorporates_url": "",
   "robots": [
     "edge_multi_port",
-    "edge_single_port"
+    "edge_single_port",
+    "edge_cp1000"
   ],
-  "description": "Shenzhen Edge Medical Co., Ltd. is a surgical robotics company founded in 2017 in Shenzhen, China. The company develops teleoperated laparoscopic and endoluminal platforms, including the [Edge Multi-Port](/robot/edge_multi_port) (MP1000) and [Edge Single-Port](/robot/edge_single_port) (SP1000) endoscopic surgical robots.",
+  "description": "Shenzhen Edge Medical Co., Ltd. is a surgical robotics company founded in 2017 in Shenzhen, China. The company develops teleoperated laparoscopic and endoluminal platforms, including the [Edge Multi-Port](/robot/edge_multi_port) (MP1000) and [Edge Single-Port](/robot/edge_single_port) (SP1000) endoscopic surgical robots and the [Edge Bronchoscopic Robot](/robot/edge_cp1000) (CP1000) transoral pulmonary navigation system.",
   "employee_count": "500-1000",
   "patents": {
     "assignee_names": [

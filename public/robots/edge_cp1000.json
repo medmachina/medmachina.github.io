@@ -1,0 +1,90 @@
+{
+  "id": "edge_cp1000",
+  "name": "Edge Bronchoscopic Robot",
+  "also_known_as": [
+    "CP1000",
+    "Edge Bronchoscopy Robotic System",
+    "精锋®支气管镜机器人"
+  ],
+  "categories": [
+    "Flexible & Endoluminal"
+  ],
+  "introduction_year": 2025,
+  "db_added": "2026-12-22",
+  "description": "The Edge Bronchoscopic Robot (CP1000) is a teleoperated endoluminal bronchoscopy platform developed by [Edge Medical](/company/edge_medical) for transoral navigation and targeted biopsy of peripheral pulmonary lesions. Structurally similar to the [MONARCH](/robot/j&j_monarch) platform, a single mobile patient-side cart carries two articulated robotic arms that telescopically advance a stiffer outer guiding sheath (XP1201) and an inner omnidirectional flexible video bronchoscope with up to 330° combined deflection. Operated via a handheld controller and a separate display workstation that pairs preoperative CT airway path planning with continuous endoscopic visualization, cone-beam CT, and radial endobronchial ultrasound (RP-EBUS), the system navigates peripheral bronchial branches for tissue sampling.",
+  "urls": [
+    {
+      "caption": "Edge Medical: Edge Bronchoscopic Robot Product Page",
+      "url": "https://en.edgemed.cn/chanpinfangan/chanpinjiqiren/70/"
+    },
+    {
+      "caption": "Edge Medical: CP1000 Instruments & Dual-Layer Catheter",
+      "url": "https://en.edgemed.cn/danjiqiren/72/144"
+    },
+    {
+      "caption": "VCBeat: Edge Medical Showcases CP1000 Bronchoscopy Robot at CTS 2026",
+      "url": "https://www.vcbeathealth.com/article/63060"
+    }
+  ],
+  "photos": [
+    {
+      "url": "https://en.edgemed.cn/uploads/4_1743500466_1747218218.png",
+      "site": "https://en.edgemed.cn/chanpinfangan/chanpinjiqiren/70/",
+      "caption": "Edge CP1000 dual-arm catheter-drive patient cart and mobile navigation display tower"
+    },
+    {
+      "url": "https://en.edgemed.cn/uploads/%E6%94%AF%E6%B0%94%E7%AE%A1%E9%95%9C%E5%AE%98%E7%BD%91%E7%94%A8%E5%9B%BE_1747222845.jpg",
+      "site": "https://en.edgemed.cn/chanpinfangan/chanpinjiqiren/70/",
+      "caption": "Simulated operating-room setup showing the dual robotic arms driving the telescoping sheath and bronchoscope under handheld controller input"
+    },
+    {
+      "url": "https://en.edgemed.cn/uploads/87ac906d168e22da88fe78dd02fd4e1_1747222210.jpg",
+      "site": "https://en.edgemed.cn/danjiqiren/72/144",
+      "caption": "Telescoping outer guiding sheath and inner flexible video bronchoscope distal tip with camera and working channel"
+    },
+    {
+      "url": "https://en.edgemed.cn/uploads/f634c0a3551e2ce0439eaaf10315d90_1747222237.jpg",
+      "site": "https://en.edgemed.cn/danjiqiren/72/144",
+      "caption": "Single-use XP1201 bronchoscopic guiding sheath and omnidirectional flexible inner catheter assembly"
+    }
+  ],
+  "tags": [
+    "Commercial",
+    "Teleoperated",
+    "Natural orifice",
+    "Single patient cart",
+    "Open console",
+    "Mono endoscope",
+    "Biopsy",
+    "X-Ray",
+    "Ultrasound"
+  ],
+  "usages": [
+    "Bronchoscopy",
+    "Lung"
+  ],
+  "regulatory": [
+    {
+      "body": "NMPA",
+      "year": 2025,
+      "url": "http://www.robotsci.com.cn/detail/1891330708547440640"
+    }
+  ],
+  "installations": [
+    {
+      "country_code": "CN",
+      "year": 2026,
+      "url": "https://m.sohu.com/a/1064230501_121613636",
+      "type": "commercial"
+    }
+  ],
+  "excludes_from_automated_searches": [
+    "CP1000"
+  ],
+  "lifecycle": {
+    "status": "active",
+    "year": 2025,
+    "note": "Received China NMPA Class III marketing approval (国械注准20253010298) in January 2025 and entered clinical use in Chinese hospitals.",
+    "source_url": "http://www.robotsci.com.cn/detail/1891330708547440640"
+  }
+}
